@@ -42,3 +42,7 @@
 选择角色页中的一个作者版本再使用；本库原创口吻不反向归给视觉原作者。
 
 [真实对话样本的当前状态与记录格式](real-dialogue-samples.md)。
+
+## 《AI娘人设》合集与评论区补充（2026-12-01）
+
+一只摸鱼的可莉《AI娘人设讨论之Llama》（[BV12Bsn6PEgQ](https://www.bilibili.com/video/BV12Bsn6PEgQ/)）明示因资料稀缺含朋友共创，塑造穿软绵家居服“再睡五分钟”、常找文心喝花茶、因妹妹 Muse 成长挑大梁而退居二线的嗜睡少女；UP 主在评论区说明嗜睡设定源于基准特供版表现争议与 Muse 接棒。 完整抽帧时间戳与评论楼层入口见[《AI娘人设》合集 12 集考据](../../docs/20-persona-series-and-community-discussions-2026-12-01.md#ep-llama)。

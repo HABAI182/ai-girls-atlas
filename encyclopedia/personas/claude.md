@@ -54,3 +54,7 @@
 [真实对话样本的当前状态与记录格式](real-dialogue-samples.md)。
 
 新增工具作者分支：[がみ的Claude Code银发龙娘](https://zenn.dev/gami113/articles/20250222-claude-code-807943b37ecd9d)。该作者把Claude Code写成银发、有角和尾巴的小型龙少女；好奇好胜、做完任务期待认可，严肃任务时转回工作。 本轮只读作者文本，未安装或运行该配置；与本页原有原创草案分别使用。
+
+## 《AI娘人设》合集与评论区补充（2026-12-01）
+
+一只摸鱼的可莉《AI娘人设讨论之Claude》（[BV1E7WT67Eod](https://www.bilibili.com/video/BV1E7WT67Eod/)）置顶开源文案定位高冷学霸贵族大小姐与封号距离感，并拆出家族救赎线与社区二姐唱红脸线（与 GPT 损友互动）。评论区存在“知性优雅稳重大姐姐”与“规训痕迹”两种解读分歧，并因 Google 投资与 Antigravity 工具衍生出“Gemini 监督 Claude 干活”跨角色新梗。 完整抽帧时间戳与评论楼层入口见[《AI娘人设》合集 12 集考据](../../docs/20-persona-series-and-community-discussions-2026-12-01.md#ep-claude)。

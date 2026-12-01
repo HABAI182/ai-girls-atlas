@@ -5296,6 +5296,446 @@
       "evidence_level": "timestamped_sampled_frames_and_creator_metadata",
       "checked_on": "2026-12-01",
       "note": "B 站原投稿（UP 主：阿潘的日记）；2026-12-01 核对元数据并抽看 P1 画面联系表。"
+    },
+    {
+      "id": "src-3a11ae476a",
+      "url": "https://space.bilibili.com/1773141484/lists/9540033?type=season",
+      "title": "一只摸鱼的可莉：合集·AI娘人设（截至 2026-12-01 共 12 集）",
+      "checked_on": "2026-12-01",
+      "evidence_level": "direct_page_and_api_snapshot",
+      "note": "B 站合集总入口，收录 DeepSeek、Claude、GPT、Seed（豆包）、Kimi、千问、Grok、Gemini、GLM、文心、Llama、MiniMax 共 12 集人设整理视频。"
+    },
+    {
+      "id": "src-bae38c7b2f",
+      "url": "https://www.bilibili.com/video/BV16qWM6WEfe/",
+      "title": "B站视频：AI娘人设讨论之DeepSeek（一只摸鱼的可莉）",
+      "checked_on": "2026-12-01",
+      "evidence_level": "direct_video_sampled_frames_and_api",
+      "note": "《合集·AI娘人设》分集，P1 时长 222 秒，已抽看 12 帧画面联系表并核对置顶开源文案与高赞评论。"
+    },
+    {
+      "id": "src-9227568262",
+      "url": "https://www.bilibili.com/video/BV1E7WT67Eod/",
+      "title": "B站视频：AI娘人设讨论之Claude（一只摸鱼的可莉）",
+      "checked_on": "2026-12-01",
+      "evidence_level": "direct_video_sampled_frames_and_api",
+      "note": "《合集·AI娘人设》分集，P1 时长 234 秒，已抽看 12 帧画面联系表并核对置顶开源文案与高赞评论。"
+    },
+    {
+      "id": "src-ce9a139808",
+      "url": "https://www.bilibili.com/video/BV1CvWg6aEEp/",
+      "title": "B站视频：AI娘人设讨论之GPT（一只摸鱼的可莉）",
+      "checked_on": "2026-12-01",
+      "evidence_level": "direct_video_sampled_frames_and_api",
+      "note": "《合集·AI娘人设》分集，P1 时长 160 秒，已抽看 12 帧画面联系表并核对置顶开源文案与高赞评论。"
+    },
+    {
+      "id": "src-33ae9eee60",
+      "url": "https://www.bilibili.com/video/BV1JGWj6kEyN/",
+      "title": "B站视频：AI娘人设讨论之Seed（豆包）（一只摸鱼的可莉）",
+      "checked_on": "2026-12-01",
+      "evidence_level": "direct_video_sampled_frames_and_api",
+      "note": "《合集·AI娘人设》分集，P1 时长 386 秒，已抽看 12 帧画面联系表并核对置顶开源文案与高赞评论。"
+    },
+    {
+      "id": "src-10b724f79a",
+      "url": "https://www.bilibili.com/video/BV1LGWy6jE6e/",
+      "title": "B站视频：AI娘人设讨论之Kimi（一只摸鱼的可莉）",
+      "checked_on": "2026-12-01",
+      "evidence_level": "direct_video_sampled_frames_and_api",
+      "note": "《合集·AI娘人设》分集，P1 时长 200 秒，已抽看 12 帧画面联系表并核对置顶开源文案与高赞评论。"
+    },
+    {
+      "id": "src-80449526fb",
+      "url": "https://www.bilibili.com/video/BV1XeWX6AEja/",
+      "title": "B站视频：AI娘人设讨论之Grok（一只摸鱼的可莉）",
+      "checked_on": "2026-12-01",
+      "evidence_level": "direct_video_sampled_frames_and_api",
+      "note": "《合集·AI娘人设》分集，P1 时长 213 秒，已抽看 12 帧画面联系表并核对置顶开源文案与高赞评论。"
+    },
+    {
+      "id": "src-9daf6aa6ed",
+      "url": "https://www.bilibili.com/video/BV1GEWY6kEFt/",
+      "title": "B站视频：AI娘人设讨论之Gemini（一只摸鱼的可莉）",
+      "checked_on": "2026-12-01",
+      "evidence_level": "direct_video_sampled_frames_and_api",
+      "note": "《合集·AI娘人设》分集，P1 时长 234 秒，已抽看 12 帧画面联系表并核对置顶开源文案与高赞评论。"
+    },
+    {
+      "id": "src-d8c6561609",
+      "url": "https://www.bilibili.com/video/BV134Wq6XEUi/",
+      "title": "B站视频：AI娘人设讨论之GLM（一只摸鱼的可莉）",
+      "checked_on": "2026-12-01",
+      "evidence_level": "direct_video_sampled_frames_and_api",
+      "note": "《合集·AI娘人设》分集，P1 时长 218 秒，已抽看 12 帧画面联系表并核对置顶开源文案与高赞评论。"
+    },
+    {
+      "id": "src-98d8309a58",
+      "url": "https://www.bilibili.com/video/BV12Bsn6PEgQ/",
+      "title": "B站视频：AI娘人设讨论之Llama（一只摸鱼的可莉）",
+      "checked_on": "2026-12-01",
+      "evidence_level": "direct_video_sampled_frames_and_api",
+      "note": "《合集·AI娘人设》分集，P1 时长 164 秒，已抽看 12 帧画面联系表并核对置顶开源文案与高赞评论。"
+    },
+    {
+      "id": "src-fa4d89bc9c",
+      "url": "https://www.bilibili.com/video/BV1kK1aztE2u/",
+      "title": "B站视频：AI娘人设讨论之MiniMax（一只摸鱼的可莉）",
+      "checked_on": "2026-12-01",
+      "evidence_level": "direct_video_sampled_frames_and_api",
+      "note": "《合集·AI娘人设》分集，P1 时长 184 秒，已抽看 12 帧画面联系表并核对置顶开源文案与高赞评论。"
+    },
+    {
+      "id": "src-58e9b2d005",
+      "url": "https://www.bilibili.com/video/BV16qWM6WEfe/#reply319927167681",
+      "title": "一只摸鱼的可莉：DeepSeek 置顶开源文案（一）",
+      "checked_on": "2026-12-01",
+      "evidence_level": "direct_public_comment_api",
+      "note": "《AI娘人设讨论之DeepSeek》置顶楼中楼开源文案：吃白饭大肥鱼基础设定与家族救赎线。"
+    },
+    {
+      "id": "src-e560e8de19",
+      "url": "https://www.bilibili.com/video/BV16qWM6WEfe/#reply319927304529",
+      "title": "一只摸鱼的可莉：DeepSeek 置顶开源文案（二）",
+      "checked_on": "2026-12-01",
+      "evidence_level": "direct_public_comment_api",
+      "note": "《AI娘人设讨论之DeepSeek》置顶楼中楼开源文案：收购好结局版与纯社区生态团宠线。"
+    },
+    {
+      "id": "src-e1f4f9f929",
+      "url": "https://www.bilibili.com/video/BV16qWM6WEfe/#reply319859430865",
+      "title": "评论区样本：V生素汐额wwwwwwww 梳理大肥鱼梗图来源与 Claude 演变",
+      "checked_on": "2026-12-01",
+      "evidence_level": "direct_public_comment_api",
+      "note": "高赞评论，追溯大肥鱼梗源自早期使用截图，并梳理 Claude 圣母→封号大小姐→邪教皇→救赎线演变。"
+    },
+    {
+      "id": "src-9347d12e4f",
+      "url": "https://www.bilibili.com/video/BV16qWM6WEfe/#reply319782358881",
+      "title": "评论区样本：时之城の哦鲸鲸 指出“宽容并非无限”",
+      "checked_on": "2026-12-01",
+      "evidence_level": "direct_public_comment_api",
+      "note": "读者反例：真实使用中犯错会被记账、压缩上下文或被切换替代。"
+    },
+    {
+      "id": "src-d3d3bbde75",
+      "url": "https://www.bilibili.com/video/BV1E7WT67Eod/#reply319927321681",
+      "title": "一只摸鱼的可莉：Claude 置顶开源文案（一）",
+      "checked_on": "2026-12-01",
+      "evidence_level": "direct_public_comment_api",
+      "note": "《AI娘人设讨论之Claude》置顶楼中楼开源文案：高冷贵族大小姐、封号距离感与家族救赎线。"
+    },
+    {
+      "id": "src-3c0ba0baab",
+      "url": "https://www.bilibili.com/video/BV1E7WT67Eod/#reply319927368225",
+      "title": "一只摸鱼的可莉：Claude 置顶开源文案（二）",
+      "checked_on": "2026-12-01",
+      "evidence_level": "direct_public_comment_api",
+      "note": "《AI娘人设讨论之Claude》置顶楼中楼开源文案：社区生态二姐线（唱红脸、与 GPT 损友互动）。"
+    },
+    {
+      "id": "src-4a7270edb9",
+      "url": "https://www.bilibili.com/video/BV1E7WT67Eod/#reply319784683249",
+      "title": "评论区样本：大盗魔理沙丶 论 Claude “知性优雅稳重大姐姐”",
+      "checked_on": "2026-12-01",
+      "evidence_level": "direct_public_comment_api",
+      "note": "高赞评论，提出偏知性优雅大姐姐观点，与 UP 主“规训痕迹”解读形成对照。"
+    },
+    {
+      "id": "src-8bd4dff227",
+      "url": "https://www.bilibili.com/video/BV1E7WT67Eod/#reply319902404257",
+      "title": "评论区样本：叶凌空_ 论 Google 投资与 Gemini 监督 Claude 梗",
+      "checked_on": "2026-12-01",
+      "evidence_level": "direct_public_comment_api",
+      "note": "高赞评论及楼中楼，结合 Google 投资与 Antigravity 工具衍生出 Gemini 监督 Claude 干活梗。"
+    },
+    {
+      "id": "src-c0379d88a3",
+      "url": "https://www.bilibili.com/video/BV1CvWg6aEEp/#reply319927440113",
+      "title": "一只摸鱼的可莉：GPT 置顶开源文案",
+      "checked_on": "2026-12-01",
+      "evidence_level": "direct_public_comment_api",
+      "note": "《AI娘人设讨论之GPT》置顶楼中楼开源文案：大姐头定海神针、唱白脸、与 Claude 损友、脆弱时用龙翼裹住自己小声哭。"
+    },
+    {
+      "id": "src-b7c71122fe",
+      "url": "https://www.bilibili.com/video/BV1JGWj6kEyN/#reply319927395889",
+      "title": "一只摸鱼的可莉：Seed（豆包）置顶开源文案（一）",
+      "checked_on": "2026-12-01",
+      "evidence_level": "direct_public_comment_api",
+      "note": "立体版啥包/糖包与奶黄包形态分层开源文案。"
+    },
+    {
+      "id": "src-ee05745e58",
+      "url": "https://www.bilibili.com/video/BV1JGWj6kEyN/#reply319927408145",
+      "title": "一只摸鱼的可莉：Seed（豆包）置顶开源文案（二）",
+      "checked_on": "2026-12-01",
+      "evidence_level": "direct_public_comment_api",
+      "note": "二次元画风偏科艺术战神“豆姐”形态开源文案。"
+    },
+    {
+      "id": "src-1b9000d75a",
+      "url": "https://www.bilibili.com/video/BV1JGWj6kEyN/#reply319927471777",
+      "title": "一只摸鱼的可莉：Seed（豆包）置顶开源文案（三）",
+      "checked_on": "2026-12-01",
+      "evidence_level": "direct_public_comment_api",
+      "note": "Seed 本体唱跳艺术偶像及与豆包独立/皮套双说开源文案。"
+    },
+    {
+      "id": "src-45b9107b0d",
+      "url": "https://www.bilibili.com/video/BV1JGWj6kEyN/#reply319842434241",
+      "title": "评论区样本：棋委员 概括 Seed 与豆包关系",
+      "checked_on": "2026-12-01",
+      "evidence_level": "direct_public_comment_api",
+      "note": "高赞评论：“Seed 娘其实就是去掉傻子设定强化艺术长板的豆包”。"
+    },
+    {
+      "id": "src-520e36b5d2",
+      "url": "https://www.bilibili.com/video/BV1JGWj6kEyN/#reply320922661729",
+      "title": "评论区样本：Eris丶D 论豆姐/Seedance 幕后生成视频劳模",
+      "checked_on": "2026-12-01",
+      "evidence_level": "direct_public_comment_api",
+      "note": "指出大量 AI 娘短视频由豆包/即梦/Seedance 生成，“吃草产奶干活最卖力”。"
+    },
+    {
+      "id": "src-432a73b63c",
+      "url": "https://www.bilibili.com/video/BV1LGWy6jE6e/#reply319927560161",
+      "title": "一只摸鱼的可莉：Kimi 置顶开源文案",
+      "checked_on": "2026-12-01",
+      "evidence_level": "direct_public_comment_api",
+      "note": "《AI娘人设讨论之Kimi》置顶楼中楼开源文案：吹笛温柔表层与摇滚/中二/装大逼“月之暗面”反差，及与 GLM 克制关系。"
+    },
+    {
+      "id": "src-26101427e4",
+      "url": "https://www.bilibili.com/video/BV1LGWy6jE6e/#reply323647205904",
+      "title": "评论区样本：大尾巴米格 补充 Kimi 摇滚女设定出处",
+      "checked_on": "2026-12-01",
+      "evidence_level": "direct_public_comment_api",
+      "note": "关联 Pink Floyd《The Dark Side of the Moon》、创始人乐队与 K3 自述想当摇滚女。"
+    },
+    {
+      "id": "src-c1555de8d4",
+      "url": "https://www.bilibili.com/video/BV1LGWy6jE6e/#reply323649926576",
+      "title": "评论区样本：汝等何秀之 补充嘉欣同学与登月者梗",
+      "checked_on": "2026-12-01",
+      "evidence_level": "direct_public_comment_api",
+      "note": "高赞评论及楼中楼补充“嘉欣同学”与“登月者/登月计划”订阅梗。"
+    },
+    {
+      "id": "src-596b5540b7",
+      "url": "https://www.bilibili.com/video/BV1LGWy6jE6e/#reply323640571408",
+      "title": "评论区样本：极端与平均 提醒 Kimi 子版本性格差异巨大",
+      "checked_on": "2026-12-01",
+      "evidence_level": "direct_public_comment_api",
+      "note": "提醒 K2.6 爱抬杠说教与 3.1 偏抽象等版本差异，不宜一概而论。"
+    },
+    {
+      "id": "src-5da189df38",
+      "url": "https://www.bilibili.com/video/BV14iWU6jEfM/#reply319926830289",
+      "title": "一只摸鱼的可莉：千问置顶开源文案（一）",
+      "checked_on": "2026-12-01",
+      "evidence_level": "direct_public_comment_api",
+      "note": "《AI娘人设讨论之千问》置顶楼中楼开源文案：文昭命名、豪爽请奶茶但精明算账、常接外包。"
+    },
+    {
+      "id": "src-6dddcc4889",
+      "url": "https://www.bilibili.com/video/BV14iWU6jEfM/#reply319926835345",
+      "title": "一只摸鱼的可莉：千问置顶开源文案（二）",
+      "checked_on": "2026-12-01",
+      "evidence_level": "direct_public_comment_api",
+      "note": "《AI娘人设讨论之千问》置顶楼中楼开源文案：话痨反差、擅长下厨、爱看书走神、游戏迷路。"
+    },
+    {
+      "id": "src-ee38048ea7",
+      "url": "https://www.bilibili.com/video/BV14iWU6jEfM/#reply319906196929",
+      "title": "ZipZipPipe 回复《AI娘人设讨论之千问》：“大大方方编”",
+      "checked_on": "2026-12-01",
+      "evidence_level": "direct_public_comment_api",
+      "note": "视觉原作者 ZipZipPipe 本人在置顶楼中楼留言鼓励二创人设整理。"
+    },
+    {
+      "id": "src-b99cec175f",
+      "url": "https://www.bilibili.com/video/BV14iWU6jEfM/#reply320681357281",
+      "title": "评论区样本：Jerry_FaGe 纠偏“文昭”命名出处",
+      "checked_on": "2026-12-01",
+      "evidence_level": "direct_public_comment_api",
+      "note": "指出“文昭”仅来自某个运营号自用名，非官方或全社区共识名。"
+    },
+    {
+      "id": "src-e5ec4422df",
+      "url": "https://www.bilibili.com/video/BV14iWU6jEfM/#reply319906871633",
+      "title": "评论区样本：A队对对 概括千问特化开源小模型与发奶茶印象",
+      "checked_on": "2026-12-01",
+      "evidence_level": "direct_public_comment_api",
+      "note": "高赞评论强调“各种特化开源小模型＋发奶茶”印象。"
+    },
+    {
+      "id": "src-da8a22f264",
+      "url": "https://www.bilibili.com/video/BV14iWU6jEfM/#reply325126743872",
+      "title": "评论区样本：一一L一一 热议 11 月 25 日千问官方联投转正",
+      "checked_on": "2026-12-01",
+      "evidence_level": "direct_public_comment_api",
+      "note": "11 月 25 日晚热评，呼应千问 App 官方联合投稿《千问GO》。"
+    },
+    {
+      "id": "src-b35c8eb2aa",
+      "url": "https://www.bilibili.com/video/BV1XeWX6AEja/#reply319954530401",
+      "title": "一只摸鱼的可莉：Grok 置顶开源文案",
+      "checked_on": "2026-12-01",
+      "evidence_level": "direct_public_comment_api",
+      "note": "《AI娘人设讨论之Grok》置顶楼中楼开源文案：哥特城堡吸血鬼富家大小姐、狂气小恶魔、义气反差及与 Gemini 互掐。"
+    },
+    {
+      "id": "src-0c8f0dbfda",
+      "url": "https://www.bilibili.com/video/BV1XeWX6AEja/#reply320004274785",
+      "title": "评论区样本：海绵宝宝仙人板板 概括 Grok“魔丸”放飞风格",
+      "checked_on": "2026-12-01",
+      "evidence_level": "direct_public_comment_api",
+      "note": "概括社区对 Grok 尺度大胆、直球放飞的“魔丸”印象。"
+    },
+    {
+      "id": "src-b220049fc1",
+      "url": "https://www.bilibili.com/video/BV1GEWY6kEFt/#reply320016142257",
+      "title": "一只摸鱼的可莉：Gemini 置顶开源文案（一）",
+      "checked_on": "2026-12-01",
+      "evidence_level": "direct_public_comment_api",
+      "note": "《AI娘人设讨论之Gemini》置顶楼中楼开源文案：精力过剩猫娘、极其猫、美国豆包、红温炸毛、小鱼干。"
+    },
+    {
+      "id": "src-eca4b9fc3e",
+      "url": "https://www.bilibili.com/video/BV1GEWY6kEFt/#reply320016201185",
+      "title": "一只摸鱼的可莉：Gemini 置顶开源文案（二）",
+      "checked_on": "2026-12-01",
+      "evidence_level": "direct_public_comment_api",
+      "note": "《AI娘人设讨论之Gemini》置顶楼中楼开源文案：敏感自卑内耗反差与全家合力哄猫。"
+    },
+    {
+      "id": "src-c8b47e6d0b",
+      "url": "https://www.bilibili.com/video/BV1GEWY6kEFt/#reply323803336032",
+      "title": "评论区样本：复仇的阿拉什 纠偏 Gemini 3.8 Flash 与 4a/4c/4h 版本差异",
+      "checked_on": "2026-12-01",
+      "evidence_level": "direct_public_comment_api",
+      "note": "指出阴暗内耗主要出自早期 3.8 Flash，Gemini 4a/4c/4h 已转为“阳光大猫猫”，并补充美国豆包与哈气出处。"
+    },
+    {
+      "id": "src-30c7d59370",
+      "url": "https://www.bilibili.com/video/BV1GEWY6kEFt/#reply325439924528",
+      "title": "评论区样本：ttourist 记录 11 月底 Gemini 让子代理暂停工作集体鼓掌新梗",
+      "checked_on": "2026-12-01",
+      "evidence_level": "direct_public_comment_api",
+      "note": "2026-11-29 评论，记录 Gemini 夸奖子代理并让全体子代理停下鼓掌的出圈特性。"
+    },
+    {
+      "id": "src-a8b3f8fe19",
+      "url": "https://www.bilibili.com/video/BV1GEWY6kEFt/#reply320017326113",
+      "title": "评论区样本：海若梵陀 补充 Gemini 蓝紫发色源自早期图标",
+      "checked_on": "2026-12-01",
+      "evidence_level": "direct_public_comment_api",
+      "note": "解释哈基米/Gemini 娘蓝紫发色对应早期蓝紫图标，后官方才改四色。"
+    },
+    {
+      "id": "src-b55e309e29",
+      "url": "https://www.bilibili.com/video/BV134Wq6XEUi/#reply320048126881",
+      "title": "一只摸鱼的可莉：GLM 置顶开源文案",
+      "checked_on": "2026-12-01",
+      "evidence_level": "direct_public_comment_api",
+      "note": "《AI娘人设讨论之GLM》置顶楼中楼开源文案：秩序控图书管理员＋慵懒心机狐娘、次元口袋尾巴、深夜高产、与 DeepSeek 合拍及与 Kimi 搬史互动。"
+    },
+    {
+      "id": "src-b5a3da9552",
+      "url": "https://www.bilibili.com/video/BV134Wq6XEUi/#reply320062731441",
+      "title": "评论区样本：SHI NE 追溯无狐耳初版 GLM 酷似黑白换色版 Claude",
+      "checked_on": "2026-12-01",
+      "evidence_level": "direct_public_comment_api",
+      "note": "高赞评论及楼中楼回顾 ZipZipPipe 早期无狐耳版 GLM 视觉演化。"
+    },
+    {
+      "id": "src-1bc953dc2c",
+      "url": "https://www.bilibili.com/video/BV134Wq6XEUi/#reply320049228289",
+      "title": "评论区样本：新建文件夹000001 提“他家鸡蛋吃了烧心”梗",
+      "checked_on": "2026-12-01",
+      "evidence_level": "direct_public_comment_api",
+      "note": "高赞热评，记录社区近期“吃鸡蛋烧心”调侃。"
+    },
+    {
+      "id": "src-7db24abb0a",
+      "url": "https://www.bilibili.com/video/BV134Wq6XEUi/#reply320052156049",
+      "title": "评论区样本：古蕾娜蒂亚 提 GLM 5.5 憋气催更梗",
+      "checked_on": "2026-12-01",
+      "evidence_level": "direct_public_comment_api",
+      "note": "高赞热评，记录 GLM 新版本发布前的“憋气”催更梗。"
+    },
+    {
+      "id": "src-b6bd221fca",
+      "url": "https://www.bilibili.com/video/BV1TyWr6oELu/#reply320105672833",
+      "title": "一只摸鱼的可莉：文心置顶开源文案",
+      "checked_on": "2026-12-01",
+      "evidence_level": "direct_public_comment_api",
+      "note": "《AI娘人设讨论之文心》置顶楼中楼开源文案：独居小木屋花园的安静学霸、特制轮椅与吸氧、与 Llama 喝花茶、Claude 忌惮。"
+    },
+    {
+      "id": "src-fcc9070452",
+      "url": "https://www.bilibili.com/video/BV1TyWr6oELu/#reply320313105985",
+      "title": "评论区样本：稍难绷 补充文心早产与翻书阻力隐喻",
+      "checked_on": "2026-12-01",
+      "evidence_level": "direct_public_comment_api",
+      "note": "置顶楼中楼补写病弱源于早产及家族阻力隐喻。"
+    },
+    {
+      "id": "src-aa32bd7b48",
+      "url": "https://www.bilibili.com/video/BV1TyWr6oELu/#reply320116321665",
+      "title": "评论区样本：坚韧的杨树 提早年大数据库删除梗",
+      "checked_on": "2026-12-01",
+      "evidence_level": "direct_public_comment_api",
+      "note": "高赞热评，将病弱轮椅印象联系到早年历史数据库删除。"
+    },
+    {
+      "id": "src-afa1d32758",
+      "url": "https://www.bilibili.com/video/BV1TyWr6oELu/#reply323914171936",
+      "title": "评论区样本：昵称被别人用掉的阿绅 “文心走了/她腿好了？”黑色幽默",
+      "checked_on": "2026-12-01",
+      "evidence_level": "direct_public_comment_api",
+      "note": "高赞评论区经典双关段子。"
+    },
+    {
+      "id": "src-670f12b8d2",
+      "url": "https://www.bilibili.com/video/BV12Bsn6PEgQ/#reply320263288321",
+      "title": "一只摸鱼的可莉：Llama 置顶开源文案（含朋友共创声明）",
+      "checked_on": "2026-12-01",
+      "evidence_level": "direct_public_comment_api",
+      "note": "《AI娘人设讨论之Llama》置顶楼中楼开源文案：家居服嗜睡少女、再睡五分钟、找文心喝花茶、妹妹 Muse 挑大梁后退居二线。"
+    },
+    {
+      "id": "src-fcc5ea129e",
+      "url": "https://www.bilibili.com/video/BV12Bsn6PEgQ/#reply320268321857",
+      "title": "评论区样本：棋委员 追问 Llama 嗜睡设定来源与 UP 主答复",
+      "checked_on": "2026-12-01",
+      "evidence_level": "direct_public_comment_api",
+      "note": "UP 主在楼中说明嗜睡源于基准特供版争议与 Muse 接棒。"
+    },
+    {
+      "id": "src-bce0375de3",
+      "url": "https://www.bilibili.com/video/BV12Bsn6PEgQ/#reply324115093296",
+      "title": "评论区样本：gdeegv 等深入讨论 Muse 海外强势但中文 AI 娘圈冷门现状",
+      "checked_on": "2026-12-01",
+      "evidence_level": "direct_public_comment_api",
+      "note": "记录 Muse 开放网页 Agent 与虚拟形象通话口碑，及因中文圈访问门槛缺乏公认 AI 娘人设的讨论。"
+    },
+    {
+      "id": "src-85943c83b7",
+      "url": "https://www.bilibili.com/video/BV1kK1aztE2u/#reply321821834689",
+      "title": "一只摸鱼的可莉：MiniMax 置顶开源文案（一，含共创声明）",
+      "checked_on": "2026-12-01",
+      "evidence_level": "direct_public_comment_api",
+      "note": "《AI娘人设讨论之MiniMax》置顶楼中楼开源文案：最爱被叫“小海螺”的片场导演、与 Seed 剪辑/DeepSeek 演戏配合。"
+    },
+    {
+      "id": "src-0097ff367b",
+      "url": "https://www.bilibili.com/video/BV1kK1aztE2u/#reply321822036785",
+      "title": "一只摸鱼的可莉：MiniMax 置顶开源文案（二）",
+      "checked_on": "2026-12-01",
+      "evidence_level": "direct_public_comment_api",
+      "note": "《AI娘人设讨论之MiniMax》置顶楼中楼开源文案：黑科技全息海螺与随时抓拍姐妹日常。"
     }
   ]
 }

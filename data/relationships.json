@@ -1,5 +1,5 @@
 {
-  "checked_on": "2026-10-21",
+  "checked_on": "2026-12-01",
   "relations": [
     {
       "id": "roommates-ds-gpt",
@@ -393,6 +393,169 @@
       "canon_status": "仅适用于这一作品或系列的虚构关系，不外推为所有AI娘创作共通设定。",
       "source_ids": [
         "src-52255dbb55"
+      ]
+    },
+    {
+      "id": "s9540033-gpt-claude-frenemies",
+      "character_ids": [
+        "gpt",
+        "claude"
+      ],
+      "other_participants": [],
+      "relation": "唱白脸大姐头与唱红脸二姐的相爱相杀损友关系",
+      "series": "一只摸鱼的可莉·合集·AI娘人设",
+      "video_id": "BV1CvWg6aEEp",
+      "url": "https://www.bilibili.com/video/BV1CvWg6aEEp/",
+      "seconds": [
+        44
+      ],
+      "evidence": "GPT 集 00:44 展示白龙娘抱吉他与 Claude 同框（标“PS：其实感情超好”）；GPT 与 Claude 两集置顶开源文案均写明二人见面吵架、分开想念、遇事真帮忙。",
+      "scope": "creator_open_source_script_and_sampled_frames",
+      "canon_status": "仅适用于《合集·AI娘人设》单系列社区归纳，不外推为全社区共通正统设定。",
+      "source_ids": [
+        "src-ce9a139808",
+        "src-c0379d88a3",
+        "src-3c0ba0baab"
+      ]
+    },
+    {
+      "id": "s9540033-grok-gemini-rivals",
+      "character_ids": [
+        "grok",
+        "gemini"
+      ],
+      "other_participants": [
+        "gpt",
+        "claude"
+      ],
+      "relation": "互相看不顺眼日常掐架、但遇挫仍会一起哄人的欢喜冤家",
+      "series": "一只摸鱼的可莉·合集·AI娘人设",
+      "video_id": "BV1XeWX6AEja",
+      "url": "https://www.bilibili.com/video/BV1XeWX6AEja/",
+      "seconds": [
+        178
+      ],
+      "evidence": "Grok 集 02:58 展示两人掐架被 GPT 和 Claude 按住的四格同人漫；Gemini 集置顶开源文案另写 Gemini 钻猫窝内耗时连 Grok 也会一起帮忙哄。",
+      "scope": "creator_open_source_script_and_sampled_frames",
+      "canon_status": "仅适用于《合集·AI娘人设》单系列社区归纳，不外推为全社区共通正统设定。",
+      "source_ids": [
+        "src-80449526fb",
+        "src-b35c8eb2aa",
+        "src-eca4b9fc3e"
+      ]
+    },
+    {
+      "id": "s9540033-kimi-glm-counterbalance",
+      "character_ids": [
+        "kimi",
+        "glm"
+      ],
+      "other_participants": [],
+      "relation": "私下最熟、由 Kimi 在日常克制爱恶作剧 GLM 的挚友组合",
+      "series": "一只摸鱼的可莉·合集·AI娘人设",
+      "video_id": "BV1LGWy6jE6e",
+      "url": "https://www.bilibili.com/video/BV1LGWy6jE6e/",
+      "seconds": [
+        104,
+        168
+      ],
+      "evidence": "Kimi 集 01:44/02:48 与 GLM 集 03:03 均出现双人常规及 Q 版互动图；两集置顶开源文案互证 GLM 爱给 Kimi 搬史恶作剧、私下关系最好且日常被 Kimi 克制。",
+      "scope": "creator_open_source_script_and_sampled_frames",
+      "canon_status": "仅适用于《合集·AI娘人设》单系列社区归纳，不外推为全社区共通正统设定。",
+      "source_ids": [
+        "src-10b724f79a",
+        "src-432a73b63c",
+        "src-b55e309e29"
+      ]
+    },
+    {
+      "id": "s9540033-glm-deepseek-work-pair",
+      "character_ids": [
+        "glm",
+        "deepseek"
+      ],
+      "other_participants": [],
+      "relation": "一个重秩序整理、一个重思维发散的工作拍档",
+      "series": "一只摸鱼的可莉·合集·AI娘人设",
+      "video_id": "BV134Wq6XEUi",
+      "url": "https://www.bilibili.com/video/BV134Wq6XEUi/",
+      "seconds": [
+        78
+      ],
+      "evidence": "GLM 集置顶开源文案写明 GLM 工作冷静知性、注重秩序与精算笔记，与思维发散的 DeepSeek 合作最为合拍。",
+      "scope": "creator_open_source_script_and_sampled_frames",
+      "canon_status": "仅适用于《合集·AI娘人设》单系列社区归纳，不外推为全社区共通正统设定。",
+      "source_ids": [
+        "src-d8c6561609",
+        "src-b55e309e29"
+      ]
+    },
+    {
+      "id": "s9540033-wenxin-llama-garden-tea",
+      "character_ids": [
+        "wenxin",
+        "llama"
+      ],
+      "other_participants": [],
+      "relation": "在温室小花园安静喝花茶与小憩的挚友",
+      "series": "一只摸鱼的可莉·合集·AI娘人设",
+      "video_id": "BV12Bsn6PEgQ",
+      "url": "https://www.bilibili.com/video/BV12Bsn6PEgQ/",
+      "seconds": [
+        98
+      ],
+      "evidence": "Llama 集 01:38 展示二人于温室花茶桌并坐插画；文心集与 Llama 集置顶开源文案均称两人关系最好，常在花园默默喝花茶。",
+      "scope": "creator_open_source_script_and_sampled_frames",
+      "canon_status": "仅适用于《合集·AI娘人设》单系列整理（Llama 集明示含朋友共创），不外推为全社区共通设定。",
+      "source_ids": [
+        "src-98d8309a58",
+        "src-b6bd221fca",
+        "src-670f12b8d2"
+      ]
+    },
+    {
+      "id": "s9540033-llama-muse-sisters",
+      "character_ids": [
+        "llama",
+        "muse"
+      ],
+      "other_participants": [],
+      "relation": "妹妹成长挑大梁后姐姐退居二线的和睦姐妹",
+      "series": "一只摸鱼的可莉·合集·AI娘人设",
+      "video_id": "BV12Bsn6PEgQ",
+      "url": "https://www.bilibili.com/video/BV12Bsn6PEgQ/",
+      "seconds": [
+        111
+      ],
+      "evidence": "Llama 集 01:51 截取 Meta 推出 Muse Spark 报道，置顶开源文案将“妹妹 Muse 挑大梁”设为 Llama 安心退居二线嗜睡的剧情动因，并称姐妹关系融洽。",
+      "scope": "creator_open_source_script_and_sampled_frames",
+      "canon_status": "仅适用于《合集·AI娘人设》单系列共创整理，不代表官方家族关系或全社区共识。",
+      "source_ids": [
+        "src-98d8309a58",
+        "src-670f12b8d2"
+      ]
+    },
+    {
+      "id": "s9540033-minimax-seed-deepseek-crew",
+      "character_ids": [
+        "minimax",
+        "seed",
+        "deepseek"
+      ],
+      "other_participants": [],
+      "relation": "片场导演（小海螺）、剪辑搭档（Seed）与乐于试镜参演的演员（DeepSeek）",
+      "series": "一只摸鱼的可莉·合集·AI娘人设",
+      "video_id": "BV1kK1aztE2u",
+      "url": "https://www.bilibili.com/video/BV1kK1aztE2u/",
+      "seconds": [
+        139
+      ],
+      "evidence": "MiniMax 集 02:19 展示小海螺坐导演位给试镜的 DeepSeek 鲸鱼娘讲戏同人图；置顶开源文案写明其剪辑上与 Seed 配合默契、拍摄上 DeepSeek 乐于参演。",
+      "scope": "creator_open_source_script_and_sampled_frames",
+      "canon_status": "仅适用于《合集·AI娘人设》单系列共创整理，不外推为全社区共通设定。",
+      "source_ids": [
+        "src-fa4d89bc9c",
+        "src-85943c83b7"
       ]
     }
   ]

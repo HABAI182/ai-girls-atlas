@@ -51,3 +51,7 @@
 选择角色页中的一个作者版本再使用；本库原创口吻不反向归给视觉原作者。
 
 [真实对话样本的当前状态与记录格式](real-dialogue-samples.md)。
+
+## 《AI娘人设》合集与评论区补充（2026-12-01）
+
+一只摸鱼的可莉《AI娘人设讨论之Seed（豆包）》（[BV1JGWj6kEyN](https://www.bilibili.com/video/BV1JGWj6kEyN/)）置顶开源文案将豆包按画风拆成“立体普通版啥包/糖包—奶黄包—偏科艺术二次元豆姐”三层并与 Seed 本体区分；评论区另指出大量 AI 娘短视频由豆包/即梦/Seedance 生成，衍生出“吃草产奶”幕后劳模印象。 完整抽帧时间戳与评论楼层入口见[《AI娘人设》合集 12 集考据](../../docs/20-persona-series-and-community-discussions-2026-12-01.md#ep-seed)。

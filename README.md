@@ -30,6 +30,8 @@
 
 **[千问官方联动、跨角色二创与 12 月初动态](docs/19-official-adoption-works-voices-and-news-2026-12-01.md)**收录千问官方《千问GO》、12 条抽帧二创与 11 段直接音轨分析、12 条新产品动态，以及 Muse、Suno、GLM 5.4、Gemini 4、Clipstral 等新立绘与分支线索。
 
+**[《AI娘人设》合集 12 集与评论区人设考据](docs/20-persona-series-and-community-discussions-2026-12-01.md)**系统补录一只摸鱼的可莉 12 集人设整理（含 10 条新增抽帧视频、全 12 集置顶开源文案、90 条新采评论样本与读者版本纠偏），覆盖 DeepSeek、Claude、GPT、Seed/豆包、Kimi、千问、Grok、Gemini、GLM、文心、Llama、MiniMax 与 Muse。
+
 ## 想找什么
 
 | 目标 | 入口 |
@@ -43,9 +45,9 @@
 ## 当前收录
 
 <!-- generated:stats:start -->
-**54 个角色及关联条目 · 85 份本地参考文件 · 182 条视频 · 662 个来源入口 · 14 组下载素材**
+**54 个角色及关联条目 · 85 份本地参考文件 · 192 条视频 · 717 个来源入口 · 14 组下载素材**
 
-社区印象：15 个角色、69 条记录；另有 117 句本库原创对白。数量口径见[收录统计](docs/collection-status.md)。
+社区印象：16 个角色、85 条记录；另有 117 句本库原创对白。数量口径见[收录统计](docs/collection-status.md)。
 <!-- generated:stats:end -->
 
 社区印象、单作者设定和本库原创创作建议分别标注。视频逐条注明完整观看、抽帧、元数据或评论采样范围；已有研究不等于所有视频均已完整观看或试听。

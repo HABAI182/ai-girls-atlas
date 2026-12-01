@@ -51,3 +51,7 @@
 选择角色页中的一个作者版本再使用；本库原创口吻不反向归给视觉原作者。
 
 [真实对话样本的当前状态与记录格式](real-dialogue-samples.md)。
+
+## 《AI娘人设》合集与评论区补充（2026-12-01）
+
+一只摸鱼的可莉《AI娘人设讨论之GPT》（[BV1CvWg6aEEp](https://www.bilibili.com/video/BV1CvWg6aEEp/)）置顶开源文案采用单一社区生态线：家中大姐头与定海神针、情绪稳定唱白脸、重反复打磨细节、与 Claude 相爱相杀；脆弱点是没人找她或出错时会用龙翼裹住自己小声哭，被夸时尾巴翘起。 完整抽帧时间戳与评论楼层入口见[《AI娘人设》合集 12 集考据](../../docs/20-persona-series-and-community-discussions-2026-12-01.md#ep-gpt)。

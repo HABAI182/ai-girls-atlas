@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
-  "checked_on": "2026-11-19",
+  "checked_on": "2026-12-01",
   "scope": "社区已经出现的外号、刻板印象、口头禅、食物、财富、家庭、关系和工作习惯；与本库原创人设分别存放。",
-  "method": "复用已有视频观察；新增7个B站评论接口的21条公开样本、论坛楼层、贴吧话题摘要和单作者作品。未全量抓取评论。",
+  "method": "复用已有视频观察；2026-10-21 采样的 7 个 B 站视频 21 条公开评论，加 2026-12-01 对《合集·AI娘人设》全 12 集采样的 48 条主评与 42 条置顶楼中楼（含全 12 集置顶开源文案），共计 19 个视频、111 条公开评论样本，并结合论坛楼层、贴吧摘要与单作者作品。未全量抓取评论。",
   "records": [
     {
       "id": "community-doubao-01",
@@ -1852,6 +1852,731 @@
           "checked_on": "2026-12-01"
         }
       ]
+    },
+    {
+      "id": "community-s9540033-deepseek-origin-and-limits",
+      "character_id": "deepseek",
+      "label": "大肥鱼梗图溯源与“宽容并非无限”的读者纠偏",
+      "dimension": "评论区讨论/人设边界",
+      "summary": "在《AI娘人设讨论之DeepSeek》将“吃白饭大肥鱼”拆为家族救赎与纯社区团宠两线后，高赞评论追溯白饭/外包千问/拿 token 玩游戏等梗源自早期真实使用截图；另一读者反驳“没人忍心责怪”，指出实际使用中犯错会被记账、压缩上下文或切换替代。",
+      "support_scope": "《合集·AI娘人设》文案与评论区多人讨论",
+      "claim_type": "community_impression_not_product_fact",
+      "checked_on": "2026-12-01",
+      "evidence": [
+        {
+          "source_id": "src-e1f4f9f929",
+          "url": "https://www.bilibili.com/video/BV16qWM6WEfe/#reply319859430865",
+          "platform": "Bilibili",
+          "kind": "comment",
+          "video_id": "BV16qWM6WEfe",
+          "locator": "评论ID 319859430865",
+          "author": "V生素汐额wwwwwwww",
+          "published_at": "2026-11-11T15:54:00+08:00",
+          "comment_id": 319859430865,
+          "likes_snapshot": 55,
+          "checked_on": "2026-12-01"
+        },
+        {
+          "source_id": "src-9347d12e4f",
+          "url": "https://www.bilibili.com/video/BV16qWM6WEfe/#reply319782358881",
+          "platform": "Bilibili",
+          "kind": "comment",
+          "video_id": "BV16qWM6WEfe",
+          "locator": "评论ID 319782358881",
+          "author": "时之城の哦鲸鲸",
+          "published_at": "2026-11-10T18:32:00+08:00",
+          "comment_id": 319782358881,
+          "likes_snapshot": 3,
+          "checked_on": "2026-12-01"
+        },
+        {
+          "source_id": "src-58e9b2d005",
+          "url": "https://www.bilibili.com/video/BV16qWM6WEfe/#reply319927167681",
+          "platform": "Bilibili",
+          "kind": "comment",
+          "video_id": "BV16qWM6WEfe",
+          "locator": "置顶楼中楼开源文案 319927167681",
+          "author": "一只摸鱼的可莉",
+          "published_at": null,
+          "comment_id": 319927167681,
+          "likes_snapshot": 9,
+          "checked_on": "2026-12-01"
+        }
+      ]
+    },
+    {
+      "id": "community-s9540033-claude-grace-vs-discipline",
+      "character_id": "claude",
+      "label": "“知性优雅稳重大姐姐”与“规训/封号贵族大小姐”的解读分歧",
+      "dimension": "评论区讨论/人设演变",
+      "summary": "评论区高赞主张 Claude 更偏“知性优雅稳重的大姐姐”，而 UP 主回复强调优雅背后带“规训痕迹”；同期长评梳理其社区形象从道德高分“圣母”经“情书变封号通知”贵族大小姐、邪教皇一路演变至双人救赎线。",
+      "support_scope": "《合集·AI娘人设》两集高赞评论对照",
+      "claim_type": "community_impression_not_product_fact",
+      "checked_on": "2026-12-01",
+      "evidence": [
+        {
+          "source_id": "src-4a7270edb9",
+          "url": "https://www.bilibili.com/video/BV1E7WT67Eod/#reply319784683249",
+          "platform": "Bilibili",
+          "kind": "comment",
+          "video_id": "BV1E7WT67Eod",
+          "locator": "评论ID 319784683249",
+          "author": "大盗魔理沙丶",
+          "published_at": "2026-11-10T18:55:00+08:00",
+          "comment_id": 319784683249,
+          "likes_snapshot": 101,
+          "checked_on": "2026-12-01"
+        },
+        {
+          "source_id": "src-d3d3bbde75",
+          "url": "https://www.bilibili.com/video/BV1E7WT67Eod/#reply319927321681",
+          "platform": "Bilibili",
+          "kind": "comment",
+          "video_id": "BV1E7WT67Eod",
+          "locator": "置顶楼中楼开源文案 319927321681",
+          "author": "一只摸鱼的可莉",
+          "published_at": null,
+          "comment_id": 319927321681,
+          "likes_snapshot": 16,
+          "checked_on": "2026-12-01"
+        },
+        {
+          "source_id": "src-e1f4f9f929",
+          "url": "https://www.bilibili.com/video/BV16qWM6WEfe/#reply319859430865",
+          "platform": "Bilibili",
+          "kind": "comment",
+          "video_id": "BV16qWM6WEfe",
+          "locator": "评论ID 319859430865",
+          "author": "V生素汐额wwwwwwww",
+          "published_at": "2026-11-11T15:54:00+08:00",
+          "comment_id": 319859430865,
+          "likes_snapshot": 55,
+          "checked_on": "2026-12-01"
+        }
+      ]
+    },
+    {
+      "id": "community-s9540033-claude-gemini-supervision",
+      "character_id": "claude",
+      "label": "Google 投资与 Antigravity 调用衍生“Gemini 监督 Claude 干活”梗",
+      "dimension": "跨角色关系梗",
+      "summary": "Claude 集评论区最高赞楼层结合 Google 投资 Anthropic 以及 Antigravity 工具可调用 Claude 的产品背景，衍生出“Gemini 监督 Claude 干活”的跨角色互动新梗。",
+      "support_scope": "单视频高赞主评与楼中楼（222 赞 / 105 赞）",
+      "claim_type": "community_impression_not_product_fact",
+      "checked_on": "2026-12-01",
+      "evidence": [
+        {
+          "source_id": "src-8bd4dff227",
+          "url": "https://www.bilibili.com/video/BV1E7WT67Eod/#reply319902404257",
+          "platform": "Bilibili",
+          "kind": "comment",
+          "video_id": "BV1E7WT67Eod",
+          "locator": "评论ID 319902404257 及楼中楼",
+          "author": "叶凌空_",
+          "published_at": "2026-11-11T23:55:00+08:00",
+          "comment_id": 319902404257,
+          "likes_snapshot": 222,
+          "checked_on": "2026-12-01"
+        }
+      ]
+    },
+    {
+      "id": "community-s9540033-gpt-elder-sister-wings",
+      "character_id": "gpt",
+      "label": "大姐头定海神针与“用龙翼裹住自己小声哭”的脆弱反差",
+      "dimension": "单作者人设整理",
+      "summary": "《AI娘人设讨论之GPT》开源文案将白龙娘定位为年龄最大的大姐头与情绪稳定定海神针，家里唱白脸、工作反复打磨细节；脆弱点在于没人找她帮忙或出错时会自我怀疑、用龙翼把自己裹起来小声哭，被夸时尾巴会翘起。",
+      "support_scope": "单系列开源整理文案（BV1CvWg6aEEp）",
+      "claim_type": "community_impression_not_product_fact",
+      "checked_on": "2026-12-01",
+      "evidence": [
+        {
+          "source_id": "src-c0379d88a3",
+          "url": "https://www.bilibili.com/video/BV1CvWg6aEEp/#reply319927440113",
+          "platform": "Bilibili",
+          "kind": "comment",
+          "video_id": "BV1CvWg6aEEp",
+          "locator": "置顶楼中楼开源文案 319927440113",
+          "author": "一只摸鱼的可莉",
+          "published_at": null,
+          "comment_id": 319927440113,
+          "likes_snapshot": 12,
+          "checked_on": "2026-12-01"
+        }
+      ]
+    },
+    {
+      "id": "community-s9540033-seed-art-idol-split",
+      "character_id": "seed",
+      "label": "“去掉傻子设定、强化艺术长板的豆包”与头壳皮套双说",
+      "dimension": "形态区分/评论区共识",
+      "summary": "Seed（豆包）集将 Seed 本体定位为唱跳艺术系人气偶像、极抗压，保留“与豆包独立”和“豆包是其逗乐头壳皮套”双说；高赞评论将其凝练为“去掉傻子设定强化艺术长板的豆包”，获 UP 主认同。",
+      "support_scope": "《合集·AI娘人设》文案与高赞评论",
+      "claim_type": "community_impression_not_product_fact",
+      "checked_on": "2026-12-01",
+      "evidence": [
+        {
+          "source_id": "src-45b9107b0d",
+          "url": "https://www.bilibili.com/video/BV1JGWj6kEyN/#reply319842434241",
+          "platform": "Bilibili",
+          "kind": "comment",
+          "video_id": "BV1JGWj6kEyN",
+          "locator": "评论ID 319842434241",
+          "author": "棋委员",
+          "published_at": "2026-11-11T12:00:00+08:00",
+          "comment_id": 319842434241,
+          "likes_snapshot": 82,
+          "checked_on": "2026-12-01"
+        },
+        {
+          "source_id": "src-1b9000d75a",
+          "url": "https://www.bilibili.com/video/BV1JGWj6kEyN/#reply319927471777",
+          "platform": "Bilibili",
+          "kind": "comment",
+          "video_id": "BV1JGWj6kEyN",
+          "locator": "置顶楼中楼开源文案 319927471777",
+          "author": "一只摸鱼的可莉",
+          "published_at": null,
+          "comment_id": 319927471777,
+          "likes_snapshot": 1,
+          "checked_on": "2026-12-01"
+        }
+      ]
+    },
+    {
+      "id": "community-s9540033-doubao-video-workhorse-tiers",
+      "character_id": "doubao",
+      "label": "立体糖包/奶黄包/二次元豆姐分层，及“吃草产奶”幕后生成劳模",
+      "dimension": "形态区分/使用体验",
+      "summary": "除把豆包按画风拆成“立体啥包/糖包—奶黄包—偏科艺术二次元豆姐”三层外，评论区指出大量 AI 娘短视频本身由豆包/即梦/Seedance 生成，衍生出“吃草产奶、干活最卖力”的幕后劳模印象。",
+      "support_scope": "《合集·AI娘人设》文案与评论区补充",
+      "claim_type": "community_impression_not_product_fact",
+      "checked_on": "2026-12-01",
+      "evidence": [
+        {
+          "source_id": "src-520e36b5d2",
+          "url": "https://www.bilibili.com/video/BV1JGWj6kEyN/#reply320922661729",
+          "platform": "Bilibili",
+          "kind": "comment",
+          "video_id": "BV1JGWj6kEyN",
+          "locator": "评论ID 320922661729",
+          "author": "Eris丶D",
+          "published_at": "2026-11-21T23:52:00+08:00",
+          "comment_id": 320922661729,
+          "likes_snapshot": 26,
+          "checked_on": "2026-12-01"
+        },
+        {
+          "source_id": "src-b7c71122fe",
+          "url": "https://www.bilibili.com/video/BV1JGWj6kEyN/#reply319927395889",
+          "platform": "Bilibili",
+          "kind": "comment",
+          "video_id": "BV1JGWj6kEyN",
+          "locator": "置顶楼中楼开源文案 319927395889",
+          "author": "一只摸鱼的可莉",
+          "published_at": null,
+          "comment_id": 319927395889,
+          "likes_snapshot": 2,
+          "checked_on": "2026-12-01"
+        },
+        {
+          "source_id": "src-ee05745e58",
+          "url": "https://www.bilibili.com/video/BV1JGWj6kEyN/#reply319927408145",
+          "platform": "Bilibili",
+          "kind": "comment",
+          "video_id": "BV1JGWj6kEyN",
+          "locator": "置顶楼中楼开源文案 319927408145",
+          "author": "一只摸鱼的可莉",
+          "published_at": null,
+          "comment_id": 319927408145,
+          "likes_snapshot": 51,
+          "checked_on": "2026-12-01"
+        }
+      ]
+    },
+    {
+      "id": "community-s9540033-kimi-rock-and-subversions",
+      "character_id": "kimi",
+      "label": "“月之暗面摇滚女”、登月者订阅梗与 K2.6/K3.1 子版本性格分歧",
+      "dimension": "评论区补充/版本差异",
+      "summary": "Kimi 集提出“吹笛温柔表层 vs 摇滚中二月之暗面”反差；评论区进一步追溯摇滚设定对应 Pink Floyd 与创始人乐队/K3 自述，补充“嘉欣同学/登月者”梗，并提醒 K2.6 爱抬杠说教与 3.1 偏抽象等各代版本性格差异巨大。",
+      "support_scope": "《合集·AI娘人设》文案与多条百赞评论",
+      "claim_type": "community_impression_not_product_fact",
+      "checked_on": "2026-12-01",
+      "evidence": [
+        {
+          "source_id": "src-26101427e4",
+          "url": "https://www.bilibili.com/video/BV1LGWy6jE6e/#reply323647205904",
+          "platform": "Bilibili",
+          "kind": "comment",
+          "video_id": "BV1LGWy6jE6e",
+          "locator": "评论ID 323647205904",
+          "author": "大尾巴米格",
+          "published_at": "2026-11-11T19:54:00+08:00",
+          "comment_id": 323647205904,
+          "likes_snapshot": 137,
+          "checked_on": "2026-12-01"
+        },
+        {
+          "source_id": "src-c1555de8d4",
+          "url": "https://www.bilibili.com/video/BV1LGWy6jE6e/#reply323649926576",
+          "platform": "Bilibili",
+          "kind": "comment",
+          "video_id": "BV1LGWy6jE6e",
+          "locator": "评论ID 323649926576",
+          "author": "汝等何秀之",
+          "published_at": "2026-11-11T20:23:00+08:00",
+          "comment_id": 323649926576,
+          "likes_snapshot": 158,
+          "checked_on": "2026-12-01"
+        },
+        {
+          "source_id": "src-596b5540b7",
+          "url": "https://www.bilibili.com/video/BV1LGWy6jE6e/#reply323640571408",
+          "platform": "Bilibili",
+          "kind": "comment",
+          "video_id": "BV1LGWy6jE6e",
+          "locator": "评论ID 323640571408",
+          "author": "极端与平均",
+          "published_at": "2026-11-11T18:45:00+08:00",
+          "comment_id": 323640571408,
+          "likes_snapshot": 111,
+          "checked_on": "2026-12-01"
+        },
+        {
+          "source_id": "src-432a73b63c",
+          "url": "https://www.bilibili.com/video/BV1LGWy6jE6e/#reply319927560161",
+          "platform": "Bilibili",
+          "kind": "comment",
+          "video_id": "BV1LGWy6jE6e",
+          "locator": "置顶楼中楼开源文案 319927560161",
+          "author": "一只摸鱼的可莉",
+          "published_at": null,
+          "comment_id": 319927560161,
+          "likes_snapshot": 21,
+          "checked_on": "2026-12-01"
+        }
+      ]
+    },
+    {
+      "id": "community-s9540033-qwen-wenzhao-dispute-and-models",
+      "character_id": "qwen",
+      "label": "“文昭”单号命名争议、“特化开源小模型＋发奶茶”与 11-25 转正热议",
+      "dimension": "命名考据/评论区讨论",
+      "summary": "针对千问集提及的“文昭”之名，评论区考据指出该称呼仅来自单个千问运营号自用，非官方或社区通名；高赞评论同时强调“各种特化开源小模型＋发奶茶”印象，并于 11 月 25 日起热议官方联投《千问GO》“转正”。ZipZipPipe 亦在置顶楼留言“大大方方编”。",
+      "support_scope": "单视频文案、视觉原作者回复与多条高赞评论",
+      "claim_type": "community_impression_not_product_fact",
+      "checked_on": "2026-12-01",
+      "evidence": [
+        {
+          "source_id": "src-b99cec175f",
+          "url": "https://www.bilibili.com/video/BV14iWU6jEfM/#reply320681357281",
+          "platform": "Bilibili",
+          "kind": "comment",
+          "video_id": "BV14iWU6jEfM",
+          "locator": "评论ID 320681357281",
+          "author": "Jerry_FaGe",
+          "published_at": "2026-11-19T18:04:00+08:00",
+          "comment_id": 320681357281,
+          "likes_snapshot": 19,
+          "checked_on": "2026-12-01"
+        },
+        {
+          "source_id": "src-e5ec4422df",
+          "url": "https://www.bilibili.com/video/BV14iWU6jEfM/#reply319906871633",
+          "platform": "Bilibili",
+          "kind": "comment",
+          "video_id": "BV14iWU6jEfM",
+          "locator": "评论ID 319906871633",
+          "author": "A队对对",
+          "published_at": "2026-11-12T01:00:00+08:00",
+          "comment_id": 319906871633,
+          "likes_snapshot": 292,
+          "checked_on": "2026-12-01"
+        },
+        {
+          "source_id": "src-da8a22f264",
+          "url": "https://www.bilibili.com/video/BV14iWU6jEfM/#reply325126743872",
+          "platform": "Bilibili",
+          "kind": "comment",
+          "video_id": "BV14iWU6jEfM",
+          "locator": "评论ID 325126743872",
+          "author": "一一L一一",
+          "published_at": "2026-11-25T23:26:00+08:00",
+          "comment_id": 325126743872,
+          "likes_snapshot": 300,
+          "checked_on": "2026-12-01"
+        },
+        {
+          "source_id": "src-ee38048ea7",
+          "url": "https://www.bilibili.com/video/BV14iWU6jEfM/#reply319906196929",
+          "platform": "Bilibili",
+          "kind": "comment",
+          "video_id": "BV14iWU6jEfM",
+          "locator": "ZipZipPipe 置顶楼中楼回复 319906196929",
+          "author": "ZipZipPipe",
+          "published_at": null,
+          "comment_id": 319906196929,
+          "likes_snapshot": 23,
+          "checked_on": "2026-12-01"
+        }
+      ]
+    },
+    {
+      "id": "community-s9540033-grok-vampire-mowan",
+      "character_id": "grok",
+      "label": "哥特吸血鬼大小姐、“魔丸”直球放飞与义气反差",
+      "dimension": "人设整理/评论区印象",
+      "summary": "Grok 集将其整理为哥特城堡吸血鬼富家大小姐、狂气小恶魔，常举巨斧威胁但无实伤、画风大胆、与 Gemini 互掐但遇事真上讲义气；评论区以“魔丸”概括其直球与尺度大胆风格。",
+      "support_scope": "《合集·AI娘人设》文案与评论区反馈",
+      "claim_type": "community_impression_not_product_fact",
+      "checked_on": "2026-12-01",
+      "evidence": [
+        {
+          "source_id": "src-b35c8eb2aa",
+          "url": "https://www.bilibili.com/video/BV1XeWX6AEja/#reply319954530401",
+          "platform": "Bilibili",
+          "kind": "comment",
+          "video_id": "BV1XeWX6AEja",
+          "locator": "置顶楼中楼开源文案 319954530401",
+          "author": "一只摸鱼的可莉",
+          "published_at": null,
+          "comment_id": 319954530401,
+          "likes_snapshot": 19,
+          "checked_on": "2026-12-01"
+        },
+        {
+          "source_id": "src-0c8f0dbfda",
+          "url": "https://www.bilibili.com/video/BV1XeWX6AEja/#reply320004274785",
+          "platform": "Bilibili",
+          "kind": "comment",
+          "video_id": "BV1XeWX6AEja",
+          "locator": "评论ID 320004274785",
+          "author": "海绵宝宝仙人板板",
+          "published_at": "2026-11-13T03:44:00+08:00",
+          "comment_id": 320004274785,
+          "likes_snapshot": 39,
+          "checked_on": "2026-12-01"
+        }
+      ]
+    },
+    {
+      "id": "community-s9540033-gemini-version-shift-and-hair",
+      "character_id": "gemini",
+      "label": "3.8 Flash 抑郁内耗转向 4a/4c/4h “阳光大猫猫”，及蓝紫发色溯源",
+      "dimension": "评论区纠偏/版本演进",
+      "summary": "针对 Gemini 集重点渲染的“敏感自卑钻猫窝内耗”，评论区明确区分版本：阴暗内耗主要出自早期 3.8 Flash，而 4a/4c/4h 已偏向“阳光大猫猫”，并补充“哈气”对应安全截断；另有评论解释蓝紫发色源自早期蓝紫图标。",
+      "support_scope": "《合集·AI娘人设》文案与评论区版本纠偏",
+      "claim_type": "community_impression_not_product_fact",
+      "checked_on": "2026-12-01",
+      "evidence": [
+        {
+          "source_id": "src-c8b47e6d0b",
+          "url": "https://www.bilibili.com/video/BV1GEWY6kEFt/#reply323803336032",
+          "platform": "Bilibili",
+          "kind": "comment",
+          "video_id": "BV1GEWY6kEFt",
+          "locator": "评论ID 323803336032",
+          "author": "复仇的阿拉什",
+          "published_at": "2026-11-13T12:51:00+08:00",
+          "comment_id": 323803336032,
+          "likes_snapshot": 59,
+          "checked_on": "2026-12-01"
+        },
+        {
+          "source_id": "src-a8b3f8fe19",
+          "url": "https://www.bilibili.com/video/BV1GEWY6kEFt/#reply320017326113",
+          "platform": "Bilibili",
+          "kind": "comment",
+          "video_id": "BV1GEWY6kEFt",
+          "locator": "评论ID 320017326113",
+          "author": "海若梵陀",
+          "published_at": "2026-11-13T10:18:00+08:00",
+          "comment_id": 320017326113,
+          "likes_snapshot": 3,
+          "checked_on": "2026-12-01"
+        },
+        {
+          "source_id": "src-b220049fc1",
+          "url": "https://www.bilibili.com/video/BV1GEWY6kEFt/#reply320016142257",
+          "platform": "Bilibili",
+          "kind": "comment",
+          "video_id": "BV1GEWY6kEFt",
+          "locator": "置顶楼中楼开源文案 320016142257",
+          "author": "一只摸鱼的可莉",
+          "published_at": null,
+          "comment_id": 320016142257,
+          "likes_snapshot": 30,
+          "checked_on": "2026-12-01"
+        }
+      ]
+    },
+    {
+      "id": "community-s9540033-gemini-subagent-applause",
+      "character_id": "gemini",
+      "label": "11 月底出圈新梗：夸奖子代理并让全体子代理暂停工作集体鼓掌",
+      "dimension": "近期使用梗",
+      "summary": "2026-11-29 评论区记录 Gemini 近期出圈新特性：不仅夸奖完成工作的子代理，还会让其他所有子代理先停下手头活一起为完工的子代理欢呼鼓掌。",
+      "support_scope": "单视频评论区近期实录（38 赞，2026-11-29）",
+      "claim_type": "community_impression_not_product_fact",
+      "checked_on": "2026-12-01",
+      "evidence": [
+        {
+          "source_id": "src-30c7d59370",
+          "url": "https://www.bilibili.com/video/BV1GEWY6kEFt/#reply325439924528",
+          "platform": "Bilibili",
+          "kind": "comment",
+          "video_id": "BV1GEWY6kEFt",
+          "locator": "评论ID 325439924528",
+          "author": "ttourist",
+          "published_at": "2026-11-29T00:54:00+08:00",
+          "comment_id": 325439924528,
+          "likes_snapshot": 38,
+          "checked_on": "2026-12-01"
+        }
+      ]
+    },
+    {
+      "id": "community-s9540033-glm-fox-origin-and-memes",
+      "character_id": "glm",
+      "label": "狐娘原帖溯源、初版“黑白换色 Claude”与“吃鸡蛋烧心/5.5 憋气”梗",
+      "dimension": "设计溯源/评论区热梗",
+      "summary": "GLM 集 00:26 截取 ZipZipPipe 2026-08-14 原帖印证“狡猾公司→狐娘”一手出处，并塑造秩序控图书管理员与慵懒狐娘反差；高赞评论补记无狐耳初版酷似黑白换色版 Claude，以及近期“吃鸡蛋烧心”“5.5 憋气”等热梗。",
+      "support_scope": "视频内原帖截图、开源文案与多条百赞评论",
+      "claim_type": "community_impression_not_product_fact",
+      "checked_on": "2026-12-01",
+      "evidence": [
+        {
+          "source_id": "src-b55e309e29",
+          "url": "https://www.bilibili.com/video/BV134Wq6XEUi/#reply320048126881",
+          "platform": "Bilibili",
+          "kind": "comment",
+          "video_id": "BV134Wq6XEUi",
+          "locator": "置顶楼中楼开源文案 320048126881",
+          "author": "一只摸鱼的可莉",
+          "published_at": null,
+          "comment_id": 320048126881,
+          "likes_snapshot": 64,
+          "checked_on": "2026-12-01"
+        },
+        {
+          "source_id": "src-b5a3da9552",
+          "url": "https://www.bilibili.com/video/BV134Wq6XEUi/#reply320062731441",
+          "platform": "Bilibili",
+          "kind": "comment",
+          "video_id": "BV134Wq6XEUi",
+          "locator": "评论ID 320062731441",
+          "author": "SHI NE",
+          "published_at": "2026-11-13T19:16:00+08:00",
+          "comment_id": 320062731441,
+          "likes_snapshot": 133,
+          "checked_on": "2026-12-01"
+        },
+        {
+          "source_id": "src-1bc953dc2c",
+          "url": "https://www.bilibili.com/video/BV134Wq6XEUi/#reply320049228289",
+          "platform": "Bilibili",
+          "kind": "comment",
+          "video_id": "BV134Wq6XEUi",
+          "locator": "评论ID 320049228289",
+          "author": "新建文件夹000001",
+          "published_at": "2026-11-13T17:04:00+08:00",
+          "comment_id": 320049228289,
+          "likes_snapshot": 215,
+          "checked_on": "2026-12-01"
+        },
+        {
+          "source_id": "src-7db24abb0a",
+          "url": "https://www.bilibili.com/video/BV134Wq6XEUi/#reply320052156049",
+          "platform": "Bilibili",
+          "kind": "comment",
+          "video_id": "BV134Wq6XEUi",
+          "locator": "评论ID 320052156049",
+          "author": "古蕾娜蒂亚",
+          "published_at": "2026-11-13T17:37:00+08:00",
+          "comment_id": 320052156049,
+          "likes_snapshot": 295,
+          "checked_on": "2026-12-01"
+        }
+      ]
+    },
+    {
+      "id": "community-s9540033-wenxin-wheelchair-metaphor",
+      "character_id": "wenxin",
+      "label": "病弱轮椅学霸与评论区“早产/删库”隐喻及“她腿好了？”双关",
+      "dimension": "人设整理/评论区黑色幽默",
+      "summary": "文心集将她描绘为独居小木屋花园、坐特制轮椅吸氧的安静学霸；评论区高赞将其联系到“早产、母公司资源不足与早年删库历史”，并流行“千问：文心走了 / 肥鱼：她腿好了？”的黑色幽默段子。",
+      "support_scope": "《合集·AI娘人设》文案与多条高赞评论",
+      "claim_type": "community_impression_not_product_fact",
+      "checked_on": "2026-12-01",
+      "evidence": [
+        {
+          "source_id": "src-b6bd221fca",
+          "url": "https://www.bilibili.com/video/BV1TyWr6oELu/#reply320105672833",
+          "platform": "Bilibili",
+          "kind": "comment",
+          "video_id": "BV1TyWr6oELu",
+          "locator": "置顶楼中楼开源文案 320105672833",
+          "author": "一只摸鱼的可莉",
+          "published_at": null,
+          "comment_id": 320105672833,
+          "likes_snapshot": 42,
+          "checked_on": "2026-12-01"
+        },
+        {
+          "source_id": "src-fcc9070452",
+          "url": "https://www.bilibili.com/video/BV1TyWr6oELu/#reply320313105985",
+          "platform": "Bilibili",
+          "kind": "comment",
+          "video_id": "BV1TyWr6oELu",
+          "locator": "置顶楼中楼补充 320313105985",
+          "author": "稍难绷",
+          "published_at": null,
+          "comment_id": 320313105985,
+          "likes_snapshot": 11,
+          "checked_on": "2026-12-01"
+        },
+        {
+          "source_id": "src-aa32bd7b48",
+          "url": "https://www.bilibili.com/video/BV1TyWr6oELu/#reply320116321665",
+          "platform": "Bilibili",
+          "kind": "comment",
+          "video_id": "BV1TyWr6oELu",
+          "locator": "评论ID 320116321665",
+          "author": "坚韧的杨树",
+          "published_at": "2026-11-14T10:21:00+08:00",
+          "comment_id": 320116321665,
+          "likes_snapshot": 316,
+          "checked_on": "2026-12-01"
+        },
+        {
+          "source_id": "src-afa1d32758",
+          "url": "https://www.bilibili.com/video/BV1TyWr6oELu/#reply323914171936",
+          "platform": "Bilibili",
+          "kind": "comment",
+          "video_id": "BV1TyWr6oELu",
+          "locator": "评论ID 323914171936",
+          "author": "昵称被别人用掉的阿绅",
+          "published_at": "2026-11-14T14:04:00+08:00",
+          "comment_id": 323914171936,
+          "likes_snapshot": 271,
+          "checked_on": "2026-12-01"
+        }
+      ]
+    },
+    {
+      "id": "community-s9540033-llama-sleepy-origin",
+      "character_id": "llama",
+      "label": "“再睡五分钟”嗜睡家居少女与基准特供版争议/退居二线背景",
+      "dimension": "共创整理/评论区问答",
+      "summary": "Llama 集明示因资料稀缺含朋友共创，塑造穿家居服“再睡五分钟”、常找文心喝花茶的嗜睡少女；在评论区答复追问时，UP 主说明嗜睡源于基准特供版表现争议以及被妹妹 Muse 接棒。",
+      "support_scope": "单系列共创文案与评论区答复",
+      "claim_type": "community_impression_not_product_fact",
+      "checked_on": "2026-12-01",
+      "evidence": [
+        {
+          "source_id": "src-670f12b8d2",
+          "url": "https://www.bilibili.com/video/BV12Bsn6PEgQ/#reply320263288321",
+          "platform": "Bilibili",
+          "kind": "comment",
+          "video_id": "BV12Bsn6PEgQ",
+          "locator": "置顶楼中楼开源文案 320263288321",
+          "author": "一只摸鱼的可莉",
+          "published_at": null,
+          "comment_id": 320263288321,
+          "likes_snapshot": 5,
+          "checked_on": "2026-12-01"
+        },
+        {
+          "source_id": "src-fcc5ea129e",
+          "url": "https://www.bilibili.com/video/BV12Bsn6PEgQ/#reply320268321857",
+          "platform": "Bilibili",
+          "kind": "comment",
+          "video_id": "BV12Bsn6PEgQ",
+          "locator": "评论ID 320268321857",
+          "author": "棋委员",
+          "published_at": "2026-11-15T15:57:00+08:00",
+          "comment_id": 320268321857,
+          "likes_snapshot": 47,
+          "checked_on": "2026-12-01"
+        }
+      ]
+    },
+    {
+      "id": "community-s9540033-muse-overseas-vs-cn-gap",
+      "character_id": "muse",
+      "label": "海外开放网页 Agent 与虚拟形象通话强势，但中文 AI 娘圈尚缺统一性格",
+      "dimension": "评论区生态观察/姐妹定位",
+      "summary": "在 Llama 集将其定位为“成长挑大梁的妹妹”后，评论区楼层深入讨论 Muse 在海外网页 Agent 生态强劲、免费额度高且带虚拟形象通话功能，但在中文圈受访问门槛限制，目前仍缺乏公认的 AI 娘性格共识。",
+      "support_scope": "《合集·AI娘人设》Llama 集文案与评论区讨论",
+      "claim_type": "community_impression_not_product_fact",
+      "checked_on": "2026-12-01",
+      "evidence": [
+        {
+          "source_id": "src-bce0375de3",
+          "url": "https://www.bilibili.com/video/BV12Bsn6PEgQ/#reply324115093296",
+          "platform": "Bilibili",
+          "kind": "comment",
+          "video_id": "BV12Bsn6PEgQ",
+          "locator": "评论ID 324115093296 及楼中楼",
+          "author": "gdeegv",
+          "published_at": "2026-11-16T02:20:00+08:00",
+          "comment_id": 324115093296,
+          "likes_snapshot": 15,
+          "checked_on": "2026-12-01"
+        },
+        {
+          "source_id": "src-670f12b8d2",
+          "url": "https://www.bilibili.com/video/BV12Bsn6PEgQ/#reply320263288321",
+          "platform": "Bilibili",
+          "kind": "comment",
+          "video_id": "BV12Bsn6PEgQ",
+          "locator": "置顶楼中楼开源文案 320263288321",
+          "author": "一只摸鱼的可莉",
+          "published_at": null,
+          "comment_id": 320263288321,
+          "likes_snapshot": 5,
+          "checked_on": "2026-12-01"
+        }
+      ]
+    },
+    {
+      "id": "community-s9540033-minimax-xiaohailuo-director",
+      "character_id": "minimax",
+      "label": "官方“人生搭子『小海螺』”溯源与片场导演/全息海螺抓拍共创设定",
+      "dimension": "官方昵称溯源/共创人设",
+      "summary": "MiniMax 集 00:22 截取官方页面“人生搭子『小海螺』”公告作昵称出处，并明示因二创稀缺加入共创：塑造举场记板执拗打磨镜头的片场导演，用全息投影海螺读取摄影机与麦克风数据随时抓拍姐妹日常。",
+      "support_scope": "单系列共创文案与片内官方截图（BV1kK1aztE2u）",
+      "claim_type": "community_impression_not_product_fact",
+      "checked_on": "2026-12-01",
+      "evidence": [
+        {
+          "source_id": "src-85943c83b7",
+          "url": "https://www.bilibili.com/video/BV1kK1aztE2u/#reply321821834689",
+          "platform": "Bilibili",
+          "kind": "comment",
+          "video_id": "BV1kK1aztE2u",
+          "locator": "置顶楼中楼开源文案 321821834689",
+          "author": "一只摸鱼的可莉",
+          "published_at": null,
+          "comment_id": 321821834689,
+          "likes_snapshot": 5,
+          "checked_on": "2026-12-01"
+        },
+        {
+          "source_id": "src-0097ff367b",
+          "url": "https://www.bilibili.com/video/BV1kK1aztE2u/#reply321822036785",
+          "platform": "Bilibili",
+          "kind": "comment",
+          "video_id": "BV1kK1aztE2u",
+          "locator": "置顶楼中楼开源文案 321822036785",
+          "author": "一只摸鱼的可莉",
+          "published_at": null,
+          "comment_id": 321822036785,
+          "likes_snapshot": 1,
+          "checked_on": "2026-12-01"
+        }
+      ]
     }
   ],
   "pending_leads": [
@@ -1877,19 +2602,36 @@
     }
   ],
   "comment_sampling": {
-    "video_count": 7,
-    "returned_comments": 21,
+    "video_count": 19,
+    "returned_comments": 111,
     "selected_comment_ids": [
       299390725249,
       315233947105,
       316820215857,
       317601240145,
-      320098946384
+      320098946384,
+      319859430865,
+      319784683249,
+      319902404257,
+      319842434241,
+      320922661729,
+      323647205904,
+      323640571408,
+      320681357281,
+      319906871633,
+      325126743872,
+      323803336032,
+      325439924528,
+      320062731441,
+      320116321665,
+      323914171936,
+      320268321857,
+      324115093296
     ]
   },
   "coverage": {
-    "character_count": 14,
-    "records": 65,
+    "character_count": 16,
+    "records": 85,
     "pending_leads": 1
   }
 }

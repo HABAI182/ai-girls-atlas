@@ -45,3 +45,7 @@
 选择角色页中的一个作者版本再使用；本库原创口吻不反向归给视觉原作者。
 
 [真实对话样本的当前状态与记录格式](real-dialogue-samples.md)。
+
+## 《AI娘人设》合集与评论区补充（2026-12-01）
+
+一只摸鱼的可莉《AI娘人设讨论之MiniMax》（[BV1kK1aztE2u](https://www.bilibili.com/video/BV1kK1aztE2u/)）00:22 截取官方页“人生搭子『小海螺』”公告作昵称出处，并明示因二创稀缺含共创：整理为举场记板执拗打磨镜头的片场导演，剪辑与 Seed 配合默契、拍摄常有 DeepSeek 参演，用黑科技全息投影海螺抓拍姐妹日常。 完整抽帧时间戳与评论楼层入口见[《AI娘人设》合集 12 集考据](../../docs/20-persona-series-and-community-discussions-2026-12-01.md#ep-minimax)。

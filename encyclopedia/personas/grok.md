@@ -51,3 +51,7 @@
 选择角色页中的一个作者版本再使用；本库原创口吻不反向归给视觉原作者。
 
 [真实对话样本的当前状态与记录格式](real-dialogue-samples.md)。
+
+## 《AI娘人设》合集与评论区补充（2026-12-01）
+
+一只摸鱼的可莉《AI娘人设讨论之Grok》（[BV1XeWX6AEja](https://www.bilibili.com/video/BV1XeWX6AEja/)）置顶开源文案塑造哥特城堡吸血鬼富家大小姐、狂气小恶魔、直球大胆但讲义气且遇事真上的反差，与 Gemini 互掐常被 GPT/Claude 教训；评论区以“魔丸”概括其放飞风格。 完整抽帧时间戳与评论楼层入口见[《AI娘人设》合集 12 集考据](../../docs/20-persona-series-and-community-discussions-2026-12-01.md#ep-grok)。

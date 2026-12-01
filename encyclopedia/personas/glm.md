@@ -47,3 +47,7 @@
 选择角色页中的一个作者版本再使用；本库原创口吻不反向归给视觉原作者。
 
 [真实对话样本的当前状态与记录格式](real-dialogue-samples.md)。
+
+## 《AI娘人设》合集与评论区补充（2026-12-01）
+
+一只摸鱼的可莉《AI娘人设讨论之GLM》（[BV134Wq6XEUi](https://www.bilibili.com/video/BV134Wq6XEUi/)）00:26 直接截取 ZipZipPipe 2026-08-14《GLM 5.3发布了》原帖印证“狡猾公司→狐娘”出处，开源文案定位“秩序控图书管理员＋慵懒心机狐娘”、与 DeepSeek 工作合拍且常被 Kimi 克制。评论区追溯无狐耳初版酷似黑白换色版 Claude，并补记“吃鸡蛋烧心”“5.5 憋气”热梗。 完整抽帧时间戳与评论楼层入口见[《AI娘人设》合集 12 集考据](../../docs/20-persona-series-and-community-discussions-2026-12-01.md#ep-glm)。

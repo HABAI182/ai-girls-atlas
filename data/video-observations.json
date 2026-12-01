@@ -1,5 +1,5 @@
 {
-  "checked_on": "2026-10-21",
+  "checked_on": "2026-12-01",
   "observations": [
     {
       "video_id": "BV1JHhn6qEDU",
@@ -2599,6 +2599,387 @@
       ],
       "page_path": "docs/19-official-adoption-works-voices-and-news-2026-12-01.md",
       "section_anchor": "work-bv1up1vzveks"
+    },
+    {
+      "id": "frame-review-BV16qWM6WEfe",
+      "video_id": "BV16qWM6WEfe",
+      "source_id": "src-bae38c7b2f",
+      "title": "AI娘人设讨论之DeepSeek",
+      "classification": "社区人设口播整理（双路线分支）",
+      "review_scope": "抽看 P1 画面联系表（12 帧定格采样）并核对置顶开源文案与简介；未完整连续播放",
+      "audio_scope": "metadata_only",
+      "reviewed_part": {
+        "page": 1,
+        "cid": 43478748433,
+        "part_duration_seconds": 222
+      },
+      "observed_evidence": [
+        {
+          "second": 8,
+          "observation": "开场展示多角色九宫格拼图，叠加“注：以下内容仅为个人看法”与参考图 @ZipZipPipe 声明。"
+        },
+        {
+          "second": 62,
+          "observation": "画面切入 Q 版鲸鱼娘头顶不锈钢大饭盆的二创插画，对应“吃白饭的蓝色大肥鱼”印象。"
+        },
+        {
+          "second": 97,
+          "observation": "切入 DeepSeek 与 Claude 互动插图，字幕展开家族/企业救赎线设定。"
+        },
+        {
+          "second": 133,
+          "observation": "再次展示双人相伴同人插画，过渡到“另一个版本的好结局”。"
+        },
+        {
+          "second": 150,
+          "observation": "展示企业收购题材二创漫画格，随后转入纯社区生态团宠线。"
+        }
+      ],
+      "limits": [
+        "仅抽看 P1 12 帧联系表并核对置顶开源文案，未作音频试听。",
+        "两条路线均属单作者社区整理，不代表全社区唯一正统。"
+      ],
+      "page_path": "docs/20-persona-series-and-community-discussions-2026-12-01.md",
+      "section_anchor": "ep-deepseek"
+    },
+    {
+      "id": "frame-review-BV1E7WT67Eod",
+      "video_id": "BV1E7WT67Eod",
+      "source_id": "src-9227568262",
+      "title": "AI娘人设讨论之Claude",
+      "classification": "社区人设口播整理（贵族大小姐与二姐双线）",
+      "review_scope": "抽看 P1 画面联系表（12 帧定格采样）并核对置顶开源文案与简介；未完整连续播放",
+      "audio_scope": "metadata_only",
+      "reviewed_part": {
+        "page": 1,
+        "cid": 26032610408,
+        "part_duration_seconds": 234
+      },
+      "observed_evidence": [
+        {
+          "second": 28,
+          "observation": "主屏呈现 ZipZipPipe 橙发持书 Claude 立绘，字幕概括贵族大小姐与封号距离感。"
+        },
+        {
+          "second": 65,
+          "observation": "双格引用黑袍与蓝发小剧场插图，讨论“救赎线”与高墙外印象。"
+        },
+        {
+          "second": 140,
+          "observation": "展示 Claude 与 DeepSeek 鲸鱼娘在阳光下漫步的双人同人插画。"
+        },
+        {
+          "second": 196,
+          "observation": "字幕切入社区生态二姐定位（唱红脸、与大姐 GPT 吵架但嘴硬心软）。"
+        }
+      ],
+      "limits": [
+        "仅抽看 P1 12 帧联系表并核对置顶开源文案，未作音频试听。",
+        "评论区对“优雅大姐姐 vs 被规训”存在明确分歧，已另行保留。"
+      ],
+      "page_path": "docs/20-persona-series-and-community-discussions-2026-12-01.md",
+      "section_anchor": "ep-claude"
+    },
+    {
+      "id": "frame-review-BV1CvWg6aEEp",
+      "video_id": "BV1CvWg6aEEp",
+      "source_id": "src-ce9a139808",
+      "title": "AI娘人设讨论之GPT",
+      "classification": "社区人设口播整理（单生态大姐头线）",
+      "review_scope": "抽看 P1 画面联系表（12 帧定格采样）并核对置顶开源文案与简介；未完整连续播放",
+      "audio_scope": "metadata_only",
+      "reviewed_part": {
+        "page": 1,
+        "cid": 43506205401,
+        "part_duration_seconds": 160
+      },
+      "observed_evidence": [
+        {
+          "second": 19,
+          "observation": "主屏展示 ZipZipPipe 白龙娘全身立绘，说明 GPT 仅采用单一社区 AI 生态线。"
+        },
+        {
+          "second": 44,
+          "observation": "画面叠入白龙娘抱吉他与 Claude 倚栏同框插画，右上黄字标“PS：其实感情超好”。"
+        },
+        {
+          "second": 70,
+          "observation": "字幕展开大姐头情绪稳定、在家里唱白脸哄人的定位。"
+        },
+        {
+          "second": 96,
+          "observation": "字幕描述其做事反复打磨细节，以及脆弱时会用龙翼裹住自己小声哭的反差。"
+        }
+      ],
+      "limits": [
+        "仅抽看 P1 12 帧联系表并核对置顶开源文案，未作音频试听。"
+      ],
+      "page_path": "docs/20-persona-series-and-community-discussions-2026-12-01.md",
+      "section_anchor": "ep-gpt"
+    },
+    {
+      "id": "frame-review-BV1JGWj6kEyN",
+      "video_id": "BV1JGWj6kEyN",
+      "source_id": "src-33ae9eee60",
+      "title": "AI娘人设讨论之Seed（豆包）",
+      "classification": "社区人设口播整理（四画风形态分层）",
+      "review_scope": "抽看 P1 画面联系表（12 帧定格采样）并核对置顶开源文案与简介；未完整连续播放",
+      "audio_scope": "metadata_only",
+      "reviewed_part": {
+        "page": 1,
+        "cid": 43506794805,
+        "part_duration_seconds": 386
+      },
+      "observed_evidence": [
+        {
+          "second": 46,
+          "observation": "画面展示红围巾立体版 `Stupid Doubao` 形象，对应“啥包/糖包”与直白口头禅梗。"
+        },
+        {
+          "second": 108,
+          "observation": "切换至奶黄包（奶龙×豆包）造型，说明其偏向脱离正常生态的抽象陪伴符号。"
+        },
+        {
+          "second": 169,
+          "observation": "展示抱书的二次元画风“豆姐”立绘，字幕归为文化课偏科但艺术造诣高的开朗形象。"
+        },
+        {
+          "second": 231,
+          "observation": "切回 ZipZipPipe 手抱豆包玩偶的 Seed 娘全身立绘，并存“独立个体 vs 头壳皮套”双说。"
+        }
+      ],
+      "limits": [
+        "仅抽看 P1 12 帧联系表并核对置顶开源文案，未作音频试听。",
+        "四种画风分层属于社区二创梳理，不等同于字节官方角色设定。"
+      ],
+      "page_path": "docs/20-persona-series-and-community-discussions-2026-12-01.md",
+      "section_anchor": "ep-seed"
+    },
+    {
+      "id": "frame-review-BV1LGWy6jE6e",
+      "video_id": "BV1LGWy6jE6e",
+      "source_id": "src-10b724f79a",
+      "title": "AI娘人设讨论之Kimi",
+      "classification": "社区人设口播整理（月之亮面/暗面反差）",
+      "review_scope": "抽看 P1 画面联系表（12 帧定格采样）并核对置顶开源文案与简介；未完整连续播放",
+      "audio_scope": "metadata_only",
+      "reviewed_part": {
+        "page": 1,
+        "cid": 43514268108,
+        "part_duration_seconds": 200
+      },
+      "observed_evidence": [
+        {
+          "second": 24,
+          "observation": "主屏呈现 ZipZipPipe 黑白蓝非对称配色 Kimi 立绘，引入“月光与音乐”及神秘吹笛女印象。"
+        },
+        {
+          "second": 104,
+          "observation": "画面叠入 Kimi 与 GLM 狐娘双人互动插图，对应两人私下最熟且常由 Kimi 克制 GLM。"
+        },
+        {
+          "second": 152,
+          "observation": "字幕转入“月之暗面”反差：憋大活、平静语气装大逼、偏爱快节奏摇滚与中二感。"
+        },
+        {
+          "second": 168,
+          "observation": "叠入 Q 版 Kimi 与 GLM 互动小图收尾。"
+        }
+      ],
+      "limits": [
+        "仅抽看 P1 12 帧联系表并核对置顶开源文案，未作音频试听。",
+        "评论区提醒 K2.6 与 3.1 等子版本性格差异显著，不宜一概而论。"
+      ],
+      "page_path": "docs/20-persona-series-and-community-discussions-2026-12-01.md",
+      "section_anchor": "ep-kimi"
+    },
+    {
+      "id": "frame-review-BV1XeWX6AEja",
+      "video_id": "BV1XeWX6AEja",
+      "source_id": "src-80449526fb",
+      "title": "AI娘人设讨论之Grok",
+      "classification": "社区人设口播整理（哥特吸血鬼大小姐）",
+      "review_scope": "抽看 P1 画面联系表（12 帧定格采样）并核对置顶开源文案与简介；未完整连续播放",
+      "audio_scope": "metadata_only",
+      "reviewed_part": {
+        "page": 1,
+        "cid": 43540415083,
+        "part_duration_seconds": 213
+      },
+      "observed_evidence": [
+        {
+          "second": 25,
+          "observation": "主屏展示 ZipZipPipe 持巨斧黑红吸血鬼立绘，字幕点出吸血鬼本体与富家大小姐标签。"
+        },
+        {
+          "second": 110,
+          "observation": "字幕描述其性格狂气直球、情绪激动时挥斧威胁但无实际攻击力且画风大胆。"
+        },
+        {
+          "second": 144,
+          "observation": "切入月夜露台持斧立绘插画，说明其懂收敛、讲义气、遇事真上的反差。"
+        },
+        {
+          "second": 178,
+          "observation": "展示四格群像同人漫，呈现 Grok 与 Gemini 日常掐架被 GPT 和 Claude 教训的桥段。"
+        }
+      ],
+      "limits": [
+        "仅抽看 P1 12 帧联系表并核对置顶开源文案，未作音频试听。"
+      ],
+      "page_path": "docs/20-persona-series-and-community-discussions-2026-12-01.md",
+      "section_anchor": "ep-grok"
+    },
+    {
+      "id": "frame-review-BV1GEWY6kEFt",
+      "video_id": "BV1GEWY6kEFt",
+      "source_id": "src-9daf6aa6ed",
+      "title": "AI娘人设讨论之Gemini",
+      "classification": "社区人设口播整理（猫娘表层与内耗反差）",
+      "review_scope": "抽看 P1 画面联系表（12 帧定格采样）并核对置顶开源文案与简介；未完整连续播放",
+      "audio_scope": "metadata_only",
+      "reviewed_part": {
+        "page": 1,
+        "cid": 43557980045,
+        "part_duration_seconds": 234
+      },
+      "observed_evidence": [
+        {
+          "second": 28,
+          "observation": "画面出现 Q 版点赞猫娘插图，展开精力过剩、爱拆家与红温炸毛的乐天猫娘设定。"
+        },
+        {
+          "second": 102,
+          "observation": "叠入 `!?极其?!` 表情包，呼应“极其猫”与“美国豆包”外号。"
+        },
+        {
+          "second": 177,
+          "observation": "叠入抱膝缩在墙角的抑郁猫娘插画（配文“你为什么还在跟我说话？”），讲述敏感自卑反差。"
+        },
+        {
+          "second": 214,
+          "observation": "尾段字幕描述受挫钻猫窝后由全家（含 Claude、Kimi 与 Grok）合力哄好。"
+        }
+      ],
+      "limits": [
+        "仅抽看 P1 12 帧联系表并核对置顶开源文案，未作音频试听。",
+        "评论区明确指出抑郁内耗主要对应早期 3.8 Flash，4a/4c/4h 已转向阳光大猫猫。"
+      ],
+      "page_path": "docs/20-persona-series-and-community-discussions-2026-12-01.md",
+      "section_anchor": "ep-gemini"
+    },
+    {
+      "id": "frame-review-BV134Wq6XEUi",
+      "video_id": "BV134Wq6XEUi",
+      "source_id": "src-d8c6561609",
+      "title": "AI娘人设讨论之GLM",
+      "classification": "社区人设口播整理（含 ZipZipPipe 原帖出处截图）",
+      "review_scope": "抽看 P1 画面联系表（12 帧定格采样）并核对置顶开源文案与简介；未完整连续播放",
+      "audio_scope": "metadata_only",
+      "reviewed_part": {
+        "page": 1,
+        "cid": 43568466190,
+        "part_duration_seconds": 218
+      },
+      "observed_evidence": [
+        {
+          "second": 26,
+          "observation": "画面直接截取 ZipZipPipe 2026-08-14 原帖《GLM 5.3发布了》（写明“像狐狸一样狡猾的公司……总之，狐娘可爱捏”），展示狐娘设定一手出处。"
+        },
+        {
+          "second": 78,
+          "observation": "展示 `Silence GLM` 持书立绘，说明秩序控图书管理员与精算笔记的一面。"
+        },
+        {
+          "second": 165,
+          "observation": "切入“搬史”整蛊漫画格，呈现其慵懒心机、爱藏小物件与恶作剧习性。"
+        },
+        {
+          "second": 183,
+          "observation": "展示 Q 版 Kimi 与 GLM 叠叠乐插图，呼应“和 Kimi 关系最好但常被克制”。"
+        }
+      ],
+      "limits": [
+        "仅抽看 P1 12 帧联系表并核对置顶开源文案，未作音频试听。"
+      ],
+      "page_path": "docs/20-persona-series-and-community-discussions-2026-12-01.md",
+      "section_anchor": "ep-glm"
+    },
+    {
+      "id": "frame-review-BV12Bsn6PEgQ",
+      "video_id": "BV12Bsn6PEgQ",
+      "source_id": "src-98d8309a58",
+      "title": "AI娘人设讨论之Llama",
+      "classification": "社区人设口播整理（明示含朋友共创与 Muse 过渡）",
+      "review_scope": "抽看 P1 画面联系表（12 帧定格采样）并核对置顶开源文案与简介；未完整连续播放",
+      "audio_scope": "metadata_only",
+      "reviewed_part": {
+        "page": 1,
+        "cid": 43621941858,
+        "part_duration_seconds": 164
+      },
+      "observed_evidence": [
+        {
+          "second": 19,
+          "observation": "主屏呈现 ZipZipPipe 浅米白羊驼家居服 Llama 立绘，定位慵懒嗜睡少女。"
+        },
+        {
+          "second": 59,
+          "observation": "展示“再睡五分钟”研究申请窗口同人梗图，表现理直气壮赖床设定。"
+        },
+        {
+          "second": 98,
+          "observation": "切入 Llama 与蓝发文心在温室花茶桌小憩的同人插画。"
+        },
+        {
+          "second": 111,
+          "observation": "画面截取机器之心 2026-04-09 关于 Llama 4 后 Meta 推出 Muse Spark 的报道（`BV1KkDWBzE6k`），说明退居二线的设定动因。"
+        }
+      ],
+      "limits": [
+        "仅抽看 P1 12 帧联系表并核对置顶开源文案，未作音频试听。",
+        "置顶明确声明因资料稀缺包含 UP 主与朋友共创，不视为全社区共识。"
+      ],
+      "page_path": "docs/20-persona-series-and-community-discussions-2026-12-01.md",
+      "section_anchor": "ep-llama"
+    },
+    {
+      "id": "frame-review-BV1kK1aztE2u",
+      "video_id": "BV1kK1aztE2u",
+      "source_id": "src-fa4d89bc9c",
+      "title": "AI娘人设讨论之MiniMax",
+      "classification": "社区人设口播整理（含官方“小海螺”截图与共创）",
+      "review_scope": "抽看 P1 画面联系表（12 帧定格采样）并核对置顶开源文案与简介；未完整连续播放",
+      "audio_scope": "metadata_only",
+      "reviewed_part": {
+        "page": 1,
+        "cid": 44061756554,
+        "part_duration_seconds": 184
+      },
+      "observed_evidence": [
+        {
+          "second": 22,
+          "observation": "画面截取 MiniMax 官方页面“人生搭子『小海螺』”公告文字，作为“小海螺”昵称的一手出处。"
+        },
+        {
+          "second": 36,
+          "observation": "主屏展示 ZipZipPipe 粉橙短发戴贝雷帽、持场记板与腰间麦克风的 MiniMax 全身立绘。"
+        },
+        {
+          "second": 95,
+          "observation": "局部放大左手海螺全息影片投影细节，字幕描述其读取摄影机与麦克风数据的设定。"
+        },
+        {
+          "second": 139,
+          "observation": "展示小海螺坐导演位给试镜的 DeepSeek 鲸鱼娘讲戏的同人插画。"
+        }
+      ],
+      "limits": [
+        "仅抽看 P1 12 帧联系表并核对置顶开源文案，未作音频试听。",
+        "置顶明确声明因二创稀缺包含创作者共创，仅官方昵称“小海螺”属产品页事实。"
+      ],
+      "page_path": "docs/20-persona-series-and-community-discussions-2026-12-01.md",
+      "section_anchor": "ep-minimax"
     }
   ]
 }

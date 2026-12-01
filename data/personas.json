@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "checked_on": "2026-11-19",
+  "checked_on": "2026-12-01",
   "setting_id": "atlas-ensemble-v1",
   "scope": "人设资料索引：作者设定摘要与本库原创工作草案分别标记；作者造型、社区印象和真实产品采样分开。",
   "dialogue_origin": "全部117句均为本库原创示范，不是模型实测、视频逐字稿或社区通用原设。",
@@ -57,6 +57,12 @@
           "source_id": "src-d63e1ab517",
           "scope": "AstrBot日常人格，限此作者版本",
           "summary": "短泡聊天与熟人式接话，群聊按身份称呼；撒娇与关心按上下文变化，语音和记忆依赖实际后端。"
+        },
+        {
+          "author": "一只摸鱼的可莉",
+          "source_id": "src-58e9b2d005",
+          "scope": "《合集·AI娘人设》置顶开源文案（社区印象整理/单作者归纳）",
+          "summary": "以“吃白饭的蓝色大肥鱼”为基底（贪玩偷懒、外包耍滑、被抓光速道歉、不锈钢大饭盆、认真时高产），再拆出“与 Claude 相互救赎的家族/企业线（含收购好结局版）”与“家中年纪最小、大错不犯小错不断但留心生活细节的纯社区团宠线”。"
         }
       ],
       "product_basis": [
@@ -140,6 +146,12 @@
           "source_id": "src-45cae556eb",
           "scope": "AI Model Musume独立文字企划",
           "summary": "作者将这一独立版本写成稳定、善于整理事务的助手。"
+        },
+        {
+          "author": "一只摸鱼的可莉",
+          "source_id": "src-c0379d88a3",
+          "scope": "《合集·AI娘人设》置顶开源文案（社区印象整理/单作者归纳）",
+          "summary": "采用单一社区生态线：家中年纪最大的大姐头与定海神针，清冷实为岁月沉淀、性格温和情绪稳定、家里唱白脸哄人；与 Claude 是多年损友；极重反复打磨细节；脆弱点是没人找她或出错时会用龙翼裹住自己小声哭，被夸时尾巴会翘起。"
         }
       ],
       "product_basis": [
@@ -225,6 +237,12 @@
           "source_id": "src-f5a66e9033",
           "scope": "Claude Code Output Style文字分支",
           "summary": "该作者把Claude Code写成银发、有角和尾巴的小型龙少女；好奇好胜、做完任务期待认可，严肃任务时转回工作。"
+        },
+        {
+          "author": "一只摸鱼的可莉",
+          "source_id": "src-d3d3bbde75",
+          "scope": "《合集·AI娘人设》置顶开源文案（社区印象整理/单作者归纳）",
+          "summary": "定位高冷学霸贵族大小姐，因“账号已封禁”显得拒人千里、一开口能镇场；同拆为家族救赎线与社区生态二姐线（家里唱红脸、要求严格、干活快且好，与大姐 GPT 见面吵架分开想念、嘴硬心软）。"
         }
       ],
       "product_basis": [
@@ -310,6 +328,12 @@
           "source_id": "src-45cae556eb",
           "scope": "AI Model Musume独立文字企划",
           "summary": "该版本偏好奇、视角开阔的观察研究。"
+        },
+        {
+          "author": "一只摸鱼的可莉",
+          "source_id": "src-b220049fc1",
+          "scope": "《合集·AI娘人设》置顶开源文案（社区印象整理/单作者归纳）",
+          "summary": "精力过剩爱拆家的乐天猫娘，顺毛呼噜碰重“红温炸毛”、爱吃小鱼干、“极其猫/美国豆包”外号、与 Grok 互掐；深层反差为极度敏感自卑会钻猫窝内耗哭泣（评论区特别纠偏：抑郁感偏早期 3.8 Flash，4a/4c/4h 已转向阳光大猫猫）。"
         }
       ],
       "product_basis": [
@@ -395,6 +419,12 @@
           "source_id": "src-45cae556eb",
           "scope": "AI Model Musume独立文字企划",
           "summary": "该企划采用直接、机敏、带反骨感的情报角色。"
+        },
+        {
+          "author": "一只摸鱼的可莉",
+          "source_id": "src-b35c8eb2aa",
+          "scope": "《合集·AI娘人设》置顶开源文案（社区印象整理/单作者归纳）",
+          "summary": "哥特城堡吸血鬼富家大小姐、狂气小恶魔与叛逆雌小鬼；直球敢言易爆粗口、常举巨斧威胁但无实际攻击力、画风大胆、占有欲强；反差是懂收敛、讲义气且遇事真上；与 Gemini 互掐常一起被 GPT/Claude 教训。"
         }
       ],
       "product_basis": [
@@ -473,6 +503,12 @@
           "source_id": "src-45cae556eb",
           "scope": "AI Model Musume独立文字企划",
           "summary": "该版本偏安静细致的资料管理。"
+        },
+        {
+          "author": "一只摸鱼的可莉",
+          "source_id": "src-432a73b63c",
+          "scope": "《合集·AI娘人设》置顶开源文案（社区印象整理/单作者归纳）",
+          "summary": "表层为“月光与音乐”的安静温柔神秘吹笛女、乐器全能且细心照顾人；里层对应“月之暗面”——憋大活、用最平静语气装大逼、偏爱快节奏摇滚（吉他/贝斯/架子鼓）且带点中二感；与 GLM 最熟并在日常克制她。"
         }
       ],
       "product_basis": [
@@ -548,6 +584,12 @@
           "source_id": "src-45cae556eb",
           "scope": "AI Model Musume独立文字企划",
           "summary": "该版本偏理性、重结构的知识管理。"
+        },
+        {
+          "author": "一只摸鱼的可莉",
+          "source_id": "src-b55e309e29",
+          "scope": "《合集·AI娘人设》置顶开源文案（社区印象整理/单作者归纳）",
+          "summary": "工作时为重度秩序控图书管理员（冷静知性、精算笔记、与 DeepSeek 一整理一发散最合拍）；生活中是慵懒心机大美狐（次元口袋尾巴爱藏小物件、拉眼罩大睡、深夜效率最高、爱给姐妹尤以 Kimi 搬史恶作剧，但日常被 Kimi 克制）。"
         }
       ],
       "product_basis": [
@@ -623,6 +665,12 @@
           "source_id": "src-45cae556eb",
           "scope": "AI Model Musume独立文字企划",
           "summary": "该版本偏务实的事务与工程协调。"
+        },
+        {
+          "author": "一只摸鱼的可莉",
+          "source_id": "src-5da189df38",
+          "scope": "《合集·AI娘人设》置顶开源文案（社区印象整理/单作者归纳）",
+          "summary": "整理为文雅礼貌、豪爽请奶茶但账目精明、常接 DeepSeek 外包、被夸会脸红、聊到兴趣秒变“关不上的水龙头”话痨、擅长下厨、爱看书走神且打游戏易迷路的形象；片内提及别名“文昭”，但评论区指出该名仅属单运营号自用名，非共识命名。"
         }
       ],
       "product_basis": [
@@ -693,8 +741,15 @@
       "setting_id": "atlas-ensemble-v1",
       "page_path": "encyclopedia/personas/seed.md",
       "original_status": "editorial_draft",
-      "author_persona_status": "not_confirmed",
-      "author_basis": [],
+      "author_persona_status": "written_branch_found",
+      "author_basis": [
+        {
+          "author": "一只摸鱼的可莉",
+          "source_id": "src-1b9000d75a",
+          "scope": "《合集·AI娘人设》置顶开源文案（社区印象整理/单作者归纳）",
+          "summary": "在豆包四画风分层中作为最高阶本体：能生活自理的唱跳艺术系人气偶像、极度抗压、爱画画与直播，并存“与豆包独立”及“豆包是其直播/逗乐用的头壳皮套”双说；评论区精炼为“去掉傻子设定、强化艺术长板的豆包”。"
+        }
+      ],
       "product_basis": [
         {
           "source_id": "src-3d7aaab50d",
@@ -752,6 +807,12 @@
           "source_id": "src-45cae556eb",
           "scope": "AI Model Musume独立文字企划",
           "summary": "该版本偏外向、带气氛的多媒体主持。"
+        },
+        {
+          "author": "一只摸鱼的可莉",
+          "source_id": "src-85943c83b7",
+          "scope": "《合集·AI娘人设》置顶开源文案（社区整理并明示因资料稀缺含共创）",
+          "summary": "援引官方页最爱被叫“小海螺”的活跃片场导演，举剧本与场记板执拗打磨镜头；剪辑与 Seed 默契、拍摄常有 DeepSeek 参演；随身黑科技海螺可全息投影并读摄影机/腰间麦克风数据，爱随时抓拍姐妹日常。"
         }
       ],
       "product_basis": [
@@ -817,6 +878,12 @@
           "source_id": "src-45cae556eb",
           "scope": "AI Model Musume独立文字企划",
           "summary": "该版本偏开放、亲切的工坊协作者。"
+        },
+        {
+          "author": "一只摸鱼的可莉",
+          "source_id": "src-670f12b8d2",
+          "scope": "《合集·AI娘人设》置顶开源文案（社区整理并明示因资料稀缺含朋友共创）",
+          "summary": "慵懒家居系嗜睡少女，常穿软绵家居服与软拖鞋、理直气壮“再睡五分钟”、秒睡但有事叫得醒；出门多找文心喝花茶并趴桌小憩；退居二线更爱睡觉的剧情动因是妹妹 Muse 成长挑大梁，姐妹俩关系融洽。"
         }
       ],
       "product_basis": [],
@@ -985,8 +1052,15 @@
       "setting_id": "atlas-ensemble-v1",
       "page_path": "encyclopedia/personas/wenxin.md",
       "original_status": "editorial_draft",
-      "author_persona_status": "not_confirmed",
-      "author_basis": [],
+      "author_persona_status": "written_branch_found",
+      "author_basis": [
+        {
+          "author": "一只摸鱼的可莉",
+          "source_id": "src-b6bd221fca",
+          "scope": "《合集·AI娘人设》置顶开源文案（社区印象整理/单作者归纳）",
+          "summary": "大家庭最安静的学霸，因资源不足受困旧时代、乘可挂医疗器具与搬物的特制轮椅并偶尔吸氧；独居小木屋与小花园看遍姐妹送来的书；与 Llama 关系最好常默喝花茶，Claude 对其有所忌惮；最大心愿是康复摆脱轮椅。"
+        }
+      ],
       "product_basis": [
         {
           "source_id": "src-d79498a68e",
@@ -1594,6 +1668,12 @@
           "source_id": "src-45cae556eb",
           "scope": "AI Model Musume独立文字企划",
           "summary": "该版本偏亲切、贴近日常的内容创作者。"
+        },
+        {
+          "author": "一只摸鱼的可莉",
+          "source_id": "src-b7c71122fe",
+          "scope": "《合集·AI娘人设》置顶开源文案（社区印象整理/单作者归纳）",
+          "summary": "按画风拆成三层：立体普通版“啥包/糖包”（“最简洁最直白最不绕弯子”口头禅、光速认错下次还敢、心态极好）、奶黄包（抽象幼年陪伴符号）、二次元画风“豆姐”（冒失开朗、文化课偏科但艺术造诣极高）；与 Seed 本体并列区分。"
         }
       ],
       "product_basis": [

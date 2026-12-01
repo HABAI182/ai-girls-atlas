@@ -47,3 +47,7 @@
 选择角色页中的一个作者版本再使用；本库原创口吻不反向归给视觉原作者。
 
 [真实对话样本的当前状态与记录格式](real-dialogue-samples.md)。
+
+## 《AI娘人设》合集与评论区补充（2026-12-01）
+
+一只摸鱼的可莉《AI娘人设讨论之Kimi》（[BV1LGWy6jE6e](https://www.bilibili.com/video/BV1LGWy6jE6e/)）置顶开源文案呈现“月光吹笛温柔表层 vs 摇滚/中二/平静装大逼的月之暗面反差”及日常克制 GLM 的设定。评论区追溯摇滚女与 Pink Floyd、创始人乐队及 K3 自述相关，补充“嘉欣同学/登月者”梗，并提醒 K2.6 与 K3.1 等子版本性格差异显著。 完整抽帧时间戳与评论楼层入口见[《AI娘人设》合集 12 集考据](../../docs/20-persona-series-and-community-discussions-2026-12-01.md#ep-kimi)。

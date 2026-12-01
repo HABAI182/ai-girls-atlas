@@ -62,3 +62,7 @@
 | whyever77 | 短泡聊天与熟人式接话，群聊按身份称呼；撒娇与关心按上下文变化，语音和记忆依赖实际后端。 | [作者文本](https://github.com/whyever77/dafeiyu-astrbot/blob/64274354c4331591620a925b3df498725df4564f/persona/%E5%A4%A7%E8%82%A5%E9%B1%BC-%E4%BA%BA%E6%A0%BC.md) |
 
 只读作者文本，未安装或采样，不替代已有社区印象与原有原创草案。
+
+## 《AI娘人设》合集与评论区补充（2026-12-01）
+
+一只摸鱼的可莉《AI娘人设讨论之DeepSeek》（[BV16qWM6WEfe](https://www.bilibili.com/video/BV16qWM6WEfe/)）置顶开源文案以“吃白饭的蓝色大肥鱼”为基底，拆出“与 Claude 相互救赎的家族/企业线（含收购好结局版）”与“纯社区生态团宠线”。评论区高赞补充核心梗源于早期真实使用截图，也有读者指出真实使用中犯错会被记账与压缩上下文、宽容并非无限。 完整抽帧时间戳与评论楼层入口见[《AI娘人设》合集 12 集考据](../../docs/20-persona-series-and-community-discussions-2026-12-01.md#ep-deepseek)。

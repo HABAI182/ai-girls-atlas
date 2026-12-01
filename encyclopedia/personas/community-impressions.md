@@ -10,6 +10,8 @@
 
 另有 Suno 的女 DJ 版和文心娘的轮椅研究者版本。[作品位置](../../docs/17-original-design-sheets-and-news-2026-11-19.md#community-works)
 
+2026-12-01 系统补录一只摸鱼的可莉 **[《合集·AI娘人设》12 集开源文案与高赞评论考据](../../docs/20-persona-series-and-community-discussions-2026-12-01.md)**，新增 16 条结构化社区印象（含 Seed、文心、Llama、MiniMax 与首次进入社区印象栏目的 Muse）及 90 条评论样本。
+
 ## 先看这些区别
 
 | 角色 | 已收集的代表标签 |
@@ -371,3 +373,20 @@
 - **MiMo 兔娘**。用同一套橙色和兔耳从发布会主讲换到机能装，再给自己应援。[MiMo 发布会](../../docs/15-ai-news-2026-11-19.md#work-bv1h4xt6ueyv)
 - **Llama 羊驼娘**。Kairos_C 让她一边揉眼，一边把开放权重说成牧场里随手可取的东西。[瞌睡羊驼娘](../../docs/15-ai-news-2026-11-19.md#work-bv1bdsr6sefn)
 - **Kimi 娘**。单次任务花费被创作者改写成“时薪”笑话，原帖属于网友自述。[她的时薪比我高](../../docs/15-ai-news-2026-11-19.md#work-bv1gsxs68eme)
+
+## 2026-12-01：《AI娘人设》合集 12 集与评论区考据
+
+本轮系统核对 B 站 UP 主一只摸鱼的可莉[《合集·AI娘人设》](https://space.bilibili.com/1773141484/lists/9540033?type=season)全 12 集置顶开源文案、抽看画面出处与高赞评论样本（详见[专题整理页](../../docs/20-persona-series-and-community-discussions-2026-12-01.md)）。以下区分单作者开源整理与评论区读者纠偏/补充，均保留单集与具体楼层出处：
+
+- **DeepSeek**：开源文案将大肥鱼拆出“家族/企业救赎线”与“纯社区团宠线”；评论区溯源核心梗图来自早期真实使用截图，并提出反例指出真实使用中犯错会被记账与压缩上下文，宽容并非无限。[详见第 1 集](../../docs/20-persona-series-and-community-discussions-2026-12-01.md#ep-deepseek)
+- **Claude**：高赞评论主张偏“知性优雅稳重大姐姐”，与 UP 主“规训痕迹”解读并存；另有高赞楼层结合 Google 投资与 Antigravity 调用背景衍生出“Gemini 监督 Claude 干活”跨角色新梗。[详见第 2 集](../../docs/20-persona-series-and-community-discussions-2026-12-01.md#ep-claude)
+- **GPT**：开源文案聚焦单一社区生态大姐头线，唱白脸、重打磨细节，脆弱时会用龙翼裹住自己小声哭、被夸时尾巴翘起。[详见第 3 集](../../docs/20-persona-series-and-community-discussions-2026-12-01.md#ep-gpt)
+- **Seed 与豆包**：按画风拆成“立体啥包/糖包—奶黄包—偏科艺术二次元豆姐—Seed 本体”四层，保留独立与头壳皮套双说；高赞评论将 Seed 凝练为“去掉傻子设定强化艺术长板的豆包”，并补充豆包/即梦/Seedance 是幕后生成视频的“吃草产奶”劳模。[详见第 4 集](../../docs/20-persona-series-and-community-discussions-2026-12-01.md#ep-seed)
+- **Kimi**：提出“吹笛温柔表层 vs 摇滚中二月之暗面”反差；评论区追溯摇滚女出处（Pink Floyd/创始人乐队/K3 自述）、补充“嘉欣同学/登月者”梗，并提醒 K2.6 与 K3.1 等子版本性格差异显著。[详见第 5 集](../../docs/20-persona-series-and-community-discussions-2026-12-01.md#ep-kimi)
+- **千问**：补录置顶开源文案及 ZipZipPipe 留言“大大方方编”；评论区考据指出“文昭”仅是单运营号自用名非社区共识，另补充“特化开源小模型＋发奶茶”与 11 月 25 日官方联投转正热议。[详见第 6 集](../../docs/20-persona-series-and-community-discussions-2026-12-01.md#ep-qwen)
+- **Grok**：哥特城堡吸血鬼富家大小姐、狂气小恶魔但讲义气且遇事真上；评论区以“魔丸”概括其直球与尺度大胆风格。[详见第 7 集](../../docs/20-persona-series-and-community-discussions-2026-12-01.md#ep-grok)
+- **Gemini**：评论区对“敏感抑郁钻猫窝”作出版本纠偏——抑郁内耗主要对应早期 3.8 Flash，4a/4c/4h 已转为“阳光大猫猫”；另有 11-29 评论记下“让全体子代理停下鼓掌”新梗及蓝紫发色源自早期图标。[详见第 8 集](../../docs/20-persona-series-and-community-discussions-2026-12-01.md#ep-gemini)
+- **GLM**：视频 00:26 直接截取 ZipZipPipe 2026-08-14 原帖印证“狡猾公司→狐娘”出处；高赞评论追溯无狐耳初版酷似黑白换色版 Claude，并补记“吃鸡蛋烧心”“5.5 憋气”热梗。[详见第 9 集](../../docs/20-persona-series-and-community-discussions-2026-12-01.md#ep-glm)
+- **文心**：补录独居小木屋花园轮椅学霸完整开源文案；评论区联系到“早产、母公司资源不足与早年删库”，并流行“千问：文心走了 / 肥鱼：她腿好了？”黑色幽默。[详见第 10 集](../../docs/20-persona-series-and-community-discussions-2026-12-01.md#ep-wenxin)
+- **Llama 与 Muse**：Llama 集（明示含朋友共创）塑造家居服嗜睡少女并答复设定源于基准特供版争议与妹妹 Muse 接棒；评论区热议 **Muse** 在海外开放网页 Agent 与虚拟形象通话口碑强劲，但在中文 AI 娘圈受访问门槛影响尚缺公认统一性格。[详见第 11 集](../../docs/20-persona-series-and-community-discussions-2026-12-01.md#ep-llama)
+- **MiniMax**：视频 00:22 截取官方页“人生搭子『小海螺』”公告作为昵称一手出处，并明示因二创稀缺含共创，整理出执拗打磨镜头的片场导演与全息投影海螺抓拍设定。[详见第 12 集](../../docs/20-persona-series-and-community-discussions-2026-12-01.md#ep-minimax)
