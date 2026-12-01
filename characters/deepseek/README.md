@@ -226,3 +226,8 @@ An independent qimi variant of the existing DeepSeek whale-girl entry: a super-d
 ## 作品与配音续录
 
 [DeepSeek 与千问的《外包恋人》](../../docs/18-cross-platform-works-voices-and-news-2026-11-19.md#work-bv1mbxs6se2s)
+
+## 2026-12-01 更新
+
+- 歌曲与音色续录：[鲸鱼娘自嘲改词翻唱《大肥鱼》](../../docs/19-official-adoption-works-voices-and-news-2026-12-01.md#work-bv1ezyrzgedk)（HeartMuLa 编曲、汐未央演唱）· [大肥鱼原创单曲《我记得》](../../docs/19-official-adoption-works-voices-and-news-2026-12-01.md#work-bv13a1az6e1c)（SeedMusic 1.0 + RVC W61）· [蓝汐翻唱《二犬映月》](../../docs/19-official-adoption-works-voices-and-news-2026-12-01.md#work-bv1461rzyedy)（Seed-VC 人声模仿二胡）。
+- 跨角色作品：[Gemini 猫娘解说《算力深渊》](../../docs/19-official-adoption-works-voices-and-news-2026-12-01.md#work-bv1ey1hzkenv) · [Claude 小姐爱说相声《克家大鸡窝》](../../docs/19-official-adoption-works-voices-and-news-2026-12-01.md#work-bv1yj1hzfero)。

@@ -32,3 +32,7 @@
 ## 角色旁白、访谈及出道曲续录
 
 新增六个作品的十一段原声音轨，附每段原片时间和对应画面。[新增声音与演出](../docs/18-cross-platform-works-voices-and-news-2026-11-19.md#audio)
+
+## 2026-12-01 补充音轨
+
+新增九个作品的十一段 P1 原音轨切片（官方 MV、改词翻唱、群像对白、豆包相声、游戏解说、RVC 原创曲、Seed-VC 仿二胡与科普旁白），均由多模态模型直接输入 WAV 分析，未作人耳试听。[12 月 1 日音轨记录](../docs/19-official-adoption-works-voices-and-news-2026-12-01.md#audio)

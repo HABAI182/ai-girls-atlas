@@ -35,3 +35,8 @@
 ## 11 月作品追更
 
 [Suno 的女 DJ 同人形象](../../docs/17-original-design-sheets-and-news-2026-11-19.md#work-bv11gsk6rets)
+
+## 2026-12-01 更新
+
+- 产品动态：补录 11 月 17 日发布的 [Suno Visuals](../../docs/19-official-adoption-works-voices-and-news-2026-12-01.md#product-news) 视觉视频功能。
+- ZipZipPipe 独立立绘分支（仅外链）：黑长卷发配紫粉橙挑染、橙红耳机与复古银色有线麦克风、黑短夹克配白裙及频谱彩条内衬，独立于早期合照与虚无渊火nihilus 女 DJ 版。[ZipZipPipe 原动态](https://www.bilibili.com/opus/1271629650487935008) · [视觉要点](../../docs/19-official-adoption-works-voices-and-news-2026-12-01.md#new-designs)

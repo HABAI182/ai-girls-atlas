@@ -78,7 +78,10 @@
         "src-933ea7ed2b",
         "src-e2597b3345",
         "src-7a7009edea",
-        "src-55ff0afff4"
+        "src-55ff0afff4",
+        "src-64d934fe1c",
+        "src-d0ea233e94",
+        "src-b6bd6ed0f5"
       ],
       "local_asset_ids": [
         "zipzippipe-pixiv-148186519-p00",
@@ -197,7 +200,10 @@
         "src-9257f22863",
         "src-e74f00d2bc",
         "src-55ff0afff4",
-        "src-e88bc93721"
+        "src-e88bc93721",
+        "src-8e3e843b66",
+        "src-83b9621afe",
+        "src-8ad60f77f3"
       ],
       "local_asset_ids": [
         "zipzippipe-pixiv-148186519-p03",
@@ -222,7 +228,8 @@
         "tips-song-astra-chat",
         "meow-arena-ep9-astra",
         "meow-arena-ep9-sol",
-        "gpt-longniang-day-outfit"
+        "gpt-longniang-day-outfit",
+        "zipzippipe-gpt-whitedragon-winter"
       ],
       "persona_profile_id": "persona-atlas-gpt",
       "persona_profile_path": "encyclopedia/personas/gpt.md",
@@ -283,7 +290,10 @@
         "src-e2597b3345",
         "src-e308a84a77",
         "src-a989f15820",
-        "src-d83239d669"
+        "src-d83239d669",
+        "src-7137582ce0",
+        "src-e8b1c8942e",
+        "src-0e74c58981"
       ],
       "local_asset_ids": [
         "zipzippipe-pixiv-148186519-p02",
@@ -360,7 +370,11 @@
         "src-ecdc271a3a",
         "src-d61db244b3",
         "src-db7fb6fc89",
-        "src-b451aff394"
+        "src-b451aff394",
+        "src-aa602f8535",
+        "src-ae99245b57",
+        "src-c80f32f015",
+        "src-8ad60f77f3"
       ],
       "local_asset_ids": [
         "zipzippipe-pixiv-148186519-p04",
@@ -378,7 +392,9 @@
       "variant_ids": [
         "school-op-gemini",
         "apprentice-gemini",
-        "lmy-sheets-10"
+        "lmy-sheets-10",
+        "zipzippipe-gemini-hydrogen",
+        "zipzippipe-gemini-carbon"
       ],
       "persona_profile_id": "persona-atlas-gemini",
       "persona_profile_path": "encyclopedia/personas/gemini.md",
@@ -500,7 +516,11 @@
         "src-f4a904d03d",
         "src-58cb72c7e9",
         "src-46ff0a04f9",
-        "src-0cd43f5d58"
+        "src-0cd43f5d58",
+        "src-013dbdf703",
+        "src-152b44198f",
+        "src-21a4a97ff8",
+        "src-3c5a58950c"
       ],
       "local_asset_ids": [
         "zipzippipe-pixiv-148186519-p05",
@@ -569,7 +589,11 @@
         "src-3088b54754",
         "src-0cd43f5d58",
         "src-e74f00d2bc",
-        "src-4cf13c4f17"
+        "src-4cf13c4f17",
+        "src-de916581e5",
+        "src-224aeea821",
+        "src-0f77f061df",
+        "src-b7f3590ee9"
       ],
       "local_asset_ids": [
         "zipzippipe-pixiv-148186519-p06",
@@ -589,7 +613,8 @@
         "school-op-glm",
         "apprentice-glm",
         "apprentice-glm-fox",
-        "lmy-sheets-01"
+        "lmy-sheets-01",
+        "zipzippipe-glm-54-fox"
       ],
       "persona_profile_id": "persona-atlas-glm",
       "persona_profile_path": "encyclopedia/personas/glm.md",
@@ -646,7 +671,10 @@
         "src-32f6b0d3ea",
         "src-5d7431b426",
         "src-bf31127921",
-        "src-55ff0afff4"
+        "src-55ff0afff4",
+        "src-4842ebeaf0",
+        "src-8ad60f77f3",
+        "src-165ee23f53"
       ],
       "local_asset_ids": [
         "zipzippipe-pixiv-148186519-p12",
@@ -705,7 +733,11 @@
         "src-ecdc271a3a",
         "src-d476200720",
         "src-3d7aaab50d",
-        "src-95100a9cad"
+        "src-95100a9cad",
+        "src-10c4962125",
+        "src-cc7a10ff56",
+        "src-21a4a97ff8",
+        "src-165ee23f53"
       ],
       "local_asset_ids": [
         "zipzippipe-pixiv-148186519-p10-seed"
@@ -762,7 +794,10 @@
         "src-060b470266",
         "src-9c1ca404cb",
         "src-58cb72c7e9",
-        "src-16d1d30dcd"
+        "src-16d1d30dcd",
+        "src-c45338ea2a",
+        "src-41c7e507a8",
+        "src-165ee23f53"
       ],
       "local_asset_ids": [
         "school-op-minimax",
@@ -870,7 +905,9 @@
         "src-10dbdf2101",
         "src-1ef2430071",
         "src-55bad0aec3",
-        "src-850ffbfc56"
+        "src-850ffbfc56",
+        "src-09bd3b0c4b",
+        "src-0707e5c451"
       ],
       "local_asset_ids": [
         "school-op-mistral",
@@ -884,7 +921,8 @@
       "variant_ids": [
         "school-op-mistral",
         "priority-zipzippipe-pixiv-148186519-p09",
-        "lmy-sheets-18"
+        "lmy-sheets-18",
+        "apan-clipstral-2026-12"
       ],
       "persona_profile_id": "persona-atlas-mistral",
       "persona_profile_path": "encyclopedia/personas/mistral.md",
@@ -1305,7 +1343,8 @@
       "sources": [
         "src-461b32e833",
         "src-09938762db",
-        "src-e2d8c4bc1f"
+        "src-e2d8c4bc1f",
+        "src-f5390a2aec"
       ],
       "local_asset_ids": [],
       "not_claimed": [
@@ -1336,7 +1375,10 @@
       "creative_options_original": "可把乐谱或舞台作为原创提案，但不把提案当作已观察到的角色配件。",
       "sources": [
         "src-461b32e833",
-        "src-09938762db"
+        "src-09938762db",
+        "src-5ea226e814",
+        "src-8fcbf2bcca",
+        "src-bb47293ae6"
       ],
       "local_asset_ids": [],
       "not_claimed": [
@@ -1345,7 +1387,8 @@
         "所有版本均开放商用"
       ],
       "variant_ids": [
-        "nihilus-suno-dj"
+        "nihilus-suno-dj",
+        "zipzippipe-suno-2026-11"
       ],
       "persona_profile_id": "persona-atlas-suno",
       "persona_profile_path": "encyclopedia/personas/suno.md"
@@ -1463,7 +1506,9 @@
         "src-71269485bd",
         "src-c6b207832c",
         "src-9fea2dbdaf",
-        "src-fcebedbdec"
+        "src-fcebedbdec",
+        "src-23637077e3",
+        "src-b8e78f8197"
       ],
       "local_asset_ids": [
         "stepfun-portrait-lamp",
@@ -2262,11 +2307,14 @@
         "src-ec22f5225d",
         "src-9c2d55dd14",
         "src-cf7d1e39cc",
-        "src-42af62cf03"
+        "src-42af62cf03",
+        "src-e0123b5c8d",
+        "src-8fcbf2bcca"
       ],
       "local_asset_ids": [],
       "variant_ids": [
-        "lmy-sheets-19"
+        "lmy-sheets-19",
+        "zipzippipe-muse-2026-11"
       ],
       "reference_ids": [
         "ref-lmy-sheets-19"

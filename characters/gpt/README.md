@@ -153,3 +153,9 @@ GPT-6.2 Astra 与 Sol见 [产品动态](../../docs/16-news-and-character-search-
 ## 11 月作品追更
 
 [白龙娘的产品新闻台](../../docs/17-original-design-sheets-and-news-2026-11-19.md#work-bv1qnsh6qefs)
+
+## 2026-12-01 更新
+
+- 产品动态：OpenAI 与 Cisco 发布开源 Linux 运行时安全项目 [Shirudo](../../docs/19-official-adoption-works-voices-and-news-2026-12-01.md#product-news)（11-23）。
+- ZipZipPipe 换装分支（仅外链）：[白龙娘冬装（雪地毛绒大衣版）](https://www.bilibili.com/opus/1270425436155805696)，见 [新立绘与分支](../../docs/19-official-adoption-works-voices-and-news-2026-12-01.md#new-designs)。
+- 新增二创：[AI 三人娘搬家记](../../docs/19-official-adoption-works-voices-and-news-2026-12-01.md#work-bv1co1lzeef1)（尾段写实白龙娘登场）· [Gemini 猫娘解说《算力深渊》](../../docs/19-official-adoption-works-voices-and-news-2026-12-01.md#work-bv1ey1hzkenv)。

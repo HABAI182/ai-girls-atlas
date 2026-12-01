@@ -78,3 +78,8 @@
 ## 11 月产品与作品补充
 
 Mistral Large 4，见 [11 月产品动态](../../docs/15-ai-news-2026-11-19.md#product-news)。
+
+## 2026-12-01 更新
+
+- 产品动态：Mistral AI 于 11 月 30 日以 Apache 2.0 发布开放权重多模态嵌入模型 [Mistral Multimodal Embed（Clipstral）](../../docs/19-official-adoption-works-voices-and-news-2026-12-01.md#product-news)。
+- 新分支作品：阿潘的日记于 12 月 1 日发布 [Clipstral 娘化：多模态嵌入模型速报](../../docs/19-official-adoption-works-voices-and-news-2026-12-01.md#work-bv1up1vzveks)（深紫长发白紫机能风与发光三角棱镜），作为独立模型分支登记。

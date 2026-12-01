@@ -28,6 +28,8 @@
 
 **[跨平台二创与声音续录](docs/18-cross-platform-works-voices-and-news-2026-11-19.md)**补入 DALL·E 3、Nano Banana、MOSS 娘剧情 PV 和多种同人配音。
 
+**[千问官方联动、跨角色二创与 12 月初动态](docs/19-official-adoption-works-voices-and-news-2026-12-01.md)**收录千问官方《千问GO》、12 条抽帧二创与 11 段直接音轨分析、12 条新产品动态，以及 Muse、Suno、GLM 5.4、Gemini 4、Clipstral 等新立绘与分支线索。
+
 ## 想找什么
 
 | 目标 | 入口 |
@@ -41,9 +43,9 @@
 ## 当前收录
 
 <!-- generated:stats:start -->
-**54 个角色及关联条目 · 85 份本地参考文件 · 170 条视频 · 621 个来源入口 · 14 组下载素材**
+**54 个角色及关联条目 · 85 份本地参考文件 · 182 条视频 · 662 个来源入口 · 14 组下载素材**
 
-社区印象：14 个角色、65 条记录；另有 117 句本库原创对白。数量口径见[收录统计](docs/collection-status.md)。
+社区印象：15 个角色、69 条记录；另有 117 句本库原创对白。数量口径见[收录统计](docs/collection-status.md)。
 <!-- generated:stats:end -->
 
 社区印象、单作者设定和本库原创创作建议分别标注。视频逐条注明完整观看、抽帧、元数据或评论采样范围；已有研究不等于所有视频均已完整观看或试听。
@@ -52,6 +54,6 @@
 
 原作、具体作者、供应方及文件摘要见[数据入口](data/README.md)和[逐文件署名](THIRD_PARTY_NOTICES.md)。素材沿用各自许可；官方品牌资料以原站入口提供。素材用途和条件见[使用说明](docs/06-rights-and-provenance.md)，声音与图像分别记录。
 
-资料采集日期保存在各条记录；本次目录维护于 **2026-11-19**。[仍待补的内容](docs/07-gaps-and-roadmap.md)保留具体缺口。
+资料采集日期保存在各条记录；本次目录维护于 **2026-12-01**。[仍待补的内容](docs/07-gaps-and-roadmap.md)保留具体缺口。
 
 维护者：修改 JSON 后运行 `python scripts/generate_catalog.py`。提交前检查方法见[维护说明](docs/maintenance.md)。

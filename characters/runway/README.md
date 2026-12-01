@@ -48,3 +48,7 @@ Runway Praxis-1见 [产品动态](../../docs/16-news-and-character-search-2026-1
 ## 换渠道后的追查
 
 日文 note 与 Aipictors 的具名 AI 拟人系列补到其他模型的角色作品。沿 Runway 的日文、韩文名称与 RunwayML 绘画题继续查，只找到以 Runway 制作角色的教程和不相干的时装标题。学院的 Character Creator 展示如何做自定义形象。 [日文 AI 擬人化系列](https://note.com/glossy_stoat7085/m/m2ffcc899f99d) · [Runway Academy 示例](https://www.youtube.com/watch?v=lkoIxZu6X0c)
+
+## 2026-12-01 复查
+
+本轮继续检索 B 站（`Runway 拟人`、`Runway 娘化`）及上游仓库最新提交，返回动画生成测试（`BV1xC1RzhE45`）与无关娘化模组，未确认代表 Runway 品牌的具名拟人原作，继续维持 `wanted`。见 [12 月 1 日追查记录](../../docs/19-official-adoption-works-voices-and-news-2026-12-01.md#character-gaps)。

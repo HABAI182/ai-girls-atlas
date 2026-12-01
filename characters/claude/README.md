@@ -132,3 +132,8 @@
 ## 作品与配音续录
 
 [MiMo 问 Claude 的双人访谈](../../docs/18-cross-platform-works-voices-and-news-2026-11-19.md#work-bv1xgs56oeuy)
+
+## 2026-12-01 更新
+
+- 产品与行业动态：Anthropic 发布 [Claude Ship](../../docs/19-official-adoption-works-voices-and-news-2026-12-01.md#product-news)（11-20），CEO Dario Amodei 发表 [《We Must Pace the Frontier, Part 2》](../../docs/19-official-adoption-works-voices-and-news-2026-12-01.md#product-news)（11-30）宣布主动延后下一代前沿模型预训练。
+- 新增二创与演出：[Claude 小姐爱说相声《克家大鸡窝》](../../docs/19-official-adoption-works-voices-and-news-2026-12-01.md#work-bv1yj1hzfero)（手搓 Flash 人偶剧，片尾标注豆包配音）· [Gemini 猫娘解说《算力深渊》](../../docs/19-official-adoption-works-voices-and-news-2026-12-01.md#work-bv1ey1hzkenv)。

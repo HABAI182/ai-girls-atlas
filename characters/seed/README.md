@@ -56,3 +56,9 @@
 ## 11 月产品与作品补充
 
 Seedream 5.5，见 [11 月产品动态](../../docs/15-ai-news-2026-11-19.md#product-news)。
+
+## 2026-12-01 更新
+
+- 产品动态：字节跳动 Seed 团队发布 [Seed Audio 1.5](../../docs/19-official-adoption-works-voices-and-news-2026-12-01.md#product-news)（11-30）。
+- 上游分类同步：`shuaizenge/ai-girls` 于 11 月 24 日提交 `0e4d101171` 将 `zipzippipe-pixiv-148186519-p10.jpg` 移至 `characters/seed/adult/`，印证本库此前纠错。
+- 新增二创：[Seed 娘与 Kimi 娘《最后一杯酒》](../../docs/19-official-adoption-works-voices-and-news-2026-12-01.md#work-bv1w11xzhebc) · [Seed / MiniMax / 千问《超时空AI姬》](../../docs/19-official-adoption-works-voices-and-news-2026-12-01.md#work-bv1gx1azyeq6)。

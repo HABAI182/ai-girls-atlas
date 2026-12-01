@@ -11,3 +11,7 @@
 作品页将图片署名写作「识知不失智」，来源作者栏未标注。上游记录原图许可为 unknown。[作品页](https://xn--pssy23gqgbz2d718b.com/works/other202611130007.html) · [权利记录](https://github.com/lmy414/ai-chan-sheets/blob/415238bfdafa0fc153c8c0098e8efd4b57b2d5a5/%E7%89%88%E6%9D%83%E4%B8%8E%E6%8E%88%E6%9D%83.md)
 
 同为 Meta 相关索引的另一个造型档案见 [Llama 娘](../llama/README.md)。
+
+## 2026-12-01 更新
+
+- ZipZipPipe 独立立绘分支（仅外链）：奶白卷短发配一缕蓝挑染、圆眼镜与蓝色 ∞ 发夹、米白麻花毛衣外套，怀抱文件夹并提带羊驼挂件的暖光提灯，与既有 `识知不失智`/lmy414 粉蓝版属不同作者版本。[ZipZipPipe 原动态](https://www.bilibili.com/opus/1275718047036866562) · [视觉要点](../../docs/19-official-adoption-works-voices-and-news-2026-12-01.md#new-designs)

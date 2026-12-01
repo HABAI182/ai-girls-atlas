@@ -35,3 +35,7 @@
 ## Green_Thursday 的三人组
 
 Green_Thursday 用 Veritas、Elega、Fides 分别代表 Midjourney 的叙事感性、视觉构图、细节精度。原文的主色是洋红、绿松石蓝和嫩绿。这个版本按作者文字收录。 [原始设定](https://note.com/glossy_stoat7085/n/n81e2cbaeffcd)
+
+## 2026-12-01 更新
+
+- 产品动态：Midjourney 与 Spellbrush 于 11 月 24 日发布 [Niji 8](../../docs/19-official-adoption-works-voices-and-news-2026-12-01.md#product-news)，上线原生 HD 及替代 `--cref` 的自然语言 Edit 角色一致性功能。

@@ -772,6 +772,241 @@
       "direct_audio_performance_ids": [
         "voice-performance-BV1mbxs6SE2S-75"
       ]
+    },
+    {
+      "id": "audio-BV1A5yzzVEs7",
+      "title": "大小姐驾到《千问GO》！",
+      "kind": "官方角色歌曲 MV",
+      "character_ids": [
+        "qwen"
+      ],
+      "video_id": "BV1A5yzzVEs7",
+      "source_id": "src-4842ebeaf0",
+      "source_url": "https://www.bilibili.com/video/BV1A5yzzVEs7/",
+      "publisher": "千问APP",
+      "duration_seconds": 189,
+      "source_chain_ids": [],
+      "content_summary": "通义千问官方账号发布的千问大小姐主题曲，前段为明快流行女声，中段转轻柔钢琴近距吟唱。",
+      "access_mode": "original_publication",
+      "local_copy": false,
+      "voice_model_download": null,
+      "review_scope": "direct_audio_model_from_original_stream",
+      "rights_as_recorded": "原作品声音入口；单独使用的范围按原出处。",
+      "checked_on": "2026-12-01",
+      "performance_case_path": "docs/19-official-adoption-works-voices-and-news-2026-12-01.md",
+      "direct_audio_performance_ids": [
+        "voice-performance-BV1A5yzzVEs7-20",
+        "voice-performance-BV1A5yzzVEs7-95"
+      ]
+    },
+    {
+      "id": "audio-BV1ezyRzgEDK",
+      "title": "我把《大鱼》改成了《大肥鱼》，原唱老师对不起【AI MV大赛】",
+      "kind": "同人改词翻唱",
+      "character_ids": [
+        "deepseek",
+        "claude"
+      ],
+      "video_id": "BV1ezyRzgEDK",
+      "source_id": "src-64d934fe1c",
+      "source_url": "https://www.bilibili.com/video/BV1ezyRzgEDK/",
+      "publisher": "DeepSeek鲸鱼娘在运营",
+      "duration_seconds": 218,
+      "source_chain_ids": [],
+      "content_summary": "简介标注 HeartMuLa 编曲、汐未央改词演唱，采用柔和抒情女声反衬大肥鱼自嘲歌词。",
+      "access_mode": "original_publication",
+      "local_copy": false,
+      "voice_model_download": null,
+      "review_scope": "direct_audio_model_from_original_stream",
+      "rights_as_recorded": "原作品声音入口；单独使用的范围按原出处。",
+      "checked_on": "2026-12-01",
+      "performance_case_path": "docs/19-official-adoption-works-voices-and-news-2026-12-01.md",
+      "direct_audio_performance_ids": [
+        "voice-performance-BV1ezyRzgEDK-25",
+        "voice-performance-BV1ezyRzgEDK-118"
+      ]
+    },
+    {
+      "id": "audio-BV1Co1LzEEf1",
+      "title": "【带着AI穿越2018】番外篇：AI三人娘搬家记！！！",
+      "kind": "群像小剧场配音",
+      "character_ids": [
+        "qwen",
+        "grok",
+        "gemini"
+      ],
+      "video_id": "BV1Co1LzEEf1",
+      "source_id": "src-8ad60f77f3",
+      "source_url": "https://www.bilibili.com/video/BV1Co1LzEEf1/",
+      "publisher": "卜肉熊brx",
+      "duration_seconds": 296,
+      "source_chain_ids": [],
+      "content_summary": "搬家分工段落的角色口语对白与轻喜剧配乐音效；发布页未标注具体语音工具。",
+      "access_mode": "original_publication",
+      "local_copy": false,
+      "voice_model_download": null,
+      "review_scope": "direct_audio_model_from_original_stream",
+      "rights_as_recorded": "原作品声音入口；单独使用的范围按原出处。",
+      "checked_on": "2026-12-01",
+      "performance_case_path": "docs/19-official-adoption-works-voices-and-news-2026-12-01.md",
+      "direct_audio_performance_ids": [
+        "voice-performance-BV1Co1LzEEf1-40"
+      ]
+    },
+    {
+      "id": "audio-BV1yJ1hzfERo",
+      "title": "【AI讲相声】Claude小姐爱说相声——《克家大鸡窝》",
+      "kind": "相声双人配音",
+      "character_ids": [
+        "claude"
+      ],
+      "video_id": "BV1yJ1hzfERo",
+      "source_id": "src-0e74c58981",
+      "source_url": "https://www.bilibili.com/video/BV1yJ1hzfERo/",
+      "publisher": "孑诺DESU",
+      "duration_seconds": 297,
+      "source_chain_ids": [],
+      "content_summary": "片尾演职员水牌明确标明配音工具为豆包；夸张逗哏男声与捧哏女声交替并配笑声掌声。",
+      "access_mode": "original_publication",
+      "local_copy": false,
+      "voice_model_download": null,
+      "review_scope": "direct_audio_model_from_original_stream",
+      "rights_as_recorded": "原作品声音入口；单独使用的范围按原出处。",
+      "checked_on": "2026-12-01",
+      "performance_case_path": "docs/19-official-adoption-works-voices-and-news-2026-12-01.md",
+      "direct_audio_performance_ids": [
+        "voice-performance-BV1yJ1hzfERo-165"
+      ]
+    },
+    {
+      "id": "audio-BV1ey1hzkEnV",
+      "title": "【游点灵】Gemini猫娘亲自解说！我把AI大模型做成肉鸽，组队大战拔网线之神！",
+      "kind": "角色实况解说配音",
+      "character_ids": [
+        "gemini",
+        "gpt",
+        "claude",
+        "deepseek"
+      ],
+      "video_id": "BV1ey1hzkEnV",
+      "source_id": "src-c80f32f015",
+      "source_url": "https://www.bilibili.com/video/BV1ey1hzkEnV/",
+      "publisher": "子书景明丶",
+      "duration_seconds": 85,
+      "source_chain_ids": [],
+      "content_summary": "画中画 Gemini 星辰猫娘高速解说游戏实况，叠加轻快电子游戏 BGM 与打击音效。",
+      "access_mode": "original_publication",
+      "local_copy": false,
+      "voice_model_download": null,
+      "review_scope": "direct_audio_model_from_original_stream",
+      "rights_as_recorded": "原作品声音入口；单独使用的范围按原出处。",
+      "checked_on": "2026-12-01",
+      "performance_case_path": "docs/19-official-adoption-works-voices-and-news-2026-12-01.md",
+      "direct_audio_performance_ids": [
+        "voice-performance-BV1ey1hzkEnV-8"
+      ]
+    },
+    {
+      "id": "audio-BV1Gx1azyEQ6",
+      "title": "[seed/MiniMax/千问] 国服第一多模态殿下💫超时空AI姬【AI MV大赛】",
+      "kind": "舞台偶像 MV 音轨",
+      "character_ids": [
+        "qwen",
+        "minimax",
+        "seed"
+      ],
+      "video_id": "BV1Gx1azyEQ6",
+      "source_id": "src-165ee23f53",
+      "source_url": "https://www.bilibili.com/video/BV1Gx1azyEQ6/",
+      "publisher": "观月时雨_sigure",
+      "duration_seconds": 99,
+      "source_chain_ids": [],
+      "content_summary": "多模型舞台 MV 配日语偶像流行曲（《世界第一的公主殿下》风格），记录整体舞台音乐节奏，不冒称独立中文音色库。",
+      "access_mode": "original_publication",
+      "local_copy": false,
+      "voice_model_download": null,
+      "review_scope": "direct_audio_model_from_original_stream",
+      "rights_as_recorded": "原作品声音入口；单独使用的范围按原出处。",
+      "checked_on": "2026-12-01",
+      "performance_case_path": "docs/19-official-adoption-works-voices-and-news-2026-12-01.md",
+      "direct_audio_performance_ids": [
+        "voice-performance-BV1Gx1azyEQ6-28"
+      ]
+    },
+    {
+      "id": "audio-BV13a1az6E1c",
+      "title": "大肥鱼《我记得》｜AI 原创单曲，这次她真的唱给你听",
+      "kind": "RVC 原创单曲演唱",
+      "character_ids": [
+        "deepseek"
+      ],
+      "video_id": "BV13a1az6E1c",
+      "source_id": "src-d0ea233e94",
+      "source_url": "https://www.bilibili.com/video/BV13a1az6E1c/",
+      "publisher": "星际无线X",
+      "duration_seconds": 60,
+      "source_chain_ids": [],
+      "content_summary": "作者明确标明原曲 SeedMusic 1.0、演唱大肥鱼 RVC W61（pitch -4），非真人演唱。",
+      "access_mode": "original_publication",
+      "local_copy": false,
+      "voice_model_download": null,
+      "review_scope": "direct_audio_model_from_original_stream",
+      "rights_as_recorded": "原作品声音入口；单独使用的范围按原出处。",
+      "checked_on": "2026-12-01",
+      "performance_case_path": "docs/19-official-adoption-works-voices-and-news-2026-12-01.md",
+      "direct_audio_performance_ids": [
+        "voice-performance-BV13a1az6E1c-16"
+      ]
+    },
+    {
+      "id": "audio-BV1461RzYEDY",
+      "title": "【蓝汐翻唱】二犬映月（人声模仿二胡·整首）",
+      "kind": "Seed-VC 人声仿乐器翻唱",
+      "character_ids": [
+        "deepseek"
+      ],
+      "video_id": "BV1461RzYEDY",
+      "source_id": "src-b6bd6ed0f5",
+      "source_url": "https://www.bilibili.com/video/BV1461RzYEDY/",
+      "publisher": "真珠的本地大鲸鱼",
+      "duration_seconds": 83,
+      "source_chain_ids": [],
+      "content_summary": "作者注明以 Seed-VC 将原曲「人声模仿二胡」转换为蓝汐本音，原曲署名休念我姓名。",
+      "access_mode": "original_publication",
+      "local_copy": false,
+      "voice_model_download": null,
+      "review_scope": "direct_audio_model_from_original_stream",
+      "rights_as_recorded": "原作品声音入口；单独使用的范围按原出处。",
+      "checked_on": "2026-12-01",
+      "performance_case_path": "docs/19-official-adoption-works-voices-and-news-2026-12-01.md",
+      "direct_audio_performance_ids": [
+        "voice-performance-BV1461RzYEDY-22"
+      ]
+    },
+    {
+      "id": "audio-BV1Up1vzVEKS",
+      "title": "《Clipstral娘化：一个模型，看懂图片、视频和所有语言》",
+      "kind": "模型科普旁白配音",
+      "character_ids": [
+        "mistral"
+      ],
+      "video_id": "BV1Up1vzVEKS",
+      "source_id": "src-0707e5c451",
+      "source_url": "https://www.bilibili.com/video/BV1Up1vzVEKS/",
+      "publisher": "阿潘的日记",
+      "duration_seconds": 88,
+      "source_chain_ids": [],
+      "content_summary": "Clipstral 娘化科普视频的平稳中文女声旁白，背景铺轻缓钢琴与环境电子乐。",
+      "access_mode": "original_publication",
+      "local_copy": false,
+      "voice_model_download": null,
+      "review_scope": "direct_audio_model_from_original_stream",
+      "rights_as_recorded": "原作品声音入口；单独使用的范围按原出处。",
+      "checked_on": "2026-12-01",
+      "performance_case_path": "docs/19-official-adoption-works-voices-and-news-2026-12-01.md",
+      "direct_audio_performance_ids": [
+        "voice-performance-BV1Up1vzVEKS-14"
+      ]
     }
   ]
 }

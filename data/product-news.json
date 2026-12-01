@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "checked_on": "2026-11-19",
+  "checked_on": "2026-12-01",
   "source_scope": "official_publication_and_documentation; community original uploads reviewed separately",
   "records": [
     {
@@ -885,6 +885,227 @@
       "summary": "腾讯云开发者社区的官方文章列出正式版新增图像理解和计算机操作能力，以及 TokenHub 接入。11 月 18 日开权重的 Hy4 flash 另有条目。",
       "editorial_atlas_use": "给深发算盘版或浅蓝红围巾版的混元二创引用具体产品型号。",
       "page_path": "docs/18-cross-platform-works-voices-and-news-2026-11-19.md",
+      "section_anchor": "product-news"
+    },
+    {
+      "id": "stepfun-step-5",
+      "date": "2026-12-01",
+      "date_kind": "source_event",
+      "status_as_recorded": "官方文档上线",
+      "checked_on": "2026-12-01",
+      "title": "阶跃星辰 Step 5 / Step 5 Preview",
+      "character_ids": [
+        "stepfun"
+      ],
+      "source_ids": [
+        "src-23637077e3",
+        "src-b8e78f8197"
+      ],
+      "summary": "阶跃星辰推出新一代多模态旗舰模型 Step 5（此前以匿名代号 HungerG 盲测），支持文本、图像与视频输入及百万级上下文，官方开发者文档同步列出 Step 5 与 Step 5 Preview。",
+      "editorial_atlas_use": "可为已收录本地原图的 StepFun 娘补充最新旗舰型号语境，角色外观仍以甶丶原稿为准。",
+      "page_path": "docs/19-official-adoption-works-voices-and-news-2026-12-01.md",
+      "section_anchor": "product-news"
+    },
+    {
+      "id": "seed-audio-15",
+      "date": "2026-11-30",
+      "date_kind": "source_event",
+      "status_as_recorded": "官方技术博客发布",
+      "checked_on": "2026-12-01",
+      "title": "字节跳动 Seed Audio 1.5",
+      "character_ids": [
+        "seed",
+        "doubao"
+      ],
+      "source_ids": [
+        "src-10c4962125",
+        "src-44c2950a12"
+      ],
+      "summary": "ByteDance Seed 团队于 11 月 30 日发布面向专业制作的音频创作模型 Seed Audio 1.5，官网博客与产品页同步介绍其全场景音频与多轨生成能力。",
+      "editorial_atlas_use": "为 Seed 娘及豆包系二创里的配乐、多角色配音与音效制作提供官方工具出处。",
+      "page_path": "docs/19-official-adoption-works-voices-and-news-2026-12-01.md",
+      "section_anchor": "product-news"
+    },
+    {
+      "id": "mistral-clipstral",
+      "date": "2026-11-30",
+      "date_kind": "source_event",
+      "status_as_recorded": "开放权重发布（Apache 2.0）",
+      "checked_on": "2026-12-01",
+      "title": "Mistral Multimodal Embed（Clipstral）",
+      "character_ids": [
+        "mistral"
+      ],
+      "source_ids": [
+        "src-09bd3b0c4b"
+      ],
+      "summary": "Mistral AI 发布 1.24B 开放权重多模态嵌入模型 Clipstral，可将原分辨率图片、视频片段与多语言长文本映射到同一 1024 维向量空间，用于跨模态检索、分类与数据去重。",
+      "editorial_atlas_use": "发布次日 B 站即出现 Clipstral 娘化速报，与 Mistral 既有红帽法师/法棍猫猫形象各自按分支登记。",
+      "page_path": "docs/19-official-adoption-works-voices-and-news-2026-12-01.md",
+      "section_anchor": "product-news"
+    },
+    {
+      "id": "anthropic-pace-frontier-2",
+      "date": "2026-11-30",
+      "date_kind": "source_event",
+      "status_as_recorded": "CEO 长文宣布延后下一代预训练",
+      "checked_on": "2026-12-01",
+      "title": "Dario Amodei《We Must Pace the Frontier, Part 2》",
+      "character_ids": [
+        "claude"
+      ],
+      "source_ids": [
+        "src-7137582ce0"
+      ],
+      "summary": "Anthropic CEO Dario Amodei 发文宣布主动将下一代前沿模型预训练延后至少六周，抽调人力强化权重安全与对齐，并提出前沿 AI 立法原则（含风险评估与缓冲期等）。",
+      "editorial_atlas_use": "为 Claude 社区里合规、安全守门人与节奏控制等二创梗补充 11 月底最新公司表态出处。",
+      "page_path": "docs/19-official-adoption-works-voices-and-news-2026-12-01.md",
+      "section_anchor": "product-news"
+    },
+    {
+      "id": "kimi-for-science",
+      "date": "2026-11-26",
+      "date_kind": "source_event",
+      "status_as_recorded": "官网开放申请",
+      "checked_on": "2026-12-01",
+      "title": "月之暗面 Kimi for Science 科研支持计划",
+      "character_ids": [
+        "kimi"
+      ],
+      "source_ids": [
+        "src-013dbdf703"
+      ],
+      "summary": "Kimi 官网开放面向自然科学、工程学及交叉学科研究者的科研支持计划，提供最高 15 万元 Kimi API 额度（约 70 亿 Token）与技术资源，首期申请截止 12 月 8 日。",
+      "editorial_atlas_use": "丰富 Kimi 娘档案在科研协作与长文文献分析方向的官方产品背景。",
+      "page_path": "docs/19-official-adoption-works-voices-and-news-2026-12-01.md",
+      "section_anchor": "product-news"
+    },
+    {
+      "id": "minimax-h3-family-nov26",
+      "date": "2026-11-26",
+      "date_kind": "source_event",
+      "status_as_recorded": "官方博客与投关页更新",
+      "checked_on": "2026-12-01",
+      "title": "MiniMax H3 家族生态更新与密码分析研究",
+      "character_ids": [
+        "minimax"
+      ],
+      "source_ids": [
+        "src-c45338ea2a",
+        "src-41c7e507a8"
+      ],
+      "summary": "MiniMax 于 11 月 26 日发表《The H3 Family: Models, Community, and What's Next》，同月 20 日另发布实用密码分析研究；B 站新收 MV 已直接选用 H3 与 H3-Image 参与制片。",
+      "editorial_atlas_use": "与超时空 AI 姬 MV 的制片工具标注形成交叉对照，区别模型能力与角色形象。",
+      "page_path": "docs/19-official-adoption-works-voices-and-news-2026-12-01.md",
+      "section_anchor": "product-news"
+    },
+    {
+      "id": "midjourney-niji-8",
+      "date": "2026-11-24",
+      "date_kind": "source_event",
+      "status_as_recorded": "官方正式上线",
+      "checked_on": "2026-12-01",
+      "title": "Midjourney / Spellbrush Niji 8",
+      "character_ids": [
+        "midjourney"
+      ],
+      "source_ids": [
+        "src-f5390a2aec"
+      ],
+      "summary": "Niji 8 上线并开放 --niji 8 与原生 HD 选项，推出内置自然语言 Edit 功能替代旧版 --cref，支持将角色设定图与不同场景组合并保持人物一致性。",
+      "editorial_atlas_use": "对二次元 AI 娘立绘、换装与跨场景保持一致性具有直接制作参考价值。",
+      "page_path": "docs/19-official-adoption-works-voices-and-news-2026-12-01.md",
+      "section_anchor": "product-news"
+    },
+    {
+      "id": "openai-cisco-shirudo",
+      "date": "2026-11-23",
+      "date_kind": "source_event",
+      "status_as_recorded": "开源运行时安全项目发布",
+      "checked_on": "2026-12-01",
+      "title": "OpenAI 与 Cisco 发布 Shirudo",
+      "character_ids": [
+        "gpt",
+        "codex"
+      ],
+      "source_ids": [
+        "src-83b9621afe"
+      ],
+      "summary": "OpenAI 与 Cisco 联合发布开源 Linux 运行时防护项目 Shirudo，在受控测试中演示由 Codex 生成的防护规则在不重启服务的情况下拦截 Java4Shell 漏洞利用。",
+      "editorial_atlas_use": "可同时关联 GPT 龙娘与 Codex 龙娘档案中的基础设施安全及自动化修补题材。",
+      "page_path": "docs/19-official-adoption-works-voices-and-news-2026-12-01.md",
+      "section_anchor": "product-news"
+    },
+    {
+      "id": "glm-54-loop-transformer",
+      "date": "2026-11-22",
+      "date_kind": "source_event",
+      "status_as_recorded": "向 GLM Coding Plan 开放",
+      "checked_on": "2026-12-01",
+      "title": "智谱 GLM-5.4（首个 Loop Transformer 旗舰）",
+      "character_ids": [
+        "glm",
+        "zcode"
+      ],
+      "source_ids": [
+        "src-224aeea821",
+        "src-0f77f061df"
+      ],
+      "summary": "智谱于 11 月 22 日发布首代采用 Loop Transformer 架构的旗舰模型 GLM-5.4，通过循环复用共享层深化推理、主打泛 Coding，同步上线 ZCode 等编码平台并将套餐额度提升至 1.5 倍。",
+      "editorial_atlas_use": "对应 ZipZipPipe 随后绘制的 GLM 5.4 狐狸装与社区健身冲刺 5.5 玩梗视频。",
+      "page_path": "docs/19-official-adoption-works-voices-and-news-2026-12-01.md",
+      "section_anchor": "product-news"
+    },
+    {
+      "id": "claude-ship-nov20",
+      "date": "2026-11-20",
+      "date_kind": "source_event",
+      "status_as_recorded": "官方产品页上线",
+      "checked_on": "2026-12-01",
+      "title": "Anthropic Claude Ship",
+      "character_ids": [
+        "claude"
+      ],
+      "source_ids": [
+        "src-e8b1c8942e"
+      ],
+      "summary": "Anthropic 推出 Claude Ship，围绕 GitHub Pull Request 提供自动代码审查、修复与按团队策略自动审批流程。",
+      "editorial_atlas_use": "可补充 Claude 工程协作与代码评审类二创的官方功能语境。",
+      "page_path": "docs/19-official-adoption-works-voices-and-news-2026-12-01.md",
+      "section_anchor": "product-news"
+    },
+    {
+      "id": "thinking-machines-inkling-2-mini",
+      "date": "2026-11-20",
+      "date_kind": "source_event",
+      "status_as_recorded": "开放权重模型发布",
+      "checked_on": "2026-12-01",
+      "title": "Thinking Machines Lab Inkling 2 Mini",
+      "character_ids": [],
+      "source_ids": [
+        "src-89c1b5008b"
+      ],
+      "summary": "Thinking Machines Lab 发布可在笔记本端运行的开放权重循环 Transformer 模型 Inkling 2 Mini，每 Token 将中间层循环三次以用更少 Token 完成推理。",
+      "editorial_atlas_use": "与同期 GLM-5.4 共同体现 11 月下旬循环 Transformer 技术趋势，留作行业节点档案。",
+      "page_path": "docs/19-official-adoption-works-voices-and-news-2026-12-01.md",
+      "section_anchor": "product-news"
+    },
+    {
+      "id": "suno-visuals-nov17",
+      "date": "2026-11-17",
+      "date_kind": "source_event",
+      "status_as_recorded": "官方博客发布（补录）",
+      "checked_on": "2026-12-01",
+      "title": "Suno Visuals",
+      "character_ids": [
+        "suno"
+      ],
+      "source_ids": [
+        "src-bb47293ae6"
+      ],
+      "summary": "Suno 推出 Visuals 创意视频工具，可将歌曲直接扩展为音乐短片、歌词视频或完整视觉世界，延续 10 月 Speech 语音能力后的多媒介扩展。",
+      "editorial_atlas_use": "补齐上批未收的 Suno 官方动态，与本轮新收 ZipZipPipe Suno 独立立绘相互参照。",
+      "page_path": "docs/19-official-adoption-works-voices-and-news-2026-12-01.md",
       "section_anchor": "product-news"
     }
   ],

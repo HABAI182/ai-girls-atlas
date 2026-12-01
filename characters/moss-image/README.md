@@ -27,3 +27,7 @@
 ## 语音制作参考
 
 语音模型系列有配套演示、语音设计和对话示例。图像模型 MOSS-Image 的同人 PV 旁白则已由作者标为曼波 TTS。 [OpenMOSS · MOSS-TTS](https://github.com/OpenMOSS/MOSS-TTS)
+
+## 2026-12-01 第三方作品复查
+
+本轮复查 B 站 `MOSS娘` 与 `MOSS-Image 拟人` 检索结果：`BV1wbyLzyED1` 实际以 MOSS 与 H3 作工具生成豆包/鲸鱼娘/Claude 舞蹈，`BV1NHyLzJEyA` 属《流浪地球》MOSS 同名梗。仍未确认以 MOSS-Image 娘为主角的第三方同人视频。见 [12 月 1 日追查记录](../../docs/19-official-adoption-works-voices-and-news-2026-12-01.md#character-gaps)。

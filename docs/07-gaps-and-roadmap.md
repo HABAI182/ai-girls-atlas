@@ -22,7 +22,7 @@
 | 多视图 | MiMo已有同作者三视图；Seed、MiniMax、Llama等仍缺同一作者完整正侧背 |
 | StepFun | 已取得两张立绘和专武原PNG，后续可补同作者三视图 |
 | Microsoft Copilot | HKR明确产品分支已补；校园项目仍单列，不猜归属 |
-| 可灵、Runway、FLUX | 11 月 19 日重查后仍待具名角色作品，[跨平台追查](../docs/18-cross-platform-works-voices-and-news-2026-11-19.md#character-gaps) |
+| 可灵、Runway、FLUX | 12 月 1 日复查 B 站与上游仓库后仍待具名角色原作，[最新追查记录](../docs/19-official-adoption-works-voices-and-news-2026-12-01.md#character-gaps) |
 | Sora历史档案 | raikajones制作截图分支已补，完整原视频/多视图仍可继续找 |
 | 声音 | 目前以原作品索引为主；继续找作者明确提供的干音、伴奏、音色模型与预设 |
 

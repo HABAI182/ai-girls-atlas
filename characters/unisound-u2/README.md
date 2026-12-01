@@ -29,3 +29,7 @@
 云知声的声音制作工具按文本说明设计音色。它提供制作入口，作者图里的 U2-Flash 娘没有可确认的同人音色。 [云知声 · U2-TTS-Design](https://unisound.com/tts-design)
 
 本轮继续沿用户帖、视频标签和跨语种创作站追公开二创，已确认的角色素材仍以独立原帖为主。 [第三方作品核对](../../docs/18-cross-platform-works-voices-and-news-2026-11-19.md#third-party)
+
+## 2026-12-01 第三方作品复查
+
+本轮复查 B 站 `云知声 U2 拟人` 与 `U2-Flash 拟人` 检索结果，主要返回 U2-Flash-1118 评测与资讯视频，仍未确认青绿全息 U2 娘的第三方二创视频或配音。见 [12 月 1 日追查记录](../../docs/19-official-adoption-works-voices-and-news-2026-12-01.md#character-gaps)。

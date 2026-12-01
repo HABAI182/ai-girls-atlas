@@ -91,3 +91,8 @@
 MiniMax H3-Image，见 [11 月产品动态](../../docs/15-ai-news-2026-11-19.md#product-news)。
 
 社区作品入口。[三位老师手势接力](../../docs/15-ai-news-2026-11-19.md#work-bv1zxxx6rerm)
+
+## 2026-12-01 更新
+
+- 产品动态：MiniMax 发表 [H3 家族生态更新与密码分析研究](../../docs/19-official-adoption-works-voices-and-news-2026-12-01.md#product-news)（11-26）。
+- 新增二创：[Seed / MiniMax / 千问《超时空AI姬》](../../docs/19-official-adoption-works-voices-and-news-2026-12-01.md#work-bv1gx1azyeq6)（同框出场并标明使用 MiniMax H3 / H3-Image 参与制片）。

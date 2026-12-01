@@ -108,3 +108,8 @@ Kimi K3.1 Pro，见 [11 月产品动态](../../docs/15-ai-news-2026-11-19.md#pro
 ## 11 月二创作品续补
 
 [Kimi × GLM 四格开麦](../../docs/16-news-and-character-search-2026-11-19.md#work-bv1mshg6ned1)
+
+## 2026-12-01 更新
+
+- 产品动态：月之暗面启动 [Kimi for Science 科研支持计划](../../docs/19-official-adoption-works-voices-and-news-2026-12-01.md#product-news)（11-26）。
+- 新增二创与开源桌宠：[Seed 娘与 Kimi 娘《最后一杯酒》](../../docs/19-official-adoption-works-voices-and-news-2026-12-01.md#work-bv1w11xzhebc) · [Kimi 娘开源桌宠 v1.2.0 吹长笛演示](../../docs/19-official-adoption-works-voices-and-news-2026-12-01.md#work-bv1sd1ozeerb) · [Momoyeyu/kimi-chan-pet](https://github.com/Momoyeyu/kimi-chan-pet)（美术 CC BY-NC 4.0，代码 MIT，仅外链登记）。

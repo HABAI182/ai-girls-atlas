@@ -1,5 +1,5 @@
 {
-  "checked_on": "2026-10-21",
+  "checked_on": "2026-12-01",
   "gaps": [
     {
       "id": "yuanbao",
@@ -23,19 +23,18 @@
       "existing_character_status": "wanted",
       "bilibili_search_scope": "returned_candidates",
       "latest_check": {
-        "checked_on": "2026-11-19",
-        "baseline_commit": "ba58591",
+        "checked_on": "2026-12-01",
+        "baseline_commit": "702e9ed",
         "platforms": [
-          "微博品牌主页",
-          "广告创意档案",
-          "跨语种创作话题"
+          "Bilibili 公开检索",
+          "saya-ch/model-muses@e3484b461f",
+          "shuaizenge/ai-girls@0e4d101171"
         ],
         "alternate_language_queries": true,
         "outcome": "unconfirmed",
-        "reviewed_result": "广告门的快手《灵蛇奇遇》有明确的角色设计，但文中指向生肖联名限定形象，采用可灵作为制作工具。本次另查了微博品牌主页和品牌用词，仍缺作者明确写为快手可灵本体的娘化作品。",
+        "reviewed_result": "2026-12-01 复查 B 站「可灵娘」「可灵 拟人」「Kling 拟人」及上游图鉴最新提交，结果主要为《崩坏学园 2》灵依娘、省拟《省灵仙传》与工具生成样片，仍未确认代表快手可灵本体的具名拟人原作。",
         "source_ids": [
-          "src-337483c131",
-          "src-7120175c39"
+          "src-8fcbf2bcca"
         ]
       },
       "prior_checks": [
@@ -82,6 +81,22 @@
             "src-826963531f",
             "src-da0c89d254"
           ]
+        },
+        {
+          "checked_on": "2026-11-19",
+          "baseline_commit": "ba58591",
+          "platforms": [
+            "微博品牌主页",
+            "广告创意档案",
+            "跨语种创作话题"
+          ],
+          "alternate_language_queries": true,
+          "outcome": "unconfirmed",
+          "reviewed_result": "广告门的快手《灵蛇奇遇》有明确的角色设计，但文中指向生肖联名限定形象，采用可灵作为制作工具。本次另查了微博品牌主页和品牌用词，仍缺作者明确写为快手可灵本体的娘化作品。",
+          "source_ids": [
+            "src-337483c131",
+            "src-7120175c39"
+          ]
         }
       ]
     },
@@ -95,19 +110,19 @@
       "bilibili_search_scope": "API response unavailable; supplemented by web search",
       "access_note": "B站接口本轮未返回可解析结果；网页检索仍未得到本库可确认方案。",
       "latest_check": {
-        "checked_on": "2026-11-19",
-        "baseline_commit": "ba58591",
+        "checked_on": "2026-12-01",
+        "baseline_commit": "702e9ed",
         "platforms": [
-          "note",
-          "Aipictors",
-          "YouTube 创作者和品牌设计作品索引"
+          "Bilibili 公开检索",
+          "saya-ch/model-muses@e3484b461f",
+          "shuaizenge/ai-girls@0e4d101171"
         ],
         "alternate_language_queries": true,
         "outcome": "unconfirmed",
-        "reviewed_result": "日文 note 与 Aipictors 的具名 AI 拟人系列补到其他模型的角色作品。沿 Runway 的日文、韩文名称与 RunwayML 绘画题继续查，只找到以 Runway 制作角色的教程和不相干的时装标题。学院的 Character Creator 展示如何做自定义形象。",
+        "reviewed_result": "2026-12-01 复查 B 站「Runway 拟人」「Runway 娘化」及上游仓库最新提交，返回 Runway 动画生成测试（如 BV1xC1RzhE45）、获奖短片与时装/动物娘化模组，仍未确认代表 Runway 品牌的具名拟人原作。",
         "source_ids": [
-          "src-b69fbdaacc",
-          "src-523116520d"
+          "src-47c46f9f30",
+          "src-8fcbf2bcca"
         ]
       },
       "prior_checks": [
@@ -154,6 +169,22 @@
           "source_ids": [
             "src-39226f7145"
           ]
+        },
+        {
+          "checked_on": "2026-11-19",
+          "baseline_commit": "ba58591",
+          "platforms": [
+            "note",
+            "Aipictors",
+            "YouTube 创作者和品牌设计作品索引"
+          ],
+          "alternate_language_queries": true,
+          "outcome": "unconfirmed",
+          "reviewed_result": "日文 note 与 Aipictors 的具名 AI 拟人系列补到其他模型的角色作品。沿 Runway 的日文、韩文名称与 RunwayML 绘画题继续查，只找到以 Runway 制作角色的教程和不相干的时装标题。学院的 Character Creator 展示如何做自定义形象。",
+          "source_ids": [
+            "src-b69fbdaacc",
+            "src-523116520d"
+          ]
         }
       ]
     },
@@ -167,19 +198,19 @@
       "bilibili_search_scope": "API response unavailable; supplemented by web search",
       "access_note": "B站接口本轮未返回可解析结果；网页检索仍未得到本库可确认方案。",
       "latest_check": {
-        "checked_on": "2026-11-19",
-        "baseline_commit": "ba58591",
+        "checked_on": "2026-12-01",
+        "baseline_commit": "702e9ed",
         "platforms": [
-          "ArtStation",
-          "Aipictors",
-          "LoRA 卡片和角色画廊"
+          "Bilibili 公开检索",
+          "saya-ch/model-muses@e3484b461f",
+          "shuaizenge/ai-girls@0e4d101171"
         ],
         "alternate_language_queries": true,
         "outcome": "unconfirmed",
-        "reviewed_result": "ArtStation 上 BrawnyAi 并排比较 Qwen 与 FLUX 的生成图；Aipictors、LiblibAI 等结果混有 FLUX 模型标签和服装 LoRA。具体检索里的角色是生成对象或对照例，仍缺作者明确声明用角色代表 Black Forest Labs FLUX 的原作。",
+        "reviewed_result": "2026-12-01 复查 B 站「FLUX 拟人」「FLUX 娘化」及上游仓库最新提交，返回生图模型横评（如 BV18qsm6SEm9）与 ComfyUI 工作流教程，仍未确认作者明确以人物代表 Black Forest Labs FLUX 的原作。",
         "source_ids": [
-          "src-be75766cb8",
-          "src-839a5043ed"
+          "src-c332f88c07",
+          "src-8fcbf2bcca"
         ]
       },
       "prior_checks": [
@@ -223,6 +254,22 @@
           "reviewed_result": "图像搜索和 GitHub 查到 FLUX 画风微调、工作流及生成角色；同名 FLUX 页也有时装、无关作品和摄影。对照件中的动漫形象为画风示范。尚未找到作者明确用人物代表 Black Forest Labs FLUX 模型的稿件。",
           "source_ids": [
             "src-26f4bfb2bd"
+          ]
+        },
+        {
+          "checked_on": "2026-11-19",
+          "baseline_commit": "ba58591",
+          "platforms": [
+            "ArtStation",
+            "Aipictors",
+            "LoRA 卡片和角色画廊"
+          ],
+          "alternate_language_queries": true,
+          "outcome": "unconfirmed",
+          "reviewed_result": "ArtStation 上 BrawnyAi 并排比较 Qwen 与 FLUX 的生成图；Aipictors、LiblibAI 等结果混有 FLUX 模型标签和服装 LoRA。具体检索里的角色是生成对象或对照例，仍缺作者明确声明用角色代表 Black Forest Labs FLUX 的原作。",
+          "source_ids": [
+            "src-be75766cb8",
+            "src-839a5043ed"
           ]
         }
       ]

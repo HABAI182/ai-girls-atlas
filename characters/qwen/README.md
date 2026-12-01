@@ -113,3 +113,8 @@ Qwen4-Max，见 [11 月产品动态](../../docs/15-ai-news-2026-11-19.md#product
 ## 作品与配音续录
 
 [千问出道曲《一问千金》](../../docs/18-cross-platform-works-voices-and-news-2026-11-19.md#work-bv121hk6hevi) · [DeepSeek 与千问的《外包恋人》](../../docs/18-cross-platform-works-voices-and-news-2026-11-19.md#work-bv1mbxs6se2s)
+
+## 2026-12-01 更新
+
+- 官方联动节点：通义千问官方账号「千问APP」发布 [千问官方《千问GO》大小姐 MV](../../docs/19-official-adoption-works-voices-and-news-2026-12-01.md#work-bv1a5yzzves7)，采用蓝紫麻花辫、圆形发饰与折扇的 Q 版大小姐形象并呼应「默默在角落」二创梗。
+- 跨角色二创：[AI 三人娘搬家记](../../docs/19-official-adoption-works-voices-and-news-2026-12-01.md#work-bv1co1lzeef1) · [Seed / MiniMax / 千问《超时空AI姬》](../../docs/19-official-adoption-works-voices-and-news-2026-12-01.md#work-bv1gx1azyeq6) · [Gemini 猫娘解说《算力深渊》](../../docs/19-official-adoption-works-voices-and-news-2026-12-01.md#work-bv1ey1hzkenv)。

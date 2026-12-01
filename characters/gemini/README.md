@@ -106,3 +106,9 @@
 ## 11 月产品与作品补充
 
 Gemini 4 Neon，见 [11 月产品动态](../../docs/15-ai-news-2026-11-19.md#product-news)。
+
+## 2026-12-01 更新
+
+- ZipZipPipe 新子型号分支（仅外链）：[Gemini 4 Hydrogen 红气球白纱裙版](https://www.bilibili.com/opus/1273367321200558082) · [Gemini 4 Carbon 石墨烯黑裙版](https://www.bilibili.com/opus/1269437134073233414)，视觉观察见 [新立绘与分支](../../docs/19-official-adoption-works-voices-and-news-2026-12-01.md#new-designs)。
+- 上游分类同步：`shuaizenge/ai-girls` 于 11 月 24 日提交 `0e4d101171`，已修正此前误归入 Gemini 变体的 Seed 立绘分类。
+- 新增二创：[Gemini 猫娘解说《算力深渊》AI 肉鸽](../../docs/19-official-adoption-works-voices-and-news-2026-12-01.md#work-bv1ey1hzkenv) · [AI 三人娘搬家记](../../docs/19-official-adoption-works-voices-and-news-2026-12-01.md#work-bv1co1lzeef1)。

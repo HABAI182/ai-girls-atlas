@@ -21,3 +21,7 @@
 [小红书ai娘化形象](https://www.bilibili.com/opus/1262407612636332038) · [原帖第 3 图](https://i0.hdslb.com/bfs/new_dyn/8f52f0e1e9d87c27007ba0141d5ce2001758596086.png) · [原帖第 5 图](https://i0.hdslb.com/bfs/new_dyn/8aaa7220bd75be5f6ec8f5b5929a6c471758596086.png)
 
 本轮继续沿用户帖、视频标签和跨语种创作站追公开二创，已确认的角色素材仍以独立原帖为主。 [第三方作品核对](../../docs/18-cross-platform-works-voices-and-news-2026-11-19.md#third-party)
+
+## 2026-12-01 第三方作品复查
+
+本轮复查 B 站 `点点娘 小红书` 与 `小红书 点点 拟人` 检索结果，主要返回小红书运营教程与点点 AI 产品分析，仍未确认他作者围绕小红书点点助手创作的娘化作品。见 [12 月 1 日追查记录](../../docs/19-official-adoption-works-voices-and-news-2026-12-01.md#character-gaps)。

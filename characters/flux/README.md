@@ -48,3 +48,7 @@ Black Forest Labs 欧洲 API 的可用型号见 [产品动态](../../docs/16-new
 ## 换渠道后的追查
 
 ArtStation 上 BrawnyAi 并排比较 Qwen 与 FLUX 的生成图；Aipictors、LiblibAI 等结果混有 FLUX 模型标签和服装 LoRA。具体检索里的角色是生成对象或对照例，仍缺作者明确声明用角色代表 Black Forest Labs FLUX 的原作。 [ArtStation 对照例](https://brawnyai.artstation.com/projects/8B4NBq) · [LiblibAI 服装示例](https://www.liblib.art/modelinfo/72312c64fe7f4293ab2381134814cf96)
+
+## 2026-12-01 复查
+
+本轮继续检索 B 站（`FLUX 拟人`、`FLUX 娘化`）及上游仓库最新提交，返回生图模型横评（`BV18qsm6SEm9`）与工作流教程，未确认代表 Black Forest Labs FLUX 模型的具名拟人原作，继续维持 `wanted`。见 [12 月 1 日追查记录](../../docs/19-official-adoption-works-voices-and-news-2026-12-01.md#character-gaps)。

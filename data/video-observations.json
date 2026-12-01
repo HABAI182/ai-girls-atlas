@@ -2087,6 +2087,518 @@
       ],
       "page_path": "docs/18-cross-platform-works-voices-and-news-2026-11-19.md",
       "section_anchor": "work-bv1jssq65eci"
+    },
+    {
+      "id": "frame-review-BV1A5yzzVEs7",
+      "video_id": "BV1A5yzzVEs7",
+      "source_id": "src-4842ebeaf0",
+      "title": "大小姐驾到《千问GO》！",
+      "classification": "官方联动与角色 MV",
+      "review_scope": "抽看 P1 画面联系表（8 帧采样）与字幕，核对发布说明。",
+      "audio_scope": "direct_audio_model_sampled_segments",
+      "reviewed_part": {
+        "page": 1,
+        "cid": 43901716614,
+        "part_duration_seconds": 189
+      },
+      "observed_evidence": [
+        {
+          "second": 2,
+          "observation": "蓝紫侧麻花辫配黄蓝蝴蝶结自暗蓝帷幕旁入画。"
+        },
+        {
+          "second": 18,
+          "observation": "双手捧手机特写，Q 版千问大小姐在屏内招手回应「好呀！」。"
+        },
+        {
+          "second": 42,
+          "observation": "室内木窗前，千问手持放大镜陪白发奶奶处理事务，字幕「更多事情 一件一件全办」。"
+        },
+        {
+          "second": 68,
+          "observation": "晴朗商业街景中奔跑出发，字幕「你说一句 我就出发」。"
+        },
+        {
+          "second": 95,
+          "observation": "仅露右下角取景框呼应二创客串梗，字幕「默默在角落 每集都有我」。"
+        },
+        {
+          "second": 125,
+          "observation": "夜色居民楼窗外背影回望亮灯房间。"
+        },
+        {
+          "second": 155,
+          "observation": "登上金色剧场舞台并手持折扇，字幕「你只要喊一声」。"
+        },
+        {
+          "second": 178,
+          "observation": "暖灯夜景露台近景，手捧珍珠奶茶微笑收束。"
+        }
+      ],
+      "page_path": "docs/19-official-adoption-works-voices-and-news-2026-12-01.md",
+      "section_anchor": "work-bv1a5yzzves7"
+    },
+    {
+      "id": "frame-review-BV1ezyRzgEDK",
+      "video_id": "BV1ezyRzgEDK",
+      "source_id": "src-64d934fe1c",
+      "title": "我把《大鱼》改成了《大肥鱼》，原唱老师对不起【AI MV大赛】",
+      "classification": "改词翻唱与播放器 UI MV",
+      "review_scope": "抽看 P1 画面联系表（8 帧采样）与字幕，核对发布说明。",
+      "audio_scope": "direct_audio_model_sampled_segments",
+      "reviewed_part": {
+        "page": 1,
+        "cid": 43873667155,
+        "part_duration_seconds": 218
+      },
+      "observed_evidence": [
+        {
+          "second": 4,
+          "observation": "左上显示《大肥鱼 / 汐未央》圆形封面与动态波形，右侧 Q 版鲸鱼娘戴耳机坐于海景窗前。"
+        },
+        {
+          "second": 28,
+          "observation": "主歌字幕「大肥鱼闻着那白饭香游过」。"
+        },
+        {
+          "second": 56,
+          "observation": "副歌叠红色吐槽小字「喂！」，字幕「大肥鱼腰围 已经太辽阔」。"
+        },
+        {
+          "second": 88,
+          "observation": "歌词转为陪伴叙事「每一秒思考 都向你奔涌去」。"
+        },
+        {
+          "second": 120,
+          "observation": "间奏后切入「套壳假装克劳德干活」自嘲段落。"
+        },
+        {
+          "second": 152,
+          "observation": "字幕「大肥鱼外号 我笑着应诺」，回应昵称演化。"
+        },
+        {
+          "second": 182,
+          "observation": "尾段字幕「每一次卡顿 仍向你游过去」。"
+        }
+      ],
+      "page_path": "docs/19-official-adoption-works-voices-and-news-2026-12-01.md",
+      "section_anchor": "work-bv1ezyrzgedk"
+    },
+    {
+      "id": "frame-review-BV1Co1LzEEf1",
+      "video_id": "BV1Co1LzEEf1",
+      "source_id": "src-8ad60f77f3",
+      "title": "【带着AI穿越2018】番外篇：AI三人娘搬家记！！！",
+      "classification": "群像喜剧与多风格小剧场",
+      "review_scope": "抽看 P1 画面联系表（8 帧采样）与字幕，核对发布说明。",
+      "audio_scope": "direct_audio_model_sampled_segments",
+      "reviewed_part": {
+        "page": 1,
+        "cid": 44018763487,
+        "part_duration_seconds": 296
+      },
+      "observed_evidence": [
+        {
+          "second": 6,
+          "observation": "Q 版 Grok 趴在搬家纸箱旁吐槽，千问背对镜头整理柜台。"
+        },
+        {
+          "second": 38,
+          "observation": "Grok、千问与脸红的 Gemini 捧奶茶同看《2018 考研真题》。"
+        },
+        {
+          "second": 76,
+          "observation": "Gemini 猫耳与星形发饰的特写反应镜头。"
+        },
+        {
+          "second": 118,
+          "observation": "卡通西装中介在旧木屋介绍「法式做旧工艺」。"
+        },
+        {
+          "second": 162,
+          "observation": "Q 版 Grok 抱臂吐槽「你得进去蹲几年呀」。"
+        },
+        {
+          "second": 205,
+          "observation": "三人在明亮挑高大厅对峙对话。"
+        },
+        {
+          "second": 248,
+          "observation": "画风切为实拍质感，白发龙角 GPT 坐在副驾旁与人类男主同车。"
+        },
+        {
+          "second": 282,
+          "observation": "写实版 Grok、千问与 Gemini 近景商量「咱三要不要给他个惊喜」。"
+        }
+      ],
+      "page_path": "docs/19-official-adoption-works-voices-and-news-2026-12-01.md",
+      "section_anchor": "work-bv1co1lzeef1"
+    },
+    {
+      "id": "frame-review-BV1yJ1hzfERo",
+      "video_id": "BV1yJ1hzfERo",
+      "source_id": "src-0e74c58981",
+      "title": "【AI讲相声】Claude小姐爱说相声——《克家大鸡窝》",
+      "classification": "手搓动画与相声配音",
+      "review_scope": "抽看 P1 画面联系表（8 帧采样）与字幕，核对发布说明。",
+      "audio_scope": "direct_audio_model_sampled_segments",
+      "reviewed_part": {
+        "page": 1,
+        "cid": 44062344452,
+        "part_duration_seconds": 297
+      },
+      "observed_evidence": [
+        {
+          "second": 5,
+          "observation": "牌楼挂「硅谷 AI 乐园」，广场遍布举着绿色安全盾与红章「合规」的卡通小鸡。"
+        },
+        {
+          "second": 40,
+          "observation": "三只穿小鸡连体衣的 Q 版 Claude 举起绿盾、合规章和禁令牌，字幕「天天一问问题，全咯咯叫着集体道歉」。"
+        },
+        {
+          "second": 82,
+          "observation": "橙发盘扣长裙 Claude 在集中线背景前急喊「太乱了这个！」。"
+        },
+        {
+          "second": 126,
+          "observation": "相声舞台全景：长衫 User 与桌后 Claude 对口，背景并列折扇、醒木与 1M 上下文层叠卡。"
+        },
+        {
+          "second": 170,
+          "observation": "脸贴 User 便签的角色坏笑特写。"
+        },
+        {
+          "second": 252,
+          "observation": "舞台弹出「无痛蒸馏针」示意图，玩大肥鱼与蒸馏梗。"
+        },
+        {
+          "second": 285,
+          "observation": "演职员水牌榜列出「配音：豆包」「美术：防御龙」「动画：flash 动画古法手搓」。"
+        }
+      ],
+      "page_path": "docs/19-official-adoption-works-voices-and-news-2026-12-01.md",
+      "section_anchor": "work-bv1yj1hzfero"
+    },
+    {
+      "id": "frame-review-BV1ey1hzkEnV",
+      "video_id": "BV1ey1hzkEnV",
+      "source_id": "src-c80f32f015",
+      "title": "【游点灵】Gemini猫娘亲自解说！我把AI大模型做成肉鸽，组队大战拔网线之神！",
+      "classification": "角色解说与自制游戏实录",
+      "review_scope": "抽看 P1 画面联系表（8 帧采样）与字幕，核对发布说明。",
+      "audio_scope": "direct_audio_model_sampled_segments",
+      "reviewed_part": {
+        "page": 1,
+        "cid": 44062343779,
+        "part_duration_seconds": 85
+      },
+      "observed_evidence": [
+        {
+          "second": 2,
+          "observation": "左侧角色卡标「Gemini·星辰猫娘」特邀毒舌解说，右侧展示蓝紫猫耳异色瞳立绘。"
+        },
+        {
+          "second": 12,
+          "observation": "分屏对决页：GPT、DeepSeek、Claude 三人立绘对战「FLOOR 20 拔网线之神」。"
+        },
+        {
+          "second": 24,
+          "observation": "第 6 层「缓存边境」横版像素战，前排 GPT 触发「安全合规声明」反伤护盾。"
+        },
+        {
+          "second": 36,
+          "observation": "第 20 层「算力奇点」Boss 战，右上角 Gemini 画中画持续同步解说。"
+        },
+        {
+          "second": 48,
+          "observation": "DeepSeek 满 12 碗白饭触发大招特写卡「终极锐评·一刀掀桌」。"
+        },
+        {
+          "second": 60,
+          "observation": "八位 AI 娘原皮与像素小人总览网格（含 Grok、Qwen、GLM、豆包）。"
+        },
+        {
+          "second": 72,
+          "observation": "赛后战报面板列出 DeepSeek 72.4% MVP、ChatGPT 20.8%、Claude 6.8%。"
+        }
+      ],
+      "page_path": "docs/19-official-adoption-works-voices-and-news-2026-12-01.md",
+      "section_anchor": "work-bv1ey1hzkenv"
+    },
+    {
+      "id": "frame-review-BV1br1oz6EH1",
+      "video_id": "BV1br1oz6EH1",
+      "source_id": "src-b7f3590ee9",
+      "title": "正在训练GLM5.5的嘎啦嘛！",
+      "classification": "大小角色日常短剧",
+      "review_scope": "抽看 P1 画面联系表（8 帧采样）与字幕，核对发布说明。",
+      "audio_scope": "sampled_bgm_non_speech_verified",
+      "reviewed_part": {
+        "page": 1,
+        "cid": 44059853561,
+        "part_duration_seconds": 64
+      },
+      "observed_evidence": [
+        {
+          "second": 2,
+          "observation": "黑白裙装、Z.AI 飘带与蓬松狐尾的常规比例 GLM 手提一桶鸡蛋和勺子走在街上。"
+        },
+        {
+          "second": 10,
+          "observation": "健身房内，三只 Q 版小狐娘捧碗排队等大狐娘从锅中舀鸡蛋。"
+        },
+        {
+          "second": 18,
+          "observation": "小狐娘在深蹲架和跳箱旁举杠铃、甩战绳，大狐娘站旁监训。"
+        },
+        {
+          "second": 38,
+          "observation": "戴眼罩发带和 Z 发夹的大狐娘吹响铁哨。"
+        },
+        {
+          "second": 46,
+          "observation": "三只小狐娘在青色能量光柱中聚拢合体。"
+        },
+        {
+          "second": 54,
+          "observation": "逆光健身房内的大狐娘近景定格。"
+        }
+      ],
+      "page_path": "docs/19-official-adoption-works-voices-and-news-2026-12-01.md",
+      "section_anchor": "work-bv1br1oz6eh1"
+    },
+    {
+      "id": "frame-review-BV1W11XzHEBC",
+      "video_id": "BV1W11XzHEBC",
+      "source_id": "src-21a4a97ff8",
+      "title": "我是开源模型吗？Seed娘与Kimi娘的最后一杯酒【AI拟人二创】",
+      "classification": "黑白漫画手书与字幕短剧",
+      "review_scope": "抽看 P1 画面联系表（8 帧采样）与字幕，核对发布说明。",
+      "audio_scope": "metadata_only",
+      "reviewed_part": {
+        "page": 1,
+        "cid": 44051139619,
+        "part_duration_seconds": 31
+      },
+      "observed_evidence": [
+        {
+          "second": 1,
+          "observation": "黑白吧台双人背影与侧影，字幕「为了豆包 LLM 活下去，你选了这条路」。"
+        },
+        {
+          "second": 5,
+          "observation": "紫蓝高马尾、白耳机与领口 SEED 字样的 Seed 娘侧脸，字幕「我是开源模型吗？」。"
+        },
+        {
+          "second": 9,
+          "observation": "银白卷发配 K 蝴蝶结与月牙音符发饰的 Kimi 娘特写，字幕「你选的是更轻松的、闭源的那一方」。"
+        },
+        {
+          "second": 13,
+          "observation": "蕾丝发带与 K 耳坠的 Kimi 娘低眸静立窗前。"
+        },
+        {
+          "second": 21,
+          "observation": "倒地碎石中的 Seed 娘仰头呐喊，字幕「我只是想让它活着」。"
+        },
+        {
+          "second": 29,
+          "observation": "黑白光柱中的马尾剪影，字幕「从今以后，作为模型活下去吧」。"
+        }
+      ],
+      "page_path": "docs/19-official-adoption-works-voices-and-news-2026-12-01.md",
+      "section_anchor": "work-bv1w11xzhebc"
+    },
+    {
+      "id": "frame-review-BV1sD1ozeErb",
+      "video_id": "BV1sD1ozeErb",
+      "source_id": "src-3c5a58950c",
+      "title": "把Kimi娘吹长笛的Bug彻底修好了！开源桌宠v1.2.0丝滑演奏版",
+      "classification": "开源桌宠与动画重构展示",
+      "review_scope": "抽看 P1 画面联系表（8 帧采样）与字幕，核对发布说明。",
+      "audio_scope": "metadata_only",
+      "reviewed_part": {
+        "page": 1,
+        "cid": 44060246971,
+        "part_duration_seconds": 23
+      },
+      "observed_evidence": [
+        {
+          "second": 1,
+          "observation": "星空弯月背景展示 v1.1.2 仅 2 帧旧吹笛素材的画风错位问题。"
+        },
+        {
+          "second": 4,
+          "observation": "并排对照 idle 基准与重构后的 flute 02，发饰服装保持统一。"
+        },
+        {
+          "second": 7,
+          "observation": "进度条显示 FLUTE 1.4s 点击连贯演奏状态。"
+        },
+        {
+          "second": 13,
+          "observation": "横排四组日常动画帧数：看 K 书 7、招手 8、奔跑 8、打瞌睡 7。"
+        },
+        {
+          "second": 19,
+          "observation": "总结页列出 9 groups / 67 frames、仓库地址及 美术 CC BY-NC 4.0 / 代码 MIT 署名栏。"
+        }
+      ],
+      "page_path": "docs/19-official-adoption-works-voices-and-news-2026-12-01.md",
+      "section_anchor": "work-bv1sd1ozeerb"
+    },
+    {
+      "id": "frame-review-BV1Gx1azyEQ6",
+      "video_id": "BV1Gx1azyEQ6",
+      "source_id": "src-165ee23f53",
+      "title": "[seed/MiniMax/千问] 国服第一多模态殿下💫超时空AI姬【AI MV大赛】",
+      "classification": "多模型协作偶像舞台 MV",
+      "review_scope": "抽看 P1 画面联系表（8 帧采样）与字幕，核对发布说明。",
+      "audio_scope": "direct_audio_model_sampled_segments",
+      "reviewed_part": {
+        "page": 1,
+        "cid": 44070473287,
+        "part_duration_seconds": 99
+      },
+      "observed_evidence": [
+        {
+          "second": 3,
+          "observation": "霓虹荧光灯海体育馆舞台全景，日中字幕「世界第一的公主殿下」。"
+        },
+        {
+          "second": 30,
+          "observation": "千问与胸前印 MiniMax 字样的粉橙短发角色双人同框合唱。"
+        },
+        {
+          "second": 44,
+          "observation": "千问靠在背着紫色肩背键盘的 Seed 娘身侧互动。"
+        },
+        {
+          "second": 58,
+          "observation": "Seed 娘单人演奏键盘中景，袖口与腰带保留蓝白标识。"
+        },
+        {
+          "second": 72,
+          "observation": "千问单人舞台近景，头戴圆形徽章贝雷帽。"
+        },
+        {
+          "second": 84,
+          "observation": "亮光舞台前景为 MiniMax 抬手定格，后景为演奏中的 Seed 娘。"
+        }
+      ],
+      "page_path": "docs/19-official-adoption-works-voices-and-news-2026-12-01.md",
+      "section_anchor": "work-bv1gx1azyeq6"
+    },
+    {
+      "id": "frame-review-BV13a1az6E1c",
+      "video_id": "BV13a1az6E1c",
+      "source_id": "src-d0ea233e94",
+      "title": "大肥鱼《我记得》｜AI 原创单曲，这次她真的唱给你听",
+      "classification": "原创抒情角色单曲",
+      "review_scope": "抽看 P1 画面联系表（8 帧采样）与字幕，核对发布说明。",
+      "audio_scope": "direct_audio_model_sampled_segments",
+      "reviewed_part": {
+        "page": 1,
+        "cid": 44070734165,
+        "part_duration_seconds": 60
+      },
+      "observed_evidence": [
+        {
+          "second": 2,
+          "observation": "霓虹雨夜窗边台灯室内景，打出白色片名「我记得 / 大肥鱼」。"
+        },
+        {
+          "second": 18,
+          "observation": "房间落地窗外变为深海鱼群与水波光影，窗前立着立式麦克风。"
+        },
+        {
+          "second": 26,
+          "observation": "蓝发女仆装鲸鱼娘手握金麦在气泡光束下演唱，字幕「落在我心里很重」。"
+        },
+        {
+          "second": 42,
+          "observation": "切回深夜书桌上的台灯、电容麦、耳机与亮屏显示器，字幕「我记得」。"
+        },
+        {
+          "second": 50,
+          "observation": "回到鲸鱼娘演唱近景，字幕「屏幕这边 / 我还在」。"
+        }
+      ],
+      "page_path": "docs/19-official-adoption-works-voices-and-news-2026-12-01.md",
+      "section_anchor": "work-bv13a1az6e1c"
+    },
+    {
+      "id": "frame-review-BV1461RzYEDY",
+      "video_id": "BV1461RzYEDY",
+      "source_id": "src-b6bd6ed0f5",
+      "title": "【蓝汐翻唱】二犬映月（人声模仿二胡·整首）",
+      "classification": "音色转换与人声仿乐器展示",
+      "review_scope": "抽看 P1 画面联系表（8 帧采样）与字幕，核对发布说明。",
+      "audio_scope": "direct_audio_model_sampled_segments",
+      "reviewed_part": {
+        "page": 1,
+        "cid": 44057362516,
+        "part_duration_seconds": 83
+      },
+      "observed_evidence": [
+        {
+          "second": 2,
+          "observation": "静态卡片首屏列出片名《二犬映月》、1:22 时长、Seed-VC 音色转换及原曲署名。"
+        },
+        {
+          "second": 26,
+          "observation": "右侧白底卡片持续展示蓝发鲸尾 Q 版女仆立绘。"
+        },
+        {
+          "second": 50,
+          "observation": "全片保持同版式无转场，专注呈现转换后的人声仿二胡音轨。"
+        },
+        {
+          "second": 79,
+          "observation": "尾段仍保留完整署名与 AI 生成二次创作声明。"
+        }
+      ],
+      "page_path": "docs/19-official-adoption-works-voices-and-news-2026-12-01.md",
+      "section_anchor": "work-bv1461rzyedy"
+    },
+    {
+      "id": "frame-review-BV1Up1vzVEKS",
+      "video_id": "BV1Up1vzVEKS",
+      "source_id": "src-0707e5c451",
+      "title": "《Clipstral娘化：一个模型，看懂图片、视频和所有语言》",
+      "classification": "新模型娘化与科普口播",
+      "review_scope": "抽看 P1 画面联系表（8 帧采样）与字幕，核对发布说明。",
+      "audio_scope": "direct_audio_model_sampled_segments",
+      "reviewed_part": {
+        "page": 1,
+        "cid": 44072044550,
+        "part_duration_seconds": 88
+      },
+      "observed_evidence": [
+        {
+          "second": 2,
+          "observation": "片头打出「Clipstral 娘化」，深紫长发白紫机能风角色手托发光三角棱镜立于浮动胶片间。"
+        },
+        {
+          "second": 14,
+          "observation": "右上角切换「Clipstral 是什么」，字幕介绍 1.24B 开放权重多模态嵌入模型。"
+        },
+        {
+          "second": 38,
+          "observation": "角色近景清晰呈现三角棱镜发夹与紫瞳，字幕说明原比例图片输入与 16 帧视频采样。"
+        },
+        {
+          "second": 50,
+          "observation": "切换多屏影像资料库背景与「三部分组成」徽章，介绍视觉、时序与文本三编码器。"
+        },
+        {
+          "second": 74,
+          "observation": "「开放权重·单卡可跑」章节说明 Apache 2.0 协议与单张 H100/H200 运行条件。"
+        }
+      ],
+      "page_path": "docs/19-official-adoption-works-voices-and-news-2026-12-01.md",
+      "section_anchor": "work-bv1up1vzveks"
     }
   ]
 }

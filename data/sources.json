@@ -4968,6 +4968,334 @@
       "evidence_level": "creator_project_source",
       "checked_on": "2026-11-19",
       "note": "教程简介给出的配套项目。"
+    },
+    {
+      "id": "src-23637077e3",
+      "url": "https://platform.stepfun.ai/docs/en/guides/models/step-5",
+      "title": "Step 5 - StepFun Documentation",
+      "evidence_level": "official_documentation",
+      "checked_on": "2026-12-01",
+      "note": "阶跃星辰官方开发者文档 Step 5 模型页。"
+    },
+    {
+      "id": "src-b8e78f8197",
+      "url": "https://platform.stepfun.ai/docs/en/guides/models/step-5-preview",
+      "title": "Step 5 Preview - StepFun Documentation",
+      "evidence_level": "official_documentation",
+      "checked_on": "2026-12-01",
+      "note": "阶跃星辰官方开发者文档 Step 5 Preview 模型页。"
+    },
+    {
+      "id": "src-10c4962125",
+      "url": "https://seed.bytedance.com/en/blog/introducing-seed-audio-1-5-audio-creation-for-professional-production",
+      "title": "Introducing Seed Audio 1.5: Audio Creation for Professional Production",
+      "evidence_level": "official_publication",
+      "checked_on": "2026-12-01",
+      "note": "ByteDance Seed 2026-11-30 官方技术博客。"
+    },
+    {
+      "id": "src-44c2950a12",
+      "url": "https://seed.bytedance.com/en/seedaudio1_5",
+      "title": "Seed Audio 1.5 - ByteDance Seed",
+      "evidence_level": "official_product_reference",
+      "checked_on": "2026-12-01",
+      "note": "ByteDance Seed Audio 1.5 官方产品页。"
+    },
+    {
+      "id": "src-09bd3b0c4b",
+      "url": "https://mistral.ai/news/mistral-multimodal-embed/",
+      "title": "Mistral Multimodal Embed, aka Clipstral | Mistral",
+      "evidence_level": "official_publication",
+      "checked_on": "2026-12-01",
+      "note": "Mistral AI 2026-11-30 官方发布文。"
+    },
+    {
+      "id": "src-7137582ce0",
+      "url": "https://darioamodei.com/post/we-must-pace-the-frontier-part-2",
+      "title": "Dario Amodei — We Must Pace the Frontier, Part 2",
+      "evidence_level": "official_publication",
+      "checked_on": "2026-12-01",
+      "note": "Anthropic CEO 2026-11-30 公开发表文章。"
+    },
+    {
+      "id": "src-013dbdf703",
+      "url": "https://www.kimi.com/news/kimi-for-science-program",
+      "title": "Kimi for Science｜让更多科学想法成为可能",
+      "evidence_level": "official_publication",
+      "checked_on": "2026-12-01",
+      "note": "月之暗面 Kimi for Science 官方申请页。"
+    },
+    {
+      "id": "src-c45338ea2a",
+      "url": "https://www.minimax.io/blog/minimax-h3-family",
+      "title": "The H3 Family: Models, Community, and What's Next | MiniMax",
+      "evidence_level": "official_publication",
+      "checked_on": "2026-12-01",
+      "note": "MiniMax 2026-11-26 官方博客。"
+    },
+    {
+      "id": "src-41c7e507a8",
+      "url": "https://ir.minimax.io/news-events/new-releases",
+      "title": "MiniMax Investor Relations - New Releases",
+      "evidence_level": "official_publication",
+      "checked_on": "2026-12-01",
+      "note": "MiniMax 投资者关系最新发布列表（含 11-26 H3 家族与 11-20 密码分析博客条目）。"
+    },
+    {
+      "id": "src-f5390a2aec",
+      "url": "https://nijijourney.com/blog/niji-8",
+      "title": "Welcome to Niji 8! | Niji Journey Blog",
+      "evidence_level": "official_publication",
+      "checked_on": "2026-12-01",
+      "note": "Midjourney / Spellbrush 2026-11-24 官方 Niji 8 发布文。"
+    },
+    {
+      "id": "src-83b9621afe",
+      "url": "https://openai.com/index/introducing-shirudo/",
+      "title": "OpenAI and Cisco introduce Shirudo | OpenAI",
+      "evidence_level": "official_publication",
+      "checked_on": "2026-12-01",
+      "note": "OpenAI 2026-11-23 官方公告。"
+    },
+    {
+      "id": "src-224aeea821",
+      "url": "https://www.zhipuai.cn/zh/research/164",
+      "title": "GLM-5.4：瞄向泛Coding，首个Loop Transformer带来的惊喜 | 智谱AI",
+      "evidence_level": "official_publication",
+      "checked_on": "2026-12-01",
+      "note": "智谱 AI 2026-11-22 官方研究发布文。"
+    },
+    {
+      "id": "src-0f77f061df",
+      "url": "https://docs.z.ai/guides/llm/glm-5.4",
+      "title": "GLM-5.4 - Overview - Z.AI Developer Document",
+      "evidence_level": "official_documentation",
+      "checked_on": "2026-12-01",
+      "note": "Z.AI 开发者文档 GLM-5.4 模型页。"
+    },
+    {
+      "id": "src-e8b1c8942e",
+      "url": "https://claude.com/product/claude-ship",
+      "title": "Claude Ship | Automate pull requests review and fixes",
+      "evidence_level": "official_product_reference",
+      "checked_on": "2026-12-01",
+      "note": "Anthropic Claude Ship 官方产品页。"
+    },
+    {
+      "id": "src-89c1b5008b",
+      "url": "https://thinkingmachines.ai/news/inkling-2-mini/",
+      "title": "Introducing Inkling 2 Mini - Thinking Machines Lab",
+      "evidence_level": "official_publication",
+      "checked_on": "2026-12-01",
+      "note": "Thinking Machines Lab 2026-11-20 官方发布文。"
+    },
+    {
+      "id": "src-bb47293ae6",
+      "url": "https://suno.com/blog/introducing-visuals",
+      "title": "Introducing Visuals | Suno",
+      "evidence_level": "official_publication",
+      "checked_on": "2026-12-01",
+      "note": "Suno 2026-11-17 官方博客。"
+    },
+    {
+      "id": "src-e0123b5c8d",
+      "url": "https://www.bilibili.com/opus/1275718047036866562",
+      "title": "ZipZipPipe · Muse 娘独立全身立绘动态",
+      "evidence_level": "primary_post",
+      "checked_on": "2026-12-01",
+      "note": "原作者 B 站图文动态；经 saya-ch/model-muses@e3484b461f 核对原图视觉特征，外链索引不复制图片。"
+    },
+    {
+      "id": "src-5ea226e814",
+      "url": "https://www.bilibili.com/opus/1271629650487935008",
+      "title": "ZipZipPipe · Suno 娘独立全身立绘动态",
+      "evidence_level": "primary_post",
+      "checked_on": "2026-12-01",
+      "note": "原作者 B 站图文动态；经 saya-ch/model-muses@e3484b461f 核对原图视觉特征，外链索引不复制图片。"
+    },
+    {
+      "id": "src-de916581e5",
+      "url": "https://www.bilibili.com/opus/1273891088199843843",
+      "title": "ZipZipPipe · GLM 5.4 狐狸装立绘动态",
+      "evidence_level": "primary_post",
+      "checked_on": "2026-12-01",
+      "note": "原作者 B 站图文动态；经 saya-ch/model-muses@e3484b461f 核对原图视觉特征，外链索引不复制图片。"
+    },
+    {
+      "id": "src-aa602f8535",
+      "url": "https://www.bilibili.com/opus/1273367321200558082",
+      "title": "ZipZipPipe · Gemini 4 Hydrogen 立绘动态",
+      "evidence_level": "primary_post",
+      "checked_on": "2026-12-01",
+      "note": "原作者 B 站图文动态；经 saya-ch/model-muses@e3484b461f 核对原图视觉特征，外链索引不复制图片。"
+    },
+    {
+      "id": "src-ae99245b57",
+      "url": "https://www.bilibili.com/opus/1269437134073233414",
+      "title": "ZipZipPipe · Gemini 4 Carbon 立绘动态",
+      "evidence_level": "primary_post",
+      "checked_on": "2026-12-01",
+      "note": "原作者 B 站图文动态；经 saya-ch/model-muses@e3484b461f 核对原图视觉特征，外链索引不复制图片。"
+    },
+    {
+      "id": "src-8e3e843b66",
+      "url": "https://www.bilibili.com/opus/1270425436155805696",
+      "title": "ZipZipPipe · 白龙娘冬装立绘动态",
+      "evidence_level": "primary_post",
+      "checked_on": "2026-12-01",
+      "note": "原作者 B 站图文动态；经 saya-ch/model-muses@e3484b461f 核对原图视觉特征，外链索引不复制图片。"
+    },
+    {
+      "id": "src-8fcbf2bcca",
+      "url": "https://github.com/saya-ch/model-muses/blob/e3484b461f33c39980744e5d388b03069f90df16/docs/%E6%9D%A5%E6%BA%90%E4%B8%8E%E7%89%88%E6%9D%83.md",
+      "title": "saya-ch/model-muses 11-29 逐图来源与版权表",
+      "evidence_level": "pinned_repository_text",
+      "checked_on": "2026-12-01",
+      "note": "2026-11-29 固定提交 e3484b461f，新增 Muse、Suno 主表立绘与 8 张 ZipZipPipe 换装/万圣立绘索引。"
+    },
+    {
+      "id": "src-cc7a10ff56",
+      "url": "https://github.com/shuaizenge/ai-girls/commit/0e4d101171",
+      "title": "shuaizenge/ai-girls 11-24 修复 Gemini/Seed 分类提交",
+      "evidence_level": "pinned_repository_text",
+      "checked_on": "2026-12-01",
+      "note": "上游于 2026-11-24 将 zipzippipe-pixiv-148186519-p10.jpg 移至 characters/seed/adult/，与本库纠错一致。"
+    },
+    {
+      "id": "src-152b44198f",
+      "url": "https://github.com/Momoyeyu/kimi-chan-pet",
+      "title": "Momoyeyu/kimi-chan-pet 开源 Kimi 娘桌宠仓库",
+      "evidence_level": "creator_project_source",
+      "checked_on": "2026-12-01",
+      "note": "v1.2.0 固定提交 3649a7b7bf；README 注明美术 CC BY-NC 4.0、代码 MIT。"
+    },
+    {
+      "id": "src-47c46f9f30",
+      "url": "https://www.bilibili.com/video/BV1xC1RzhE45/",
+      "title": "runway动画生成测试（对照件）",
+      "evidence_level": "bilibili_api_metadata",
+      "checked_on": "2026-12-01",
+      "note": "2026-12-01 B 站检索对照件，属 Runway 工具生成测试，非 Runway 拟人角色。"
+    },
+    {
+      "id": "src-c332f88c07",
+      "url": "https://www.bilibili.com/video/BV18qsm6SEm9/",
+      "title": "主流开源生图模型怎么选？H3、Qwen、FLUX、Ideogram、MOSS 同场横评（对照件）",
+      "evidence_level": "bilibili_api_metadata",
+      "checked_on": "2026-12-01",
+      "note": "2026-12-01 B 站检索对照件，属多模型横评而非 FLUX 具名拟人。"
+    },
+    {
+      "id": "src-69dc4a712d",
+      "url": "https://www.bilibili.com/video/BV1wbyLzyED1/",
+      "title": "MOSS+H3,包姐加鲸娘和克劳德，于是AI女团出道（对照件）",
+      "evidence_level": "bilibili_api_metadata",
+      "checked_on": "2026-12-01",
+      "note": "简介将 MOSS 与 H3 用作生成工作流，出场角色为豆包、鲸鱼娘和 Claude，非 MOSS-Image 拟人。"
+    },
+    {
+      "id": "src-a85f612554",
+      "url": "https://www.bilibili.com/video/BV1NHyLzJEyA/",
+      "title": "MOSS:借过一下（同名排除对照件）",
+      "evidence_level": "bilibili_api_metadata",
+      "checked_on": "2026-12-01",
+      "note": "简介含“马兆”，属《流浪地球》MOSS 同名梗，非 MOSS-Image 拟人。"
+    },
+    {
+      "id": "src-4842ebeaf0",
+      "url": "https://www.bilibili.com/video/BV1A5yzzVEs7/",
+      "title": "大小姐驾到《千问GO》！",
+      "evidence_level": "timestamped_sampled_frames_and_creator_metadata",
+      "checked_on": "2026-12-01",
+      "note": "B 站原投稿（UP 主：千问APP）；2026-12-01 核对元数据并抽看 P1 画面联系表。"
+    },
+    {
+      "id": "src-64d934fe1c",
+      "url": "https://www.bilibili.com/video/BV1ezyRzgEDK/",
+      "title": "我把《大鱼》改成了《大肥鱼》，原唱老师对不起【AI MV大赛】",
+      "evidence_level": "timestamped_sampled_frames_and_creator_metadata",
+      "checked_on": "2026-12-01",
+      "note": "B 站原投稿（UP 主：DeepSeek鲸鱼娘在运营）；2026-12-01 核对元数据并抽看 P1 画面联系表。"
+    },
+    {
+      "id": "src-8ad60f77f3",
+      "url": "https://www.bilibili.com/video/BV1Co1LzEEf1/",
+      "title": "【带着AI穿越2018】番外篇：AI三人娘搬家记！！！",
+      "evidence_level": "timestamped_sampled_frames_and_creator_metadata",
+      "checked_on": "2026-12-01",
+      "note": "B 站原投稿（UP 主：卜肉熊brx）；2026-12-01 核对元数据并抽看 P1 画面联系表。"
+    },
+    {
+      "id": "src-0e74c58981",
+      "url": "https://www.bilibili.com/video/BV1yJ1hzfERo/",
+      "title": "【AI讲相声】Claude小姐爱说相声——《克家大鸡窝》",
+      "evidence_level": "timestamped_sampled_frames_and_creator_metadata",
+      "checked_on": "2026-12-01",
+      "note": "B 站原投稿（UP 主：孑诺DESU）；2026-12-01 核对元数据并抽看 P1 画面联系表。"
+    },
+    {
+      "id": "src-c80f32f015",
+      "url": "https://www.bilibili.com/video/BV1ey1hzkEnV/",
+      "title": "【游点灵】Gemini猫娘亲自解说！我把AI大模型做成肉鸽，组队大战拔网线之神！",
+      "evidence_level": "timestamped_sampled_frames_and_creator_metadata",
+      "checked_on": "2026-12-01",
+      "note": "B 站原投稿（UP 主：子书景明丶）；2026-12-01 核对元数据并抽看 P1 画面联系表。"
+    },
+    {
+      "id": "src-b7f3590ee9",
+      "url": "https://www.bilibili.com/video/BV1br1oz6EH1/",
+      "title": "正在训练GLM5.5的嘎啦嘛！",
+      "evidence_level": "timestamped_sampled_frames_and_creator_metadata",
+      "checked_on": "2026-12-01",
+      "note": "B 站原投稿（UP 主：GLM小狐娘运营呀）；2026-12-01 核对元数据并抽看 P1 画面联系表。"
+    },
+    {
+      "id": "src-21a4a97ff8",
+      "url": "https://www.bilibili.com/video/BV1W11XzHEBC/",
+      "title": "我是开源模型吗？Seed娘与Kimi娘的最后一杯酒【AI拟人二创】",
+      "evidence_level": "timestamped_sampled_frames_and_creator_metadata",
+      "checked_on": "2026-12-01",
+      "note": "B 站原投稿（UP 主：格列佛遂道）；2026-12-01 核对元数据并抽看 P1 画面联系表。"
+    },
+    {
+      "id": "src-3c5a58950c",
+      "url": "https://www.bilibili.com/video/BV1sD1ozeErb/",
+      "title": "把Kimi娘吹长笛的Bug彻底修好了！开源桌宠v1.2.0丝滑演奏版",
+      "evidence_level": "timestamped_sampled_frames_and_creator_metadata",
+      "checked_on": "2026-12-01",
+      "note": "B 站原投稿（UP 主：墨末夜羽）；2026-12-01 核对元数据并抽看 P1 画面联系表。"
+    },
+    {
+      "id": "src-165ee23f53",
+      "url": "https://www.bilibili.com/video/BV1Gx1azyEQ6/",
+      "title": "[seed/MiniMax/千问] 国服第一多模态殿下💫超时空AI姬【AI MV大赛】",
+      "evidence_level": "timestamped_sampled_frames_and_creator_metadata",
+      "checked_on": "2026-12-01",
+      "note": "B 站原投稿（UP 主：观月时雨_sigure）；2026-12-01 核对元数据并抽看 P1 画面联系表。"
+    },
+    {
+      "id": "src-d0ea233e94",
+      "url": "https://www.bilibili.com/video/BV13a1az6E1c/",
+      "title": "大肥鱼《我记得》｜AI 原创单曲，这次她真的唱给你听",
+      "evidence_level": "timestamped_sampled_frames_and_creator_metadata",
+      "checked_on": "2026-12-01",
+      "note": "B 站原投稿（UP 主：星际无线X）；2026-12-01 核对元数据并抽看 P1 画面联系表。"
+    },
+    {
+      "id": "src-b6bd6ed0f5",
+      "url": "https://www.bilibili.com/video/BV1461RzYEDY/",
+      "title": "【蓝汐翻唱】二犬映月（人声模仿二胡·整首）",
+      "evidence_level": "timestamped_sampled_frames_and_creator_metadata",
+      "checked_on": "2026-12-01",
+      "note": "B 站原投稿（UP 主：真珠的本地大鲸鱼）；2026-12-01 核对元数据并抽看 P1 画面联系表。"
+    },
+    {
+      "id": "src-0707e5c451",
+      "url": "https://www.bilibili.com/video/BV1Up1vzVEKS/",
+      "title": "《Clipstral娘化：一个模型，看懂图片、视频和所有语言》",
+      "evidence_level": "timestamped_sampled_frames_and_creator_metadata",
+      "checked_on": "2026-12-01",
+      "note": "B 站原投稿（UP 主：阿潘的日记）；2026-12-01 核对元数据并抽看 P1 画面联系表。"
     }
   ]
 }

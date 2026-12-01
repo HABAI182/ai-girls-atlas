@@ -29,3 +29,7 @@
 官方语音模型提供多语言和语气控制。百灵角色原设中的影子和本体仍没有可核对的第三方配音。 [inclusionAI · Ming-3.0-TTS](https://github.com/inclusionAI/Ming-3.0-tts)
 
 本轮继续沿用户帖、视频标签和跨语种创作站追公开二创，已确认的角色素材仍以独立原帖为主。 [第三方作品核对](../../docs/18-cross-platform-works-voices-and-news-2026-11-19.md#third-party)
+
+## 2026-12-01 第三方作品复查
+
+本轮复查 B 站 `蚂蚁百灵 拟人` 与 `百灵娘 AI` 检索结果，主要返回昆虫拟人与泛 AI 娘合集，仍未确认以蚂蚁百灵娘本体或影子演出的第三方作品。见 [12 月 1 日追查记录](../../docs/19-official-adoption-works-voices-and-news-2026-12-01.md#character-gaps)。

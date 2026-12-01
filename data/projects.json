@@ -608,6 +608,28 @@
       "review_scope": "pinned_provenance_and_one_artwork",
       "runtime_tested": false,
       "checked_on": "2026-11-19"
+    },
+    {
+      "id": "project-momoyeyu-kimi-pet",
+      "repository": "Momoyeyu/kimi-chan-pet",
+      "url": "https://github.com/Momoyeyu/kimi-chan-pet",
+      "homepage": "",
+      "commit_sha": "3649a7b7bfa8ea6191938634e69d8ac8945103c3",
+      "git_tree_sha": "3649a7b7bfa8ea6191938634e69d8ac8945103c3",
+      "kind": "开源桌面宠物（Kimi 娘）",
+      "value_for_atlas": "提供 Kimi 娘 9 组动作、68 帧及点击吹长笛差分动画演示，配套 B 站实录视频。",
+      "rights_note": "仓库说明美术 CC BY-NC 4.0、代码 MIT，角色原型署名 ZipZipPipe；本库仅外链登记，未复制其素材包。",
+      "character_ids": [
+        "kimi"
+      ],
+      "local_asset_ids": [],
+      "source_ids": [
+        "src-152b44198f",
+        "src-3c5a58950c"
+      ],
+      "review_scope": "public_repository_docs_and_demo_video",
+      "runtime_tested": false,
+      "checked_on": "2026-12-01"
     }
   ]
 }

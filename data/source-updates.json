@@ -1,5 +1,5 @@
 {
-  "checked_on": "2026-11-19",
+  "checked_on": "2026-12-01",
   "updates": [
     {
       "source": "shuaizenge/ai-girls",
@@ -400,6 +400,98 @@
         "meow-arena-ep9-sol"
       ],
       "review_scope": "viewed all six new gallery images and timestamped video samples"
+    },
+    {
+      "checked_on": "2026-12-01",
+      "baseline_commit": "702e9ed1459220f3b712039586649548bd64654f",
+      "page_path": "docs/19-official-adoption-works-voices-and-news-2026-12-01.md",
+      "sources": [
+        {
+          "repository": "shuaizenge/ai-girls",
+          "baseline_commit": "dcd69f5f4f2dff1a9c0031e82deb49e0fe949c76",
+          "commit_sha": "0e4d101171",
+          "changed_since_prior": true
+        },
+        {
+          "repository": "saya-ch/model-muses",
+          "baseline_commit": "12f2f4468338d5cce365afd54f88b21a6710cdd2",
+          "commit_sha": "e3484b461f",
+          "changed_since_prior": true
+        },
+        {
+          "repository": "lmy414/ai-chan-sheets",
+          "baseline_commit": "415238bfdafa0fc153c8c0098e8efd4b57b2d5a5",
+          "commit_sha": "220d256404",
+          "changed_since_prior": true
+        },
+        {
+          "repository": "lmy414/ai-girl-stickers",
+          "baseline_commit": "461d4625cb89265dd8872093297abad89db37b04",
+          "commit_sha": "e4f7babbdb",
+          "changed_since_prior": true
+        },
+        {
+          "repository": "lmy414/bluedafeiyu",
+          "baseline_commit": "31e7c0a2136320280b9b687a775257598db538e8",
+          "commit_sha": "d655e54dbe",
+          "changed_since_prior": true
+        },
+        {
+          "repository": "Momoyeyu/kimi-chan-pet",
+          "baseline_commit": null,
+          "commit_sha": "3649a7b7bfa8ea6191938634e69d8ac8945103c3",
+          "changed_since_prior": null
+        }
+      ],
+      "new_video_ids": [
+        "BV1A5yzzVEs7",
+        "BV1ezyRzgEDK",
+        "BV1Co1LzEEf1",
+        "BV1yJ1hzfERo",
+        "BV1ey1hzkEnV",
+        "BV1br1oz6EH1",
+        "BV1W11XzHEBC",
+        "BV1sD1ozeErb",
+        "BV1Gx1azyEQ6",
+        "BV13a1az6E1c",
+        "BV1461RzYEDY",
+        "BV1Up1vzVEKS"
+      ],
+      "new_audio_ids": [
+        "audio-BV1A5yzzVEs7",
+        "audio-BV1ezyRzgEDK",
+        "audio-BV1Co1LzEEf1",
+        "audio-BV1yJ1hzfERo",
+        "audio-BV1ey1hzkEnV",
+        "audio-BV1Gx1azyEQ6",
+        "audio-BV13a1az6E1c",
+        "audio-BV1461RzYEDY",
+        "audio-BV1Up1vzVEKS"
+      ],
+      "new_variant_ids": [
+        "zipzippipe-muse-2026-11",
+        "zipzippipe-suno-2026-11",
+        "zipzippipe-glm-54-fox",
+        "zipzippipe-gemini-hydrogen",
+        "zipzippipe-gemini-carbon",
+        "zipzippipe-gpt-whitedragon-winter",
+        "apan-clipstral-2026-12"
+      ],
+      "new_product_news_ids": [
+        "stepfun-step-5",
+        "seed-audio-15",
+        "mistral-clipstral",
+        "anthropic-pace-frontier-2",
+        "kimi-for-science",
+        "minimax-h3-family-nov26",
+        "midjourney-niji-8",
+        "openai-cisco-shirudo",
+        "glm-54-loop-transformer",
+        "claude-ship-nov20",
+        "thinking-machines-inkling-2-mini",
+        "suno-visuals-nov17"
+      ],
+      "review_scope": "verified official announcements (HTTP 200), inspected 6 ZipZipPipe reference portraits, sampled 8 frames per video across 12 Bilibili videos, and ran multimodal direct audio analysis on 11 WAV segments (human_listened=false)"
     }
   ],
   "prior_deduplication_note": "本轮新增50张原作/派生图和2张已有上游预览；原仓库32张与9张预览保留。"

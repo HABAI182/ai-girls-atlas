@@ -1764,6 +1764,94 @@
           "checked_on": "2026-11-19"
         }
       ]
+    },
+    {
+      "id": "community-qwen-official-adoption",
+      "character_id": "qwen",
+      "label": "官方账号正面采用「千问大小姐」与角落客串自嘲",
+      "dimension": "官方与同人互动节点",
+      "summary": "通义千问官方 B 站账号发布《千问GO》，直接采用蓝紫麻花辫、圆形发饰与折扇的 Q 版大小姐形象，并以「默默在角落 每集都有我」正面呼应社区二创定位。",
+      "support_scope": "官方 B 站投稿原片（BV1A5yzzVEs7）",
+      "claim_type": "official_channel_fan_persona_adoption",
+      "checked_on": "2026-12-01",
+      "evidence": [
+        {
+          "source_id": "src-4842ebeaf0",
+          "url": "https://www.bilibili.com/video/BV1A5yzzVEs7/",
+          "platform": "Bilibili",
+          "video_id": "BV1A5yzzVEs7",
+          "kind": "visual_frames_and_official_upload",
+          "locator": "P1 01:35 & 02:35",
+          "author": "千问APP",
+          "checked_on": "2026-12-01"
+        }
+      ]
+    },
+    {
+      "id": "community-deepseek-dafeiyu-self-parody",
+      "character_id": "deepseek",
+      "label": "将「大肥鱼」「白饭」「套壳克劳德」「卡顿」串成抒情自嘲",
+      "dimension": "同人音乐与自嘲印象",
+      "summary": "《大肥鱼》改词翻唱把白饭香、腰围辽阔、识图认错、套壳装克劳德与卡顿等高频社区梗写入抒情主副歌，展示鲸鱼娘昵称从调侃向陪伴感收束的写法。",
+      "support_scope": "单一高播原作品（BV1ezyRzgEDK）",
+      "claim_type": "author_fiction_not_real_model_response",
+      "checked_on": "2026-12-01",
+      "evidence": [
+        {
+          "source_id": "src-64d934fe1c",
+          "url": "https://www.bilibili.com/video/BV1ezyRzgEDK/",
+          "platform": "Bilibili",
+          "video_id": "BV1ezyRzgEDK",
+          "kind": "visual_frames_and_creator_description",
+          "locator": "P1 00:56 & 02:00",
+          "author": "DeepSeek鲸鱼娘在运营",
+          "checked_on": "2026-12-01"
+        }
+      ]
+    },
+    {
+      "id": "community-claude-compliance-crosstalk",
+      "character_id": "claude",
+      "label": "「合规盖章」与「百万上下文捧哏」的传统相声化改编",
+      "dimension": "单作者作品印象",
+      "summary": "《克家大鸡窝》把 Claude 的安全盾、合规红章、集体道歉与 1M 上下文参数转化为相声茶馆包袱与对联舞台，拓展了喜剧演出框架。",
+      "support_scope": "单一原作品（BV1yJ1hzfERo）",
+      "claim_type": "author_fiction_not_real_model_response",
+      "checked_on": "2026-12-01",
+      "evidence": [
+        {
+          "source_id": "src-0e74c58981",
+          "url": "https://www.bilibili.com/video/BV1yJ1hzfERo/",
+          "platform": "Bilibili",
+          "video_id": "BV1yJ1hzfERo",
+          "kind": "visual_frames_and_creator_description",
+          "locator": "P1 00:40 & 02:06",
+          "author": "孑诺DESU",
+          "checked_on": "2026-12-01"
+        }
+      ]
+    },
+    {
+      "id": "community-seed-kimi-opensource-bar",
+      "character_id": "seed",
+      "label": "围绕「开源还是闭源」的黑白吧台告别叙事",
+      "dimension": "单作者作品印象",
+      "summary": "黑白漫画手书让 Seed 娘与 Kimi 娘在吧台通过简短字幕对话探讨闭源路线与模型存续，呈现区别于搞笑短剧的严肃技术路线拟人表达。",
+      "support_scope": "单一原作品（BV1W11XzHEBC）",
+      "claim_type": "author_fiction_not_real_model_response",
+      "checked_on": "2026-12-01",
+      "evidence": [
+        {
+          "source_id": "src-21a4a97ff8",
+          "url": "https://www.bilibili.com/video/BV1W11XzHEBC/",
+          "platform": "Bilibili",
+          "video_id": "BV1W11XzHEBC",
+          "kind": "visual_frames_and_creator_description",
+          "locator": "P1 00:05 & 00:09",
+          "author": "格列佛遂道",
+          "checked_on": "2026-12-01"
+        }
+      ]
     }
   ],
   "pending_leads": [

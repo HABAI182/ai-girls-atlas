@@ -1680,6 +1680,78 @@
       "license_verification": "original_art_link_only",
       "local_copy": false,
       "checked_on": "2026-11-19"
+    },
+    {
+      "id": "ref-zipzippipe-muse-2026-11",
+      "title": "Muse 娘 · ZipZipPipe 独立立绘原动态",
+      "collection_url": "https://www.bilibili.com/opus/1275718047036866562",
+      "image_url": "https://github.com/saya-ch/model-muses/blob/e3484b461f/%E5%8E%9F%E7%94%BB/muse-ref.jpg",
+      "original_post_url": "https://www.bilibili.com/opus/1275718047036866562",
+      "credit_as_recorded": "ZipZipPipe",
+      "license_as_recorded": "all_rights_reserved_as_recorded_upstream",
+      "license_verification": "original_art_link_only",
+      "local_copy": false,
+      "checked_on": "2026-12-01"
+    },
+    {
+      "id": "ref-zipzippipe-suno-2026-11",
+      "title": "Suno 娘 · ZipZipPipe 独立立绘原动态",
+      "collection_url": "https://www.bilibili.com/opus/1271629650487935008",
+      "image_url": "https://github.com/saya-ch/model-muses/blob/e3484b461f/%E5%8E%9F%E7%94%BB/suno-ref.jpg",
+      "original_post_url": "https://www.bilibili.com/opus/1271629650487935008",
+      "credit_as_recorded": "ZipZipPipe",
+      "license_as_recorded": "all_rights_reserved_as_recorded_upstream",
+      "license_verification": "original_art_link_only",
+      "local_copy": false,
+      "checked_on": "2026-12-01"
+    },
+    {
+      "id": "ref-zipzippipe-glm-54-fox",
+      "title": "GLM 5.4 狐狸装 · ZipZipPipe 原动态",
+      "collection_url": "https://www.bilibili.com/opus/1273891088199843843",
+      "image_url": "https://github.com/saya-ch/model-muses/blob/e3484b461f/%E5%8E%9F%E7%94%BB/%E7%94%BB%E5%BB%8A/%E7%AB%8B%E7%BB%98/glm-fox-54.jpg",
+      "original_post_url": "https://www.bilibili.com/opus/1273891088199843843",
+      "credit_as_recorded": "ZipZipPipe",
+      "license_as_recorded": "author_sharing_statement_as_recorded_upstream",
+      "license_verification": "original_art_link_only",
+      "local_copy": false,
+      "checked_on": "2026-12-01"
+    },
+    {
+      "id": "ref-zipzippipe-gemini-hydrogen",
+      "title": "Gemini 4 Hydrogen · ZipZipPipe 原动态",
+      "collection_url": "https://www.bilibili.com/opus/1273367321200558082",
+      "image_url": "https://github.com/saya-ch/model-muses/blob/e3484b461f/%E5%8E%9F%E7%94%BB/%E7%94%BB%E5%BB%8A/%E7%AB%8B%E7%BB%98/gemini-hydrogen.jpg",
+      "original_post_url": "https://www.bilibili.com/opus/1273367321200558082",
+      "credit_as_recorded": "ZipZipPipe",
+      "license_as_recorded": "author_sharing_statement_as_recorded_upstream",
+      "license_verification": "original_art_link_only",
+      "local_copy": false,
+      "checked_on": "2026-12-01"
+    },
+    {
+      "id": "ref-zipzippipe-gemini-carbon",
+      "title": "Gemini 4 Carbon · ZipZipPipe 原动态",
+      "collection_url": "https://www.bilibili.com/opus/1269437134073233414",
+      "image_url": "https://github.com/saya-ch/model-muses/blob/e3484b461f/%E5%8E%9F%E7%94%BB/%E7%94%BB%E5%BB%8A/%E7%AB%8B%E7%BB%98/gemini-carbon.jpg",
+      "original_post_url": "https://www.bilibili.com/opus/1269437134073233414",
+      "credit_as_recorded": "ZipZipPipe",
+      "license_as_recorded": "author_sharing_statement_as_recorded_upstream",
+      "license_verification": "original_art_link_only",
+      "local_copy": false,
+      "checked_on": "2026-12-01"
+    },
+    {
+      "id": "ref-zipzippipe-gpt-whitedragon-winter",
+      "title": "白龙娘冬装 · ZipZipPipe 原动态",
+      "collection_url": "https://www.bilibili.com/opus/1270425436155805696",
+      "image_url": "https://github.com/saya-ch/model-muses/blob/e3484b461f/%E5%8E%9F%E7%94%BB/%E7%94%BB%E5%BB%8A/%E7%AB%8B%E7%BB%98/gpt-whitedragon.jpg",
+      "original_post_url": "https://www.bilibili.com/opus/1270425436155805696",
+      "credit_as_recorded": "ZipZipPipe",
+      "license_as_recorded": "author_sharing_statement_as_recorded_upstream",
+      "license_verification": "original_art_link_only",
+      "local_copy": false,
+      "checked_on": "2026-12-01"
     }
   ]
 }

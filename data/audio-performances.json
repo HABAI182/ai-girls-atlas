@@ -804,6 +804,226 @@
       "human_listened": false,
       "sample_sha256": "06c99047db4b2ebfdbb73869782f6985b18e265baafcac20a8f9b06435f86635",
       "confidence_scope": "音轨模型辅助观察，角色和配音来源依据字幕和作者说明。"
+    },
+    {
+      "id": "voice-performance-BV1A5yzzVEs7-20",
+      "video_id": "BV1A5yzzVEs7",
+      "page": 1,
+      "segment_start": 20,
+      "segment_duration": 18.0,
+      "source_ids": [
+        "src-4842ebeaf0"
+      ],
+      "category": "官方角色歌曲 MV",
+      "register_and_timbre": "明亮活泼的流行女声，叠加电子合成器与鼓点",
+      "delivery": "节拍明快紧凑，咬字利落",
+      "mix_model_impression": "人声与合成器伴奏未分轨",
+      "use_reference": "呼应春节奶茶与高考陪伴段落的轻快节奏。",
+      "method": "Gemini multimodal direct audio input (16 kHz mono PCM WAV extracted from original P1 stream); no transcript provided; human_listened=false",
+      "direct_audio_input": true,
+      "human_listened": false,
+      "sample_sha256": "6901c0bea8d6b30e8f10e6bdc2744046b4a5a55d1d5762fd2c9efbac24dd9073",
+      "confidence_scope": "多模态模型直接音轨辅助观察（非人耳试听），角色身份与语音工具依据作者简介、字幕或片尾署名。"
+    },
+    {
+      "id": "voice-performance-BV1A5yzzVEs7-95",
+      "video_id": "BV1A5yzzVEs7",
+      "page": 1,
+      "segment_start": 95,
+      "segment_duration": 18.0,
+      "source_ids": [
+        "src-4842ebeaf0"
+      ],
+      "category": "官方角色歌曲 MV",
+      "register_and_timbre": "由欢快副歌骤转为轻柔钢琴伴奏与偏气声的近距吟唱",
+      "delivery": "后半明显放慢，句间留白清晰",
+      "mix_model_impression": "钢琴伴奏轻柔，人声贴近前景",
+      "use_reference": "对应从「默默在角落」切到深夜窗前守望的情绪转折。",
+      "method": "Gemini multimodal direct audio input (16 kHz mono PCM WAV extracted from original P1 stream); no transcript provided; human_listened=false",
+      "direct_audio_input": true,
+      "human_listened": false,
+      "sample_sha256": "7ad9340166bc0a0d9236d5d7b816c0135ab24e9162528aa0d6aff3ecb9c4ff6e",
+      "confidence_scope": "多模态模型直接音轨辅助观察（非人耳试听），角色身份与语音工具依据作者简介、字幕或片尾署名。"
+    },
+    {
+      "id": "voice-performance-BV1ezyRzgEDK-25",
+      "video_id": "BV1ezyRzgEDK",
+      "page": 1,
+      "segment_start": 25,
+      "segment_duration": 18.0,
+      "source_ids": [
+        "src-64d934fe1c"
+      ],
+      "category": "同人改词翻唱",
+      "register_and_timbre": "轻柔偏空灵的抒情女声，配古筝拨弦与柔和钢琴",
+      "delivery": "抒情慢板，换气与拖音平缓",
+      "mix_model_impression": "人声居前，民乐拨弦与钢琴柔和托底",
+      "use_reference": "贴合《大鱼》原曲抒情氛围反衬「白饭香」改词反差。",
+      "method": "Gemini multimodal direct audio input (16 kHz mono PCM WAV extracted from original P1 stream); no transcript provided; human_listened=false",
+      "direct_audio_input": true,
+      "human_listened": false,
+      "sample_sha256": "47b40aa191da518dd1e23aaacf0ff07373483cc7294e7a3012f8d7e4b8654dca",
+      "confidence_scope": "多模态模型直接音轨辅助观察（非人耳试听），角色身份与语音工具依据作者简介、字幕或片尾署名。"
+    },
+    {
+      "id": "voice-performance-BV1ezyRzgEDK-118",
+      "video_id": "BV1ezyRzgEDK",
+      "page": 1,
+      "segment_start": 118,
+      "segment_duration": 18.0,
+      "source_ids": [
+        "src-64d934fe1c"
+      ],
+      "category": "同人改词翻唱",
+      "register_and_timbre": "清晰清亮的女声配拨弦与轻鼓点，字音清楚",
+      "delivery": "中慢板，句尾收束干净",
+      "mix_model_impression": "器乐层次略增但未遮挡人声",
+      "use_reference": "配合「套壳假装克劳德干活」等吐槽歌词。",
+      "method": "Gemini multimodal direct audio input (16 kHz mono PCM WAV extracted from original P1 stream); no transcript provided; human_listened=false",
+      "direct_audio_input": true,
+      "human_listened": false,
+      "sample_sha256": "53445fb9ea76c757ea07cc6c8ff70513395740ae244412d77b152c5173a4502c",
+      "confidence_scope": "多模态模型直接音轨辅助观察（非人耳试听），角色身份与语音工具依据作者简介、字幕或片尾署名。"
+    },
+    {
+      "id": "voice-performance-BV1Co1LzEEf1-40",
+      "video_id": "BV1Co1LzEEf1",
+      "page": 1,
+      "segment_start": 40,
+      "segment_duration": 18.0,
+      "source_ids": [
+        "src-8ad60f77f3"
+      ],
+      "category": "群像小剧场配音",
+      "register_and_timbre": "清晰轻快的角色口语对白，配拨弦轻喜剧配乐、清嗓与轻笑音效",
+      "delivery": "语速较快，指令感强",
+      "mix_model_impression": "对白清晰压过轻配乐与环境音效",
+      "use_reference": "对应搬家分工台词与 Q 版角色互动。",
+      "method": "Gemini multimodal direct audio input (16 kHz mono PCM WAV extracted from original P1 stream); no transcript provided; human_listened=false",
+      "direct_audio_input": true,
+      "human_listened": false,
+      "sample_sha256": "87c796233131a9f3a1f57fdf8195da1faf3e113e561fe736474b254ca44726a8",
+      "confidence_scope": "多模态模型直接音轨辅助观察（非人耳试听），角色身份与语音工具依据作者简介、字幕或片尾署名。"
+    },
+    {
+      "id": "voice-performance-BV1yJ1hzfERo-165",
+      "video_id": "BV1yJ1hzfERo",
+      "page": 1,
+      "segment_start": 165,
+      "segment_duration": 18.0,
+      "source_ids": [
+        "src-0e74c58981"
+      ],
+      "category": "相声双人配音",
+      "register_and_timbre": "夸张逗哏男声与较高音区捧哏女声交替，穿插罐头观众笑声与掌声",
+      "delivery": "一来一往包袱紧凑，重音夸张",
+      "mix_model_impression": "无持续配乐，以干声对白与观众音效为主",
+      "use_reference": "对应「洗枣吃」「服务器繁忙」等相声抖包袱段落。",
+      "method": "Gemini multimodal direct audio input (16 kHz mono PCM WAV extracted from original P1 stream); no transcript provided; human_listened=false",
+      "direct_audio_input": true,
+      "human_listened": false,
+      "sample_sha256": "110fdaed819cbd08a17efd73caf62e7a49abf9cca83c6e9ac96b1d89a691a322",
+      "confidence_scope": "多模态模型直接音轨辅助观察（非人耳试听），角色身份与语音工具依据作者简介、字幕或片尾署名。"
+    },
+    {
+      "id": "voice-performance-BV1ey1hzkEnV-8",
+      "video_id": "BV1ey1hzkEnV",
+      "page": 1,
+      "segment_start": 8,
+      "segment_duration": 18.0,
+      "source_ids": [
+        "src-c80f32f015"
+      ],
+      "category": "角色实况解说配音",
+      "register_and_timbre": "明亮高速的年轻女性解说声，叠加轻快电子游戏配乐与音效",
+      "delivery": "语速偏快、重音密集、解说感强",
+      "mix_model_impression": "解说声与游戏电子配乐并存且可分辨",
+      "use_reference": "配合画中画猫娘解说前排 GPT 叠盾反伤实况。",
+      "method": "Gemini multimodal direct audio input (16 kHz mono PCM WAV extracted from original P1 stream); no transcript provided; human_listened=false",
+      "direct_audio_input": true,
+      "human_listened": false,
+      "sample_sha256": "d14e470d6ec5cf7767b8c12f8738cdd160ca8b3354cdffbf54aac821eab18c17",
+      "confidence_scope": "多模态模型直接音轨辅助观察（非人耳试听），角色身份与语音工具依据作者简介、字幕或片尾署名。"
+    },
+    {
+      "id": "voice-performance-BV1Gx1azyEQ6-28",
+      "video_id": "BV1Gx1azyEQ6",
+      "page": 1,
+      "segment_start": 28,
+      "segment_duration": 18.0,
+      "source_ids": [
+        "src-165ee23f53"
+      ],
+      "category": "舞台偶像 MV 音轨",
+      "register_and_timbre": "高能量日语偶像女声与电子流行摇滚伴奏",
+      "delivery": "节拍急促，多声部感与鼓点饱满",
+      "mix_model_impression": "全混音流行摇滚伴奏与日语人声紧密融合",
+      "use_reference": "配合千问、MiniMax 与 Seed 的霓虹舞台切换。",
+      "method": "Gemini multimodal direct audio input (16 kHz mono PCM WAV extracted from original P1 stream); no transcript provided; human_listened=false",
+      "direct_audio_input": true,
+      "human_listened": false,
+      "sample_sha256": "dee6a2d7b357b7fe95326a068083cd3597c417b30b68c672b5316b1fb73e4a03",
+      "confidence_scope": "多模态模型直接音轨辅助观察（非人耳试听），角色身份与语音工具依据作者简介、字幕或片尾署名。"
+    },
+    {
+      "id": "voice-performance-BV13a1az6E1c-16",
+      "video_id": "BV13a1az6E1c",
+      "page": 1,
+      "segment_start": 16,
+      "segment_duration": 18.0,
+      "source_ids": [
+        "src-d0ea233e94"
+      ],
+      "category": "RVC 原创单曲演唱",
+      "register_and_timbre": "柔和偏气声的抒情流行女声，电钢与轻鼓点渐强入副歌",
+      "delivery": "中慢板，副歌情绪自然上扬",
+      "mix_model_impression": "人声与抒情电钢编曲融合平滑",
+      "use_reference": "对应海底卧室切入鲸鱼娘握麦演唱段落。",
+      "method": "Gemini multimodal direct audio input (16 kHz mono PCM WAV extracted from original P1 stream); no transcript provided; human_listened=false",
+      "direct_audio_input": true,
+      "human_listened": false,
+      "sample_sha256": "9a3d65b30266cbd26131b72e7ad85815540b23458b82d058460f3426ca4d5d27",
+      "confidence_scope": "多模态模型直接音轨辅助观察（非人耳试听），角色身份与语音工具依据作者简介、字幕或片尾署名。"
+    },
+    {
+      "id": "voice-performance-BV1461RzYEDY-22",
+      "video_id": "BV1461RzYEDY",
+      "page": 1,
+      "segment_start": 22,
+      "segment_duration": 18.0,
+      "source_ids": [
+        "src-b6bd6ed0f5"
+      ],
+      "category": "Seed-VC 人声仿乐器翻唱",
+      "register_and_timbre": "连续无词的「人声模仿二胡」拉弦滑音与颤音，偏鼻腔弦乐共鸣",
+      "delivery": "拖腔滑音连贯，起伏明显",
+      "mix_model_impression": "独奏人声仿二胡占前景，伴奏退后",
+      "use_reference": "静态展示卡专注突出非传统人声唱法的音色转换效果。",
+      "method": "Gemini multimodal direct audio input (16 kHz mono PCM WAV extracted from original P1 stream); no transcript provided; human_listened=false",
+      "direct_audio_input": true,
+      "human_listened": false,
+      "sample_sha256": "2e213807949d0543c65f5b873af3d6cc000881a16773a3508390e777d2eda282",
+      "confidence_scope": "多模态模型直接音轨辅助观察（非人耳试听），角色身份与语音工具依据作者简介、字幕或片尾署名。"
+    },
+    {
+      "id": "voice-performance-BV1Up1vzVEKS-14",
+      "video_id": "BV1Up1vzVEKS",
+      "page": 1,
+      "segment_start": 14,
+      "segment_duration": 18.0,
+      "source_ids": [
+        "src-0707e5c451"
+      ],
+      "category": "模型科普旁白配音",
+      "register_and_timbre": "平稳清晰的中文科普女声，背景铺轻缓钢琴与环境电子乐",
+      "delivery": "中速均匀，断句工整",
+      "mix_model_impression": "旁白清晰置前，背景音乐低电平衬底",
+      "use_reference": "配合「Clipstral 是什么」章节卡片讲解多模态嵌入原理。",
+      "method": "Gemini multimodal direct audio input (16 kHz mono PCM WAV extracted from original P1 stream); no transcript provided; human_listened=false",
+      "direct_audio_input": true,
+      "human_listened": false,
+      "sample_sha256": "b86a658d7bb49d00cb99adeb26b7db8fe398b04582661d136838feea92e8e502",
+      "confidence_scope": "多模态模型直接音轨辅助观察（非人耳试听），角色身份与语音工具依据作者简介、字幕或片尾署名。"
     }
   ],
   "method_note": "直接输入原声抽段。编者结合字幕与电平观察提炼结果，排除年龄、音色来源和音质猜测。语音识别文字只用于定位，没有作为音频模型输入。"

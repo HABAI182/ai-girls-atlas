@@ -2836,6 +2836,153 @@
       "external_url": "https://www.bilibili.com/video/BV1Q3sG6SEx7/?p=1&t=47",
       "review_scope": "timestamped_sampled_frames_and_creator_metadata",
       "checked_on": "2026-11-19"
+    },
+    {
+      "id": "zipzippipe-muse-2026-11",
+      "character_id": "muse",
+      "collection": "zipzippipe-2026-11-opus",
+      "title": "ZipZipPipe · Muse 娘独立全身立绘（提灯毛衣版）",
+      "creators": "ZipZipPipe",
+      "observed_traits": [
+        "奶白卷短发配一缕蓝色挑染",
+        "头顶细框圆眼镜、蓝色 ∞ 发夹与毛绒耳状头饰",
+        "米白麻花毛衣外套、怀抱文件夹与带羊驼挂件的暖光提灯"
+      ],
+      "difference_from_other_versions": "与库内既有识知不失智/lmy414 粉蓝卷发眼镜版属不同作者独立设计。",
+      "asset_ids": [],
+      "source_ids": [
+        "src-e0123b5c8d",
+        "src-8fcbf2bcca"
+      ],
+      "external_url": "https://www.bilibili.com/opus/1275718047036866562",
+      "review_scope": "direct_image_inspection_external_link_only",
+      "checked_on": "2026-12-01"
+    },
+    {
+      "id": "zipzippipe-suno-2026-11",
+      "character_id": "suno",
+      "collection": "zipzippipe-2026-11-opus",
+      "title": "ZipZipPipe · Suno 娘独立全身立绘（耳机频谱裙版）",
+      "creators": "ZipZipPipe",
+      "observed_traits": [
+        "黑长卷发配紫粉橙渐变挑染与声波发夹",
+        "橙红渐变头戴式耳机与手持复古银色有线麦克风",
+        "黑短夹克配白色连衣裙、频谱彩条裙摆内衬与黑白鸳鸯袜"
+      ],
+      "difference_from_other_versions": "补足 ZipZipPipe 独立单人全身立绘，区别于早期生成式模型合照及虚无渊火nihilus 的女 DJ 设定。",
+      "asset_ids": [],
+      "source_ids": [
+        "src-5ea226e814",
+        "src-8fcbf2bcca"
+      ],
+      "external_url": "https://www.bilibili.com/opus/1271629650487935008",
+      "review_scope": "direct_image_inspection_external_link_only",
+      "checked_on": "2026-12-01"
+    },
+    {
+      "id": "zipzippipe-glm-54-fox",
+      "character_id": "glm",
+      "collection": "zipzippipe-2026-11-opus",
+      "title": "ZipZipPipe · GLM 5.4 狐狸装（贝雷帽望远镜版）",
+      "creators": "ZipZipPipe",
+      "observed_traits": [
+        "黑长发、黑狐耳与黑白蓬松狐尾配黑色贝雷帽与双银铃",
+        "黑色斜披肩印 Z 标、三角形连结饰针与白色 GLM 5.4 字样",
+        "腰间 Z.AI 铭牌垂带与左手双筒观剧望远镜"
+      ],
+      "difference_from_other_versions": "呼应 2026 年 11 月 GLM-5.4 发布的专属换装立绘，保留原狐娘轮廓并新增版本号与望远镜道具。",
+      "asset_ids": [],
+      "source_ids": [
+        "src-de916581e5",
+        "src-8fcbf2bcca"
+      ],
+      "external_url": "https://www.bilibili.com/opus/1273891088199843843",
+      "review_scope": "direct_image_inspection_external_link_only",
+      "checked_on": "2026-12-01"
+    },
+    {
+      "id": "zipzippipe-gemini-hydrogen",
+      "character_id": "gemini",
+      "collection": "zipzippipe-2026-11-opus",
+      "title": "ZipZipPipe · Gemini 4 Hydrogen（红气球白纱裙版）",
+      "creators": "ZipZipPipe",
+      "observed_traits": [
+        "较小体型蓝紫虹彩渐变长发猫娘、蓝猫耳与金/粉异色瞳",
+        "白色多褶吊带纱裙胸前印四色圆点",
+        "赤足牵印有氢原子轨道符号的红色气球"
+      ],
+      "difference_from_other_versions": "对应 Gemini 4 Hydrogen 的轻盈子型号形象分支，与常规蓝紫星纹猫娘及 Carbon 黑裙版分别登记。",
+      "asset_ids": [],
+      "source_ids": [
+        "src-aa602f8535",
+        "src-8fcbf2bcca"
+      ],
+      "external_url": "https://www.bilibili.com/opus/1273367321200558082",
+      "review_scope": "direct_image_inspection_external_link_only",
+      "checked_on": "2026-12-01"
+    },
+    {
+      "id": "zipzippipe-gemini-carbon",
+      "character_id": "gemini",
+      "collection": "zipzippipe-2026-11-opus",
+      "title": "ZipZipPipe · Gemini 4 Carbon（石墨烯黑裙炫彩鳞尾版）",
+      "creators": "ZipZipPipe",
+      "observed_traits": [
+        "黑色波浪长发带虹彩高光、黑猫耳与粉/金异色瞳",
+        "碳纤维质感黑短裙配六边形石墨烯腰链、富勒烯球挂饰与炫彩鳞片拖尾",
+        "左手托棱镜状透明多面体晶片"
+      ],
+      "difference_from_other_versions": "以深色碳材料与六边形元素构建的 Gemini 4 Carbon 变体，视觉风格与常规浅色/Hydrogen 分支形成鲜明对照。",
+      "asset_ids": [],
+      "source_ids": [
+        "src-ae99245b57",
+        "src-8fcbf2bcca"
+      ],
+      "external_url": "https://www.bilibili.com/opus/1269437134073233414",
+      "review_scope": "direct_image_inspection_external_link_only",
+      "checked_on": "2026-12-01"
+    },
+    {
+      "id": "zipzippipe-gpt-whitedragon-winter",
+      "character_id": "gpt",
+      "collection": "zipzippipe-2026-11-opus",
+      "title": "ZipZipPipe · 白龙娘冬装（雪地毛绒大衣版）",
+      "creators": "ZipZipPipe",
+      "observed_traits": [
+        "Q 比例白发冰蓝龙瞳小龙娘，双龙角间悬冰晶链饰",
+        "厚重白色毛绒连帽大衣、麻花毛衣裙、厚围巾与雪地靴",
+        "冰霜纹白龙翼、白鳞尾、左手冰球与腰间冰封书籍吊坠"
+      ],
+      "difference_from_other_versions": "白龙娘季节换装版本，与常服龙娘及 Astra/Sol 子型号分支分别记录。",
+      "asset_ids": [],
+      "source_ids": [
+        "src-8e3e843b66",
+        "src-8fcbf2bcca"
+      ],
+      "external_url": "https://www.bilibili.com/opus/1270425436155805696",
+      "review_scope": "direct_image_inspection_external_link_only",
+      "checked_on": "2026-12-01"
+    },
+    {
+      "id": "apan-clipstral-2026-12",
+      "character_id": "mistral",
+      "collection": "cross-platform-2026-12",
+      "title": "阿潘的日记 · Clipstral 多模态嵌入模型娘化",
+      "creators": "阿潘的日记",
+      "observed_traits": [
+        "深紫长发配三角棱镜发夹与紫瞳",
+        "白底深紫机能外套配胶片纹衣边与深紫长裤",
+        "右手托发光三角水晶棱镜，周身环绕浮动图片与胶片帧"
+      ],
+      "difference_from_other_versions": "面向 Mistral 11 月 30 日开放权重多模态嵌入模型 Clipstral 的独立分支设计，与既有红帽法师和法棍猫猫分支区分。",
+      "asset_ids": [],
+      "source_ids": [
+        "src-0707e5c451",
+        "src-09bd3b0c4b"
+      ],
+      "external_url": "https://www.bilibili.com/video/BV1Up1vzVEKS/?p=1&t=38",
+      "review_scope": "timestamped_sampled_frames_and_creator_metadata",
+      "checked_on": "2026-12-01"
     }
   ]
 }

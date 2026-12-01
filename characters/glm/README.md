@@ -124,3 +124,9 @@ GLM-5.3，见 [11 月产品动态](../../docs/15-ai-news-2026-11-19.md#product-n
 ## 作品与配音续录
 
 [GLM 狐娘把测评演成查案卷宗](../../docs/18-cross-platform-works-voices-and-news-2026-11-19.md#work-bv1jssq65eci)
+
+## 2026-12-01 更新
+
+- 产品动态：智谱于 11 月 22 日发布首个 Loop Transformer 旗舰模型 [GLM-5.4](../../docs/19-official-adoption-works-voices-and-news-2026-12-01.md#product-news)。
+- ZipZipPipe 新换装分支（仅外链）：[GLM 5.4 狐狸装（贝雷帽望远镜版）](https://www.bilibili.com/opus/1273891088199843843)，见 [新立绘与分支](../../docs/19-official-adoption-works-voices-and-news-2026-12-01.md#new-designs)。
+- 新增二创：[GLM 小狐娘健身房特训冲刺 5.5](../../docs/19-official-adoption-works-voices-and-news-2026-12-01.md#work-bv1br1oz6eh1)（抽检音轨为外语配乐，未列为中文角色配音）。

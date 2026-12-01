@@ -33,3 +33,7 @@
 ## 11 月二创作品续补
 
 [甶丶的七款国产 AI 拟人设定卡](../../docs/16-news-and-character-search-2026-11-19.md#work-bv17bxt63emr)
+
+## 2026-12-01 更新
+
+- 产品动态：阶跃星辰推出新一代多模态旗舰模型 [Step 5 / Step 5 Preview](../../docs/19-official-adoption-works-voices-and-news-2026-12-01.md#product-news)（此前以匿名代号 HungerG 盲测），官方开发者文档上线。
