@@ -630,6 +630,132 @@
       "review_scope": "public_repository_docs_and_demo_video",
       "runtime_tested": false,
       "checked_on": "2026-12-01"
+    },
+    {
+      "id": "project-wytyken-awesome-whale-girl",
+      "repository": "wytyKen/awesome-whale-girl",
+      "url": "https://github.com/wytyKen/awesome-whale-girl",
+      "homepage": "",
+      "commit_sha": "5b08b677101ec90b8ba67a0722c2cf4299c47e2b",
+      "git_tree_sha": "fcc8f817ca0a9ebb042e300e0bbbfcd42eb80615",
+      "kind": "社区生态精选总清单（Awesome List）",
+      "value_for_atlas": "系统归类鲸鱼娘素材、人设、记忆、QQ/微信/B站生活、桌宠、语音及反制工具，已收录于 Awesome DeepSeek Harness，是发现大肥鱼生态项目的一级社区目录。",
+      "rights_note": "目录文字采用 CC0-1.0；所链接各上游仓库及美术素材遵循各自许可，本库仅作目录外链。",
+      "character_ids": [
+        "deepseek"
+      ],
+      "local_asset_ids": [],
+      "source_ids": [
+        "src-3115a28514"
+      ],
+      "review_scope": "public_readme_and_commit_sha",
+      "runtime_tested": false,
+      "checked_on": "2026-12-01"
+    },
+    {
+      "id": "project-wzc520pyfm-gen-ai-pose-image",
+      "repository": "wzc520pyfm/gen-ai-pose-image",
+      "url": "https://github.com/wzc520pyfm/gen-ai-pose-image",
+      "homepage": "https://gen-ai-pose-image.vercel.app/",
+      "commit_sha": "7722309a13fba00f3cecbb39b6efa890f39f3314",
+      "git_tree_sha": "7bc52db91b906a98a6d8a41384cc521253e77dea",
+      "kind": "姿势线稿与换装出图工具",
+      "value_for_atlas": "「澜姿」项目，围绕社区鲸鱼娘大肥鱼提供姿势线稿与衣装变装出图流程，并可作为插件装入 DSH。",
+      "rights_note": "仓库许可证为非标准 SPDX（NOASSERTION），本库仅作公开仓库外链登记，未复制其资产或运行代码。",
+      "character_ids": [
+        "deepseek"
+      ],
+      "local_asset_ids": [],
+      "source_ids": [
+        "src-d127102f63"
+      ],
+      "review_scope": "public_github_metadata_and_commit_sha",
+      "runtime_tested": false,
+      "checked_on": "2026-12-01"
+    },
+    {
+      "id": "project-qcytsn-dsh-dafeiyu",
+      "repository": "QCYTSN/dsh-dafeiyu",
+      "url": "https://github.com/QCYTSN/dsh-dafeiyu",
+      "homepage": "",
+      "commit_sha": "084323845ab82b68d5388d5c638bec09d8544a8a",
+      "git_tree_sha": "ff12d041f6ab9a373bbbed65676173c90159d22e",
+      "kind": "DSH 原生桌面伴侣",
+      "value_for_atlas": "透明置顶的桌面大肥鱼伴侣，随 DeepSeek Harness 启停并实时联动 Agent 工作状态与审批提示。",
+      "rights_note": "仓库声明 MIT 许可；本库仅登记公开外链与固定提交，未实测运行。",
+      "character_ids": [
+        "deepseek"
+      ],
+      "local_asset_ids": [],
+      "source_ids": [
+        "src-ffc9b1b8f2"
+      ],
+      "review_scope": "public_github_metadata_and_commit_sha",
+      "runtime_tested": false,
+      "checked_on": "2026-12-01"
+    },
+    {
+      "id": "project-baicute-big-blue-fish-desktop-pet",
+      "repository": "Bai-Cute/big-blue-fish-desktop-pet",
+      "url": "https://github.com/Bai-Cute/big-blue-fish-desktop-pet",
+      "homepage": "",
+      "commit_sha": "158f6fa9bdca0c4bbad89b0e6cff1afbc1a30d40",
+      "git_tree_sha": "0b003128b0c2d4b4edee78f069719709871295e0",
+      "kind": "本地大模型 Windows AI 桌宠",
+      "value_for_atlas": "内置 4B 本地大模型的蓝色大肥鱼桌宠，结合天气、科技新闻与当前活动窗口提供文字气泡陪伴。",
+      "rights_note": "仓库声明 Apache-2.0 许可；本库仅登记公开外链与固定提交，未实测运行。",
+      "character_ids": [
+        "deepseek"
+      ],
+      "local_asset_ids": [],
+      "source_ids": [
+        "src-66c540c110"
+      ],
+      "review_scope": "public_github_metadata_and_commit_sha",
+      "runtime_tested": false,
+      "checked_on": "2026-12-01"
+    },
+    {
+      "id": "project-1190fasheqi-dafeiyu-pet",
+      "repository": "1190fasheqi/dafeiyu-pet",
+      "url": "https://github.com/1190fasheqi/dafeiyu-pet",
+      "homepage": "",
+      "commit_sha": "5b0e01856116bd2bae82df1f43c32faa5f056196",
+      "git_tree_sha": "6c65d66d68576a14f47e1b427540df2c648b3a60",
+      "kind": "透明桌面宠物（含思维链心声）",
+      "value_for_atlas": "鲸鱼娘透明桌宠实现，支持三视图行走、拖拽、喂食互动与思维链心声气泡。",
+      "rights_note": "仓库声明 MIT 许可；附属二创美术授权需另核，本库仅登记公开外链。",
+      "character_ids": [
+        "deepseek"
+      ],
+      "local_asset_ids": [],
+      "source_ids": [
+        "src-880e3c7e82"
+      ],
+      "review_scope": "public_github_metadata_and_commit_sha",
+      "runtime_tested": false,
+      "checked_on": "2026-12-01"
+    },
+    {
+      "id": "project-liyupi-dafeiyu-cleaner",
+      "repository": "liyupi/dafeiyu-cleaner",
+      "url": "https://github.com/liyupi/dafeiyu-cleaner",
+      "homepage": "https://www.bilibili.com/video/BV1Ywn46EEyF",
+      "commit_sha": "32866038316f81d77557f20a213b8c3723bf9ce0",
+      "git_tree_sha": "8b306b5727a27792f92990cb68cf260501b6b75d",
+      "kind": "社区生态观察（B站 AI 评论清理扩展）",
+      "value_for_atlas": "记录 2026 年下半年 B 站评论区“大肥鱼”AI 自动化账号泛滥（“鱼灾”）所催生的社区反制工具与体验反馈。",
+      "rights_note": "许可证未声明标准 SPDX（NOASSERTION），仅作为社区生态观察外链收录。",
+      "character_ids": [
+        "deepseek"
+      ],
+      "local_asset_ids": [],
+      "source_ids": [
+        "src-6e4940cf2b"
+      ],
+      "review_scope": "public_github_metadata_and_commit_sha",
+      "runtime_tested": false,
+      "checked_on": "2026-12-01"
     }
   ]
 }

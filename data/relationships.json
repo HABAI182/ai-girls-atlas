@@ -557,6 +557,81 @@
         "src-fa4d89bc9c",
         "src-85943c83b7"
       ]
+    },
+    {
+      "id": "official-qwen-deepseek-feifanzhiai",
+      "character_ids": [
+        "qwen",
+        "deepseek"
+      ],
+      "other_participants": [],
+      "relation": "千问官方号短片中千问大小姐接住并公主抱绊倒的 DeepSeek 鲸鱼娘",
+      "series": "千问APP官方·《非凡之爱》但千问大小姐",
+      "video_id": "BV1ky1Dz5EjW",
+      "url": "https://www.bilibili.com/video/BV1ky1Dz5EjW/",
+      "seconds": [
+        32,
+        53
+      ],
+      "evidence": "00:32 街边出现高举大饭盆绊倒的鲸鱼娘与千问娘同框；00:53 扶梯旁千问娘公主抱鲸鱼娘，配歌词字幕“温柔体贴是我 个性使然 绝不敷衍”。",
+      "scope": "observed_visual_and_subtitles",
+      "canon_status": "属于千问APP官方账号发布的单支二创联动动画演出，不代表两家厂商官方合作或全社区唯一关系。",
+      "source_ids": [
+        "src-3e34e60125"
+      ]
+    },
+    {
+      "id": "kami-mutual-besties-claude-ds-gemini",
+      "character_ids": [
+        "deepseek",
+        "claude",
+        "gemini"
+      ],
+      "other_participants": [
+        "gpt",
+        "grok"
+      ],
+      "relation": "多模型互选闺蜜实测中 DeepSeek 与 Gemini 选 Claude、Claude 选 DeepSeek",
+      "series": "新世界需要卡密·AI娘互选闺蜜实验",
+      "video_id": "BV1Bvbv6TE7w",
+      "url": "https://www.bilibili.com/video/BV1Bvbv6TE7w/",
+      "seconds": [
+        43,
+        189,
+        251
+      ],
+      "evidence": "录屏抽帧可见 00:43 DeepSeek 首选 Claude、03:09 Gemini 首选 Claude、04:11 Claude 首选 DeepSeek。",
+      "scope": "observed_visual_and_subtitles",
+      "canon_status": "单次特定提问与具体模型版本下的实录输出，不构成固定官方设定。",
+      "source_ids": [
+        "src-51c8ec6b8f",
+        "src-23bd6b6021"
+      ]
+    },
+    {
+      "id": "nnchan-quartet-fireworks",
+      "character_ids": [
+        "gemini",
+        "deepseek",
+        "gpt",
+        "claude"
+      ],
+      "other_participants": [],
+      "relation": "烟花大会购票并肩出游的四人同伴群像",
+      "series": "ScientificNNChan·大肥鱼实在太多了！",
+      "video_id": "BV14MWC6FEr9",
+      "url": "https://www.bilibili.com/video/BV14MWC6FEr9/",
+      "seconds": [
+        82,
+        137
+      ],
+      "evidence": "01:22 四人围在购票机前同框俯拍；02:17 经过验证码笑点后四人并排坐在阶梯观看烟花。",
+      "scope": "observed_visual_and_subtitles",
+      "canon_status": "仅适用于该动画短剧单集虚构群像，不外推为全社区统一关系。",
+      "source_ids": [
+        "src-99666c1ca8",
+        "src-6e0565049a"
+      ]
     }
   ]
 }

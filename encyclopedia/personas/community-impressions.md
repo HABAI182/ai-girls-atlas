@@ -10,7 +10,7 @@
 
 另有 Suno 的女 DJ 版和文心娘的轮椅研究者版本。[作品位置](../../docs/17-original-design-sheets-and-news-2026-11-19.md#community-works)
 
-2026-12-01 系统补录一只摸鱼的可莉 **[《合集·AI娘人设》12 集开源文案与高赞评论考据](../../docs/20-persona-series-and-community-discussions-2026-12-01.md)**，新增 16 条结构化社区印象（含 Seed、文心、Llama、MiniMax 与首次进入社区印象栏目的 Muse）及 90 条评论样本。
+2026-12-01 系统补录一只摸鱼的可莉 **[《合集·AI娘人设》12 集开源文案与高赞评论考据](../../docs/20-persona-series-and-community-discussions-2026-12-01.md)**，新增 16 条结构化社区印象（含 Seed、文心、Llama、MiniMax 与首次进入社区印象栏目的 Muse）及 90 条评论样本；同日扩展 **[《模型娘物语》全 11 集、12 条高热人设/科普/官号联动视频与社区站点全景](../../docs/21-persona-series-lore-and-community-hubs-2026-12-01.md)**（再增 10 条社区印象并首次覆盖 **腾讯元宝**，新增 69 条热评样本）。
 
 ## 先看这些区别
 

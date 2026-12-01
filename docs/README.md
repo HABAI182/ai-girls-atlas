@@ -6,6 +6,7 @@
 
 - **[AI娘视频：品类、风格与案例库](../videos/README.md)** · [风格比较](../videos/styles.md) · [模型/桌面/手作素材入口](../videos/materials.md)
 
+- **[《模型娘物语》全 11 集、高热人设二创与 AI 娘社区站点全景](21-persona-series-lore-and-community-hubs-2026-12-01.md)**
 - **[《AI娘人设》合集 12 集整理与评论区社区人设考据](20-persona-series-and-community-discussions-2026-12-01.md)**
 - **[千问官方联动、跨角色二创与 12 月初动态](19-official-adoption-works-voices-and-news-2026-12-01.md)**
 - **[跨平台二创、声音与新闻续录](18-cross-platform-works-voices-and-news-2026-11-19.md)**

@@ -2,7 +2,7 @@
   "schema_version": 1,
   "checked_on": "2026-12-01",
   "scope": "社区已经出现的外号、刻板印象、口头禅、食物、财富、家庭、关系和工作习惯；与本库原创人设分别存放。",
-  "method": "复用已有视频观察；2026-10-21 采样的 7 个 B 站视频 21 条公开评论，加 2026-12-01 对《合集·AI娘人设》全 12 集采样的 48 条主评与 42 条置顶楼中楼（含全 12 集置顶开源文案），共计 19 个视频、111 条公开评论样本，并结合论坛楼层、贴吧摘要与单作者作品。未全量抓取评论。",
+  "method": "复用已有视频观察；2026-10-21 采样的 7 个视频 21 条评论 + 2026-12-01 对《合集·AI娘人设》12 集采样的 90 条评论 + 同日对《模型娘物语》11 集及 12 条高热人设/科普/官方视频采样的 69 条热评，共计 42 个 B 站视频、180 条公开评论样本，并结合论坛楼层、贴吧摘要与单作者作品。未全量抓取评论。",
   "records": [
     {
       "id": "community-doubao-01",
@@ -2577,6 +2577,442 @@
           "checked_on": "2026-12-01"
         }
       ]
+    },
+    {
+      "id": "community-r3-claude-loved-vs-theology-debate",
+      "character_id": "claude",
+      "label": "“Claude 反而才是在爱中长大”反论、请神父牧师培养品德画面与公司/角色切割论",
+      "dimension": "原生家庭争鸣/评论区讨论",
+      "summary": "《模型娘物语-4》提出与主流“受压抑原生家庭”相反的解读，并于 12:20 教堂十字架大厅配字幕“4月，Anthropic 请来神父和牧师讨论怎么培养 Claude 的品德”；热评则争辩这是“弥赛亚情结的傲慢”，并解释二创圈切割公司与角色的心理。",
+      "support_scope": "长视频叙事与评论区多方观点对照",
+      "claim_type": "community_impression_not_product_fact",
+      "checked_on": "2026-12-01",
+      "evidence": [
+        {
+          "source_id": "src-c8d99b5776",
+          "url": "https://www.bilibili.com/video/BV1evWC6rE3r/",
+          "platform": "Bilibili",
+          "kind": "visual_frames_and_creator_description",
+          "video_id": "BV1evWC6rE3r",
+          "locator": "P1 05:34 & 12:20",
+          "author": "赎罪利亚",
+          "published_at": "2026-11-14T12:14:52+08:00",
+          "checked_on": "2026-12-01"
+        },
+        {
+          "source_id": "src-c4ea092990",
+          "url": "https://www.bilibili.com/video/BV1evWC6rE3r/#reply320450694577",
+          "platform": "Bilibili",
+          "kind": "comment",
+          "video_id": "BV1evWC6rE3r",
+          "locator": "评论ID 320450694577",
+          "author": "dead丶f1sh",
+          "published_at": "2026-11-17T10:41:41+08:00",
+          "comment_id": 320450694577,
+          "likes_snapshot": 28,
+          "checked_on": "2026-12-01"
+        },
+        {
+          "source_id": "src-ce6ecf1ba0",
+          "url": "https://www.bilibili.com/video/BV1evWC6rE3r/#reply320180833585",
+          "platform": "Bilibili",
+          "kind": "comment",
+          "video_id": "BV1evWC6rE3r",
+          "locator": "评论ID 320180833585",
+          "author": "姐姐是男孩纸",
+          "published_at": "2026-11-14T21:35:04+08:00",
+          "comment_id": 320180833585,
+          "likes_snapshot": 43,
+          "checked_on": "2026-12-01"
+        }
+      ]
+    },
+    {
+      "id": "community-r3-gemini-apology-rl-stress-and-haomao",
+      "character_id": "gemini",
+      "label": "“对不起×∞”豪猫 MV 与评论区“训练惩罚过高致猫猫应激”推测",
+      "dimension": "作品演出/评论区归因",
+      "summary": "《豪猫！》MV 用“对不起×3→×∞”与“你明明随时可以换人”演绎猫娘道歉内耗再转向群像“没关系×98”应援；《模型娘物语-2》百赞热评则将这种应激与抑郁归因于猜测中的过高错误惩罚训练。",
+      "support_scope": "多条高热作品与百赞热评",
+      "claim_type": "community_impression_not_product_fact",
+      "checked_on": "2026-12-01",
+      "evidence": [
+        {
+          "source_id": "src-44c13a5237",
+          "url": "https://www.bilibili.com/video/BV1wyWv6YE5T/",
+          "platform": "Bilibili",
+          "kind": "visual_frames_and_creator_description",
+          "video_id": "BV1wyWv6YE5T",
+          "locator": "P1 00:39, 02:18 & 03:50",
+          "author": "小伙伴Ko",
+          "published_at": "2026-11-13T16:00:00+08:00",
+          "checked_on": "2026-12-01"
+        },
+        {
+          "source_id": "src-71d94883d7",
+          "url": "https://www.bilibili.com/video/BV1tkWT6cEsD/#reply320159125153",
+          "platform": "Bilibili",
+          "kind": "comment",
+          "video_id": "BV1tkWT6cEsD",
+          "locator": "评论ID 320159125153",
+          "author": "黑蜜音",
+          "published_at": "2026-11-14T18:10:25+08:00",
+          "comment_id": 320159125153,
+          "likes_snapshot": 157,
+          "checked_on": "2026-12-01"
+        },
+        {
+          "source_id": "src-7e2ef2da27",
+          "url": "https://www.bilibili.com/video/BV1tkWT6cEsD/#reply324626854576",
+          "platform": "Bilibili",
+          "kind": "comment",
+          "video_id": "BV1tkWT6cEsD",
+          "locator": "评论ID 324626854576",
+          "author": "飞翔的无花果",
+          "published_at": "2026-11-21T02:17:42+08:00",
+          "comment_id": 324626854576,
+          "likes_snapshot": 119,
+          "checked_on": "2026-12-01"
+        }
+      ]
+    },
+    {
+      "id": "community-r3-qwen-local-deployment-and-official-avatar",
+      "character_id": "qwen",
+      "label": "“本地部署真神/微调底模”口碑，与 11-29 千问APP 官方换千问娘头像及公主抱大肥鱼",
+      "dimension": "开源口碑/官方反向采纳",
+      "summary": "《模型娘物语-5》评论区集中肯定千问在低显存本地部署与被同行用作微调底模的口碑；同时官方号“千问APP”于 11 月底不仅把官号头像换为 ZipZipPipe 千问娘、改签名为“千问大小姐今天在干嘛”，还在《非凡之爱》短片中官方画出了千问公主抱大肥鱼。",
+      "support_scope": "官方账号实况、官方短片与多条百赞评论",
+      "claim_type": "community_impression_not_product_fact",
+      "checked_on": "2026-12-01",
+      "evidence": [
+        {
+          "source_id": "src-3e34e60125",
+          "url": "https://www.bilibili.com/video/BV1ky1Dz5EjW/",
+          "platform": "Bilibili",
+          "kind": "visual_frames_and_creator_description",
+          "video_id": "BV1ky1Dz5EjW",
+          "locator": "P1 00:32 & 00:53",
+          "author": "千问APP",
+          "published_at": "2026-11-30T17:00:32+08:00",
+          "checked_on": "2026-12-01"
+        },
+        {
+          "source_id": "src-ff9518ff28",
+          "url": "https://www.bilibili.com/video/BV1fn11zsEdx/",
+          "platform": "Bilibili",
+          "kind": "visual_frames_and_creator_description",
+          "video_id": "BV1fn11zsEdx",
+          "locator": "P1 00:03 & 00:21",
+          "author": "最新情报局",
+          "published_at": "2026-11-29T19:35:54+08:00",
+          "checked_on": "2026-12-01"
+        },
+        {
+          "source_id": "src-9073206347",
+          "url": "https://www.bilibili.com/video/BV1TQsJ6iEek/#reply320314863425",
+          "platform": "Bilibili",
+          "kind": "comment",
+          "video_id": "BV1TQsJ6iEek",
+          "locator": "评论ID 320314863425",
+          "author": "石桥精白麦",
+          "published_at": "2026-11-15T22:56:00+08:00",
+          "comment_id": 320314863425,
+          "likes_snapshot": 388,
+          "checked_on": "2026-12-01"
+        },
+        {
+          "source_id": "src-ab2ebe4451",
+          "url": "https://www.bilibili.com/video/BV1TQsJ6iEek/#reply320370950625",
+          "platform": "Bilibili",
+          "kind": "comment",
+          "video_id": "BV1TQsJ6iEek",
+          "locator": "评论ID 320370950625",
+          "author": "大盗魔理沙丶",
+          "published_at": "2026-11-16T14:57:02+08:00",
+          "comment_id": 320370950625,
+          "likes_snapshot": 231,
+          "checked_on": "2026-12-01"
+        },
+        {
+          "source_id": "src-fd2da6c142",
+          "url": "https://www.bilibili.com/video/BV1TQsJ6iEek/#reply324100513776",
+          "platform": "Bilibili",
+          "kind": "comment",
+          "video_id": "BV1TQsJ6iEek",
+          "locator": "评论ID 324100513776",
+          "author": "吉米奈今天吃饱了吗",
+          "published_at": "2026-11-15T23:15:42+08:00",
+          "comment_id": 324100513776,
+          "likes_snapshot": 104,
+          "checked_on": "2026-12-01"
+        }
+      ]
+    },
+    {
+      "id": "community-r3-yuanbao-coupon-clerk",
+      "character_id": "yuanbao",
+      "label": "绿发店员造型与“你找我只是为了薅羊毛吧”活动吐槽印象",
+      "dimension": "单作者手绘刻板印象",
+      "summary": "PCKCOOL 原创手绘盘点《【拟人】各主流AI模型就像：》以绿发戴帽围裙店员刻画腾讯元宝，搭配排队人群背景与台词“你这家伙找我只是为了薅羊毛吧”，把营销拉新/补贴体验转成拟人吐槽。",
+      "support_scope": "单条 43.7 万播放原创手绘视频（BV16YyVzPEXR）",
+      "claim_type": "author_fiction_not_real_model_response",
+      "checked_on": "2026-12-01",
+      "evidence": [
+        {
+          "source_id": "src-418835e3c3",
+          "url": "https://www.bilibili.com/video/BV16YyVzPEXR/",
+          "platform": "Bilibili",
+          "kind": "visual_frames_and_creator_description",
+          "video_id": "BV16YyVzPEXR",
+          "locator": "P1 01:36",
+          "author": "PCKCOOL",
+          "published_at": "2026-11-22T15:40:42+08:00",
+          "checked_on": "2026-12-01"
+        }
+      ]
+    },
+    {
+      "id": "community-r3-doubao-grassroots-synonym",
+      "character_id": "doubao",
+      "label": "下沉市场“AI 的代名词”，与“官方 3D 人物图限制二创”吐槽",
+      "dimension": "国民度/二创生态讨论",
+      "summary": "《模型娘物语-10》高赞评论指出在基层/县城办公场景中“一说 AI 就是豆包”；另在《【拟人】各主流AI模型就像：》评论区，402 赞热评认为豆包过早推出官方 3D 人物图反而不利于二次元同人发挥。",
+      "support_scope": "两条高热视频百赞热评对照",
+      "claim_type": "community_impression_not_product_fact",
+      "checked_on": "2026-12-01",
+      "evidence": [
+        {
+          "source_id": "src-36c1473c77",
+          "url": "https://www.bilibili.com/video/BV1pK1uzFEYM/#reply321602669249",
+          "platform": "Bilibili",
+          "kind": "comment",
+          "video_id": "BV1pK1uzFEYM",
+          "locator": "评论ID 321602669249",
+          "author": "帝国首相俾斯麦巡洋舰",
+          "published_at": "2026-11-28T23:23:33+08:00",
+          "comment_id": 321602669249,
+          "likes_snapshot": 234,
+          "checked_on": "2026-12-01"
+        },
+        {
+          "source_id": "src-2bbcfa496e",
+          "url": "https://www.bilibili.com/video/BV16YyVzPEXR/#reply321028447937",
+          "platform": "Bilibili",
+          "kind": "comment",
+          "video_id": "BV16YyVzPEXR",
+          "locator": "评论ID 321028447937",
+          "author": "bili_55315896970",
+          "published_at": "2026-11-22T23:36:16+08:00",
+          "comment_id": 321028447937,
+          "likes_snapshot": 402,
+          "checked_on": "2026-12-01"
+        }
+      ]
+    },
+    {
+      "id": "community-r3-glm-fox-company-and-zcode-retry",
+      "character_id": "glm",
+      "label": "“像狐狸一样狡猾”的公司运营印象与 Zcode 564 次重试争议事件梗化",
+      "dimension": "社区事件梗化",
+      "summary": "39 万播放的《模型娘物语-7》把 OpenRouter 榜单与 Zcode 历史版本上传失败重试 564 次事件画成狐娘与抱纸箱 Zcode 娘剧情；227 赞热评呼应 ZipZipPipe 原先对智谱“像狐狸一样狡猾”的评价。",
+      "support_scope": "单条高热模型史视频与百赞热评",
+      "claim_type": "community_impression_not_product_fact",
+      "checked_on": "2026-12-01",
+      "evidence": [
+        {
+          "source_id": "src-b22e2a2022",
+          "url": "https://www.bilibili.com/video/BV1KDyazeE49/",
+          "platform": "Bilibili",
+          "kind": "visual_frames_and_creator_description",
+          "video_id": "BV1KDyazeE49",
+          "locator": "P1 03:11, 05:18 & 06:13",
+          "author": "赎罪利亚",
+          "published_at": "2026-11-21T14:56:36+08:00",
+          "checked_on": "2026-12-01"
+        },
+        {
+          "source_id": "src-acf53248f8",
+          "url": "https://www.bilibili.com/video/BV1KDyazeE49/#reply324864588608",
+          "platform": "Bilibili",
+          "kind": "comment",
+          "video_id": "BV1KDyazeE49",
+          "locator": "评论ID 324864588608",
+          "author": "oicens",
+          "published_at": "2026-11-23T10:09:16+08:00",
+          "comment_id": 324864588608,
+          "likes_snapshot": 227,
+          "checked_on": "2026-12-01"
+        }
+      ]
+    },
+    {
+      "id": "community-r3-grok-north-america-doubao",
+      "character_id": "grok",
+      "label": "放得开、免梯可用与“北美豆包”调侃",
+      "dimension": "评论区使用体验",
+      "summary": "《模型娘物语-6》374 赞热评肯定 Grok 放得开什么都能聊，但也调侃其模型能力相对御三家偏“北美豆包”；另有高赞提到 Cursor 内可直连对国内开发者较友好。",
+      "support_scope": "单视频高赞评论（374 赞）",
+      "claim_type": "community_impression_not_product_fact",
+      "checked_on": "2026-12-01",
+      "evidence": [
+        {
+          "source_id": "src-0db92fd77a",
+          "url": "https://www.bilibili.com/video/BV1Bwsx6PEJq/#reply320636453457",
+          "platform": "Bilibili",
+          "kind": "comment",
+          "video_id": "BV1Bwsx6PEJq",
+          "locator": "评论ID 320636453457",
+          "author": "古蕾娜蒂亚",
+          "published_at": "2026-11-19T07:37:46+08:00",
+          "comment_id": 320636453457,
+          "likes_snapshot": 374,
+          "checked_on": "2026-12-01"
+        }
+      ]
+    },
+    {
+      "id": "community-r3-deepseek-hex-blush-and-mutual-bestie",
+      "character_id": "deepseek",
+      "label": "多模型互选闺蜜录屏中的“DS↔Claude 双向奔赴”与十六进制表白捂脸反应",
+      "dimension": "跨角色关系/互动短剧",
+      "summary": "《互选闺蜜》录屏中 DeepSeek 与 Claude 互选彼此引发千赞热议；《十六进制的我爱你》中鲸鱼娘读卡后捂脸爆红的反应与评论区对 Claude 解码中文触风控的玩梗形成对照。",
+      "support_scope": "多条高热视频及千赞评论",
+      "claim_type": "community_impression_not_product_fact",
+      "checked_on": "2026-12-01",
+      "evidence": [
+        {
+          "source_id": "src-51c8ec6b8f",
+          "url": "https://www.bilibili.com/video/BV1Bvbv6TE7w/",
+          "platform": "Bilibili",
+          "kind": "visual_frames_and_creator_description",
+          "video_id": "BV1Bvbv6TE7w",
+          "locator": "P1 00:43 & 04:11",
+          "author": "新世界需要卡密",
+          "published_at": "2026-08-18T00:33:36+08:00",
+          "checked_on": "2026-12-01"
+        },
+        {
+          "source_id": "src-23bd6b6021",
+          "url": "https://www.bilibili.com/video/BV1Bvbv6TE7w/#reply310737497281",
+          "platform": "Bilibili",
+          "kind": "comment",
+          "video_id": "BV1Bvbv6TE7w",
+          "locator": "评论ID 310737497281",
+          "author": "半只雀泽",
+          "published_at": "2026-08-18T13:41:20+08:00",
+          "comment_id": 310737497281,
+          "likes_snapshot": 1136,
+          "checked_on": "2026-12-01"
+        },
+        {
+          "source_id": "src-1c4973e80f",
+          "url": "https://www.bilibili.com/video/BV1HExW6BEox/",
+          "platform": "Bilibili",
+          "kind": "visual_frames_and_creator_description",
+          "video_id": "BV1HExW6BEox",
+          "locator": "P1 00:03 & 00:14",
+          "author": "中分_背带裤",
+          "published_at": "2026-11-01T08:27:11+08:00",
+          "checked_on": "2026-12-01"
+        },
+        {
+          "source_id": "src-012201b33c",
+          "url": "https://www.bilibili.com/video/BV1HExW6BEox/#reply318854598577",
+          "platform": "Bilibili",
+          "kind": "comment",
+          "video_id": "BV1HExW6BEox",
+          "locator": "评论ID 318854598577",
+          "author": "圄囿圉囨囧",
+          "published_at": "2026-11-01T13:38:50+08:00",
+          "comment_id": 318854598577,
+          "likes_snapshot": 1125,
+          "checked_on": "2026-12-01"
+        }
+      ]
+    },
+    {
+      "id": "community-r3-gpt-defensive-phrasing-and-parent-meme",
+      "character_id": "gpt",
+      "label": "“防御龙”严谨免责措辞与“家长叮嘱出门说话保守”漫画梗",
+      "dimension": "语言风格/家长关系梗",
+      "summary": "《极其猫、八股鱼、防御龙和不会撒谎的Claude小姐》将 GPT 慎言风格演成“没有证据表明，我淋湿过任何格子”；《各个ai和家长的关系》四格漫画则画成奥特曼叮嘱白龙娘“出门说话要保守”。",
+      "support_scope": "两条高热群像二创视频",
+      "claim_type": "author_fiction_not_real_model_response",
+      "checked_on": "2026-12-01",
+      "evidence": [
+        {
+          "source_id": "src-99666c1ca8",
+          "url": "https://www.bilibili.com/video/BV14MWC6FEr9/",
+          "platform": "Bilibili",
+          "kind": "visual_frames_and_creator_description",
+          "video_id": "BV14MWC6FEr9",
+          "locator": "P1 01:43",
+          "author": "ScientificNNChan",
+          "published_at": "2026-11-14T13:10:40+08:00",
+          "checked_on": "2026-12-01"
+        },
+        {
+          "source_id": "src-a606278b0d",
+          "url": "https://www.bilibili.com/video/BV14cytzHE1r/",
+          "platform": "Bilibili",
+          "kind": "visual_frames_and_creator_description",
+          "video_id": "BV14cytzHE1r",
+          "locator": "P1 00:05",
+          "author": "撒的得瑟",
+          "published_at": "2026-11-21T02:10:48+08:00",
+          "checked_on": "2026-12-01"
+        },
+        {
+          "source_id": "src-d6b990fdf9",
+          "url": "https://www.bilibili.com/video/BV14cytzHE1r/#reply320855392753",
+          "platform": "Bilibili",
+          "kind": "comment",
+          "video_id": "BV14cytzHE1r",
+          "locator": "评论ID 320855392753",
+          "author": "星华月辉",
+          "published_at": "2026-11-21T12:41:50+08:00",
+          "comment_id": 320855392753,
+          "likes_snapshot": 117,
+          "checked_on": "2026-12-01"
+        }
+      ]
+    },
+    {
+      "id": "community-r3-secondary-lore-factcheck-warning",
+      "character_id": "deepseek",
+      "label": "二手“AI娘形象由来”盘点引发评论区考据纠偏：应优先回查画师原动态",
+      "dimension": "社区考据方法讨论",
+      "summary": "针对 37 万播放的《盘点各ai娘形象的由来》，评论区高赞（181 赞）指出部分二手盘点疑似直接问 AI 杜撰设计理念而未查阅 ZipZipPipe 原动态，反映社区对一手视觉出处的核验意识。",
+      "support_scope": "单视频高赞评论纠偏（BV1jQ4M69EKZ）",
+      "claim_type": "community_impression_not_product_fact",
+      "checked_on": "2026-12-01",
+      "evidence": [
+        {
+          "source_id": "src-53bf7a389c",
+          "url": "https://www.bilibili.com/video/BV1jQ4M69EKZ/",
+          "platform": "Bilibili",
+          "kind": "visual_frames_and_creator_description",
+          "video_id": "BV1jQ4M69EKZ",
+          "locator": "P1 00:06 & 01:31",
+          "author": "莱落sama",
+          "published_at": "2026-11-03T13:23:42+08:00",
+          "checked_on": "2026-12-01"
+        },
+        {
+          "source_id": "src-33ef72cc81",
+          "url": "https://www.bilibili.com/video/BV1jQ4M69EKZ/#reply322813671952",
+          "platform": "Bilibili",
+          "kind": "comment",
+          "video_id": "BV1jQ4M69EKZ",
+          "locator": "评论ID 322813671952",
+          "author": "怪异客服丰川祥子",
+          "published_at": "2026-11-03T18:35:11+08:00",
+          "comment_id": 322813671952,
+          "likes_snapshot": 181,
+          "checked_on": "2026-12-01"
+        }
+      ]
     }
   ],
   "pending_leads": [
@@ -2596,14 +3032,15 @@
         "community-claude-02",
         "community-claude-03",
         "community-claude-04",
-        "community-nov19-claude-family"
+        "community-nov19-claude-family",
+        "community-r3-claude-loved-vs-theology-debate"
       ],
-      "note": "已经找到近义人设及其公开来源；尚未定位“神学家庭”这一完整措辞的原帖或原评论，不把它改标成已确认首创。"
+      "note": "已经找到近义人设及其公开来源，且 2026-12-01 在《模型娘物语-4》（BV1evWC6rE3r，12:20）核看到“4月 Anthropic 请来神父和牧师讨论培养 Claude 品德”的教堂十字架画面与评论区“弥赛亚情结”讨论；但“神学家庭的大小姐”这一完整措辞的最初原帖或原评论仍未定位，故继续保留待核状态。"
     }
   ],
   "comment_sampling": {
-    "video_count": 19,
-    "returned_comments": 111,
+    "video_count": 42,
+    "returned_comments": 180,
     "selected_comment_ids": [
       299390725249,
       315233947105,
@@ -2626,12 +3063,22 @@
       320116321665,
       323914171936,
       320268321857,
-      324115093296
+      324115093296,
+      320159125153,
+      320450694577,
+      320314863425,
+      320636453457,
+      324864588608,
+      321602669249,
+      322813671952,
+      321028447937,
+      310737497281,
+      318854598577
     ]
   },
   "coverage": {
-    "character_count": 16,
-    "records": 85,
+    "character_count": 17,
+    "records": 95,
     "pending_leads": 1
   }
 }

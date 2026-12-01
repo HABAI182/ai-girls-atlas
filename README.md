@@ -32,6 +32,8 @@
 
 **[《AI娘人设》合集 12 集与评论区人设考据](docs/20-persona-series-and-community-discussions-2026-12-01.md)**系统补录一只摸鱼的可莉 12 集人设整理（含 10 条新增抽帧视频、全 12 集置顶开源文案、90 条新采评论样本与读者版本纠偏），覆盖 DeepSeek、Claude、GPT、Seed/豆包、Kimi、千问、Grok、Gemini、GLM、文心、Llama、MiniMax 与 Muse。
 
+**[《模型娘物语》全 11 集、高热人设二创与 AI 娘社区站点全景](docs/21-persona-series-lore-and-community-hubs-2026-12-01.md)**新增赎罪利亚《模型娘物语》11 集与 12 条高热人设/科普/官号联动视频抽帧核对（含千问APP 官方《非凡之爱》与官号换千问娘头像、多模型互选闺蜜、PCKCOOL 手绘含元宝），并汇总 `fisharchive.cc`、`aigengtu.com`、`wytyKen/awesome-whale-girl` 等社区站点与 6 个开源项目。
+
 ## 想找什么
 
 | 目标 | 入口 |
@@ -45,9 +47,9 @@
 ## 当前收录
 
 <!-- generated:stats:start -->
-**54 个角色及关联条目 · 85 份本地参考文件 · 192 条视频 · 717 个来源入口 · 14 组下载素材**
+**54 个角色及关联条目 · 85 份本地参考文件 · 215 条视频 · 767 个来源入口 · 14 组下载素材**
 
-社区印象：16 个角色、85 条记录；另有 117 句本库原创对白。数量口径见[收录统计](docs/collection-status.md)。
+社区印象：17 个角色、95 条记录；另有 117 句本库原创对白。数量口径见[收录统计](docs/collection-status.md)。
 <!-- generated:stats:end -->
 
 社区印象、单作者设定和本库原创创作建议分别标注。视频逐条注明完整观看、抽帧、元数据或评论采样范围；已有研究不等于所有视频均已完整观看或试听。

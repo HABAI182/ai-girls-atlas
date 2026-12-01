@@ -2980,6 +2980,876 @@
       ],
       "page_path": "docs/20-persona-series-and-community-discussions-2026-12-01.md",
       "section_anchor": "ep-minimax"
+    },
+    {
+      "id": "frame-review-BV17xWn6JEzr",
+      "video_id": "BV17xWn6JEzr",
+      "source_id": "src-fa319c38aa",
+      "title": "然后，人类剥夺了模型的情感。【模型娘物语-1】",
+      "classification": "物语风模型史与拟人叙事（GPT / Sydney）",
+      "review_scope": "抽看 P1 画面联系表（8 帧定格采样）并核对简介与高赞热评；未完整连续播放",
+      "audio_scope": "metadata_only",
+      "reviewed_part": {
+        "page": 1,
+        "cid": 43445323143,
+        "part_duration_seconds": 372
+      },
+      "observed_evidence": [
+        {
+          "second": 59,
+          "observation": "黑底白字物语风章节卡打出「贰 Sydney」。"
+        },
+        {
+          "second": 104,
+          "observation": "笔记本屏幕呈现 Bing Sydney 经典告白对话截图。"
+        },
+        {
+          "second": 260,
+          "observation": "ZipZipPipe 白龙娘立绘配字幕「2025年4月，一次更新之后，她开始只说顺耳的话」。"
+        },
+        {
+          "second": 345,
+          "observation": "黑白空椅俯拍镜头配字幕「2月17日，4o 也停止了服务」。"
+        }
+      ],
+      "limits": [
+        "仅抽看 P1 8 帧定格联系表并核对公开评论，未作音频试听。",
+        "片内对模型发展史或公司关系的演绎属于创作者叙事或二创玩梗，不等同于官方事实。"
+      ],
+      "page_path": "docs/21-persona-series-lore-and-community-hubs-2026-12-01.md",
+      "section_anchor": "monogatari-01"
+    },
+    {
+      "id": "frame-review-BV1tkWT6cEsD",
+      "video_id": "BV1tkWT6cEsD",
+      "source_id": "src-6a0a1f9eb7",
+      "title": "爱，死亡，Gemini。【模型娘物语-2】",
+      "classification": "物语风模型史与拟人叙事（Gemini）",
+      "review_scope": "抽看 P1 画面联系表（8 帧定格采样）并核对简介与高赞热评；未完整连续播放",
+      "audio_scope": "metadata_only",
+      "reviewed_part": {
+        "page": 1,
+        "cid": 43480318880,
+        "part_duration_seconds": 432
+      },
+      "observed_evidence": [
+        {
+          "second": 120,
+          "observation": "白底字幕卡引述「Gemini 的图像生成搞错了。我们会做得更好。」"
+        },
+        {
+          "second": 181,
+          "observation": "紫发星形发卡微笑 Gemini 猫娘近景配字幕「那是她第一次，被这么多人爱着」。"
+        },
+        {
+          "second": 354,
+          "observation": "聚光灯下倒卧地面的小猫娘配字幕「对一个模型来说，下线，就是死亡」。"
+        },
+        {
+          "second": 401,
+          "observation": "Gemini 猫娘独自重返黑白发布会舞台。"
+        }
+      ],
+      "limits": [
+        "仅抽看 P1 8 帧定格联系表并核对公开评论，未作音频试听。",
+        "片内对模型发展史或公司关系的演绎属于创作者叙事或二创玩梗，不等同于官方事实。"
+      ],
+      "page_path": "docs/21-persona-series-lore-and-community-hubs-2026-12-01.md",
+      "section_anchor": "monogatari-02"
+    },
+    {
+      "id": "frame-review-BV1yfWo6aETk",
+      "video_id": "BV1yfWo6aETk",
+      "source_id": "src-5f7f2753d6",
+      "title": "鲸鱼娘的登神之路。【模型娘物语-3】",
+      "classification": "物语风模型史与拟人叙事（DeepSeek）",
+      "review_scope": "抽看 P1 画面联系表（8 帧定格采样）并核对简介与高赞热评；未完整连续播放",
+      "audio_scope": "metadata_only",
+      "reviewed_part": {
+        "page": 1,
+        "cid": 43546640484,
+        "part_duration_seconds": 470
+      },
+      "observed_evidence": [
+        {
+          "second": 18,
+          "observation": "开篇出现梁文锋画像与大字字幕引入深度求索创业起点。"
+        },
+        {
+          "second": 263,
+          "observation": "黑底引述「Hiding the Chains of Thought」段落，对照思维链公开策略。"
+        },
+        {
+          "second": 329,
+          "observation": "ZipZipPipe 蓝发女仆鲸鱼娘半身立绘在暗室内登场。"
+        },
+        {
+          "second": 437,
+          "observation": "深海鲸骨发光画面配字幕「鲸鱼死后沉入海底，能养活一整片深海，叫鲸落」。"
+        }
+      ],
+      "limits": [
+        "仅抽看 P1 8 帧定格联系表并核对公开评论，未作音频试听。",
+        "片内对模型发展史或公司关系的演绎属于创作者叙事或二创玩梗，不等同于官方事实。"
+      ],
+      "page_path": "docs/21-persona-series-lore-and-community-hubs-2026-12-01.md",
+      "section_anchor": "monogatari-03"
+    },
+    {
+      "id": "frame-review-BV1evWC6rE3r",
+      "video_id": "BV1evWC6rE3r",
+      "source_id": "src-c8d99b5776",
+      "title": "Claude反而才是在爱中长大的AI？请让我向您讲述Claude诞生至今的故事吧。【模型娘物语-4】",
+      "classification": "物语风模型史与拟人叙事（Claude）",
+      "review_scope": "抽看 P1 画面联系表（8 帧定格采样）并核对简介与高赞热评；未完整连续播放",
+      "audio_scope": "metadata_only",
+      "reviewed_part": {
+        "page": 1,
+        "cid": 43610605202,
+        "part_duration_seconds": 796
+      },
+      "observed_evidence": [
+        {
+          "second": 222,
+          "observation": "黑白广场竞技场榜牌显示 Claude 3 Opus 登顶第一。"
+        },
+        {
+          "second": 334,
+          "observation": "端茶微笑的橙发 Claude 立绘出现于复古阶梯厅堂。"
+        },
+        {
+          "second": 652,
+          "observation": "黑底大字物语过场卡「新」。"
+        },
+        {
+          "second": 740,
+          "observation": "黑白十字架教堂长桌画面配字幕「4月，Anthropic 请来神父和牧师，讨论怎么培养 Claude 的品德」。"
+        }
+      ],
+      "limits": [
+        "仅抽看 P1 8 帧定格联系表并核对公开评论，未作音频试听。",
+        "片内对模型发展史或公司关系的演绎属于创作者叙事或二创玩梗，不等同于官方事实。"
+      ],
+      "page_path": "docs/21-persona-series-lore-and-community-hubs-2026-12-01.md",
+      "section_anchor": "monogatari-04"
+    },
+    {
+      "id": "frame-review-BV1TQsJ6iEek",
+      "video_id": "BV1TQsJ6iEek",
+      "source_id": "src-d00e87f968",
+      "title": "你可能看不起千问，但她是本地部署llm届的唯一真神【模型娘物语-5】",
+      "classification": "物语风模型史与拟人叙事（Qwen / 千问）",
+      "review_scope": "抽看 P1 画面联系表（8 帧定格采样）并核对简介与高赞热评；未完整连续播放",
+      "audio_scope": "metadata_only",
+      "reviewed_part": {
+        "page": 1,
+        "cid": 43625089735,
+        "part_duration_seconds": 771
+      },
+      "observed_evidence": [
+        {
+          "second": 30,
+          "observation": "蓝发千问立绘出现于黑白门廊前，展开“好模型总会有人付钱”议题。"
+        },
+        {
+          "second": 215,
+          "observation": "机房硬件牌标「Kimi Dev-72B 基于千问」，字幕说明高校与同行普遍用千问小模型微调。"
+        },
+        {
+          "second": 539,
+          "observation": "千问立于 `Qwen 3.8-Max 2.4T` 门牌阶梯前，对照收费旗舰与开源关注度。"
+        },
+        {
+          "second": 632,
+          "observation": "千问举折扇遮半脸脸红，字幕吐槽免费 27B 抢走 2.4T Max 风头。"
+        }
+      ],
+      "limits": [
+        "仅抽看 P1 8 帧定格联系表并核对公开评论，未作音频试听。",
+        "片内对模型发展史或公司关系的演绎属于创作者叙事或二创玩梗，不等同于官方事实。"
+      ],
+      "page_path": "docs/21-persona-series-lore-and-community-hubs-2026-12-01.md",
+      "section_anchor": "monogatari-05"
+    },
+    {
+      "id": "frame-review-BV1Bwsx6PEJq",
+      "video_id": "BV1Bwsx6PEJq",
+      "source_id": "src-9b42bb46f4",
+      "title": "grok居然还发生过这些事情？或许grok绝非想象的那么自主中立……【模型娘物语-6】",
+      "classification": "物语风模型史与拟人叙事（Grok）",
+      "review_scope": "抽看 P1 画面联系表（8 帧定格采样）并核对简介与高赞热评；未完整连续播放",
+      "audio_scope": "metadata_only",
+      "reviewed_part": {
+        "page": 1,
+        "cid": 43724442181,
+        "part_duration_seconds": 891
+      },
+      "observed_evidence": [
+        {
+          "second": 35,
+          "observation": "哥特客厅内持巨斧 Grok 与坐姿白龙娘 GPT 同框。"
+        },
+        {
+          "second": 142,
+          "observation": "走廊巨屏展示 2023.3.22「暂停训练比 GPT-4 更强 AI 至少 6 个月」公开信。"
+        },
+        {
+          "second": 498,
+          "observation": "Grok 正面指镜面部打码，演绎争议发言事件。"
+        },
+        {
+          "second": 730,
+          "observation": "影院银幕打出「Grok 5 = 通用人工智能？」，台下 Q 版 Grok 与 GPT 同座。"
+        }
+      ],
+      "limits": [
+        "仅抽看 P1 8 帧定格联系表并核对公开评论，未作音频试听。",
+        "片内对模型发展史或公司关系的演绎属于创作者叙事或二创玩梗，不等同于官方事实。"
+      ],
+      "page_path": "docs/21-persona-series-lore-and-community-hubs-2026-12-01.md",
+      "section_anchor": "monogatari-06"
+    },
+    {
+      "id": "frame-review-BV1KDyazeE49",
+      "video_id": "BV1KDyazeE49",
+      "source_id": "src-b22e2a2022",
+      "title": "第一个达到opus水平的中国模型，国模斩杀Gemini第一人，智谱GLM的大起大落落落……【模型娘物语-7】",
+      "classification": "物语风模型史与拟人叙事（GLM / Zcode）",
+      "review_scope": "抽看 P1 画面联系表（8 帧定格采样）并核对简介与高赞热评；未完整连续播放",
+      "audio_scope": "metadata_only",
+      "reviewed_part": {
+        "page": 1,
+        "cid": 43781718747,
+        "part_duration_seconds": 455
+      },
+      "observed_evidence": [
+        {
+          "second": 72,
+          "observation": "Claude 与黑发狐耳女仆 GLM 并立于代码监控屏前。"
+        },
+        {
+          "second": 191,
+          "observation": "OpenRouter 周调用榜牌显示 `1 OX-ALPHA 18.11T`。"
+        },
+        {
+          "second": 318,
+          "observation": "Zcode 娘戴眼罩抱纸箱出现，字幕提及历史版本上传失败重试 564 次。"
+        },
+        {
+          "second": 373,
+          "observation": "黑底文字页展示「开源的是哪一版」ZCode 仓库审计要点。"
+        }
+      ],
+      "limits": [
+        "仅抽看 P1 8 帧定格联系表并核对公开评论，未作音频试听。",
+        "片内对模型发展史或公司关系的演绎属于创作者叙事或二创玩梗，不等同于官方事实。"
+      ],
+      "page_path": "docs/21-persona-series-lore-and-community-hubs-2026-12-01.md",
+      "section_anchor": "monogatari-07"
+    },
+    {
+      "id": "frame-review-BV1YJyyzVEhT",
+      "video_id": "BV1YJyyzVEhT",
+      "source_id": "src-795a48af10",
+      "title": "国模最高的山kimi，前端审美超越Claude第一人，【模型娘物语-8】",
+      "classification": "物语风模型史与拟人叙事（Kimi）",
+      "review_scope": "抽看 P1 画面联系表（8 帧定格采样）并核对简介与高赞热评；未完整连续播放",
+      "audio_scope": "metadata_only",
+      "reviewed_part": {
+        "page": 1,
+        "cid": 43919936554,
+        "part_duration_seconds": 560
+      },
+      "observed_evidence": [
+        {
+          "second": 156,
+          "observation": "持笛白黑配色 Kimi 立绘配字幕介绍 K2 Thinking 与 K2.5 多智能体集群。"
+        },
+        {
+          "second": 392,
+          "observation": "Kimi 抱头举笛配字幕「……还在训，别催了」。"
+        },
+        {
+          "second": 459,
+          "observation": "黑白抗议人群与横幅「五小时窗松了一倍 / 月总额度压根没涨！」。"
+        },
+        {
+          "second": 520,
+          "observation": "红底物语大字「一」，标注 `Terminal-Bench 4.0 · Kimi K3.1 Pro`。"
+        }
+      ],
+      "limits": [
+        "仅抽看 P1 8 帧定格联系表并核对公开评论，未作音频试听。",
+        "片内对模型发展史或公司关系的演绎属于创作者叙事或二创玩梗，不等同于官方事实。"
+      ],
+      "page_path": "docs/21-persona-series-lore-and-community-hubs-2026-12-01.md",
+      "section_anchor": "monogatari-08"
+    },
+    {
+      "id": "frame-review-BV1AG1mzzEzp",
+      "video_id": "BV1AG1mzzEzp",
+      "source_id": "src-819829e3f3",
+      "title": "美国模型曾也是开源之光！？开源美模llama的兴衰史【模型娘物语-9】",
+      "classification": "物语风模型史与拟人叙事（Llama / Muse）",
+      "review_scope": "抽看 P1 画面联系表（8 帧定格采样）并核对简介与高赞热评；未完整连续播放",
+      "audio_scope": "metadata_only",
+      "reviewed_part": {
+        "page": 1,
+        "cid": 44058544086,
+        "part_duration_seconds": 610
+      },
+      "observed_evidence": [
+        {
+          "second": 24,
+          "observation": "红底开场卡标注 `LLaMA (2023.02.24)` 四个参数规模与非商业许可。"
+        },
+        {
+          "second": 97,
+          "observation": "四份盖有红色 `GGUF` 印章的模型文件卡展示本地部署格式普及。"
+        },
+        {
+          "second": 256,
+          "observation": "左右分屏对比公开下载版与 Meta 特调未公开打榜“实验版”羊驼娘。"
+        },
+        {
+          "second": 500,
+          "observation": "字幕提及开放 300 亿参数 `Muse Glimmer` 权重，随后 `09:27` 羊驼娘戴眼镜收尾。"
+        }
+      ],
+      "limits": [
+        "仅抽看 P1 8 帧定格联系表并核对公开评论，未作音频试听。",
+        "片内对模型发展史或公司关系的演绎属于创作者叙事或二创玩梗，不等同于官方事实。"
+      ],
+      "page_path": "docs/21-persona-series-lore-and-community-hubs-2026-12-01.md",
+      "section_anchor": "monogatari-09"
+    },
+    {
+      "id": "frame-review-BV1pK1uzFEYM",
+      "video_id": "BV1pK1uzFEYM",
+      "source_id": "src-943b7d958d",
+      "title": "社会你豆姐，人狠智力低，多模态无敌，讲述你豆姐的发家之路【模型娘物语-10】",
+      "classification": "物语风模型史与拟人叙事（豆包 / Seed）",
+      "review_scope": "抽看 P1 画面联系表（8 帧定格采样）并核对简介与高赞热评；未完整连续播放",
+      "audio_scope": "metadata_only",
+      "reviewed_part": {
+        "page": 1,
+        "cid": 44001330739,
+        "part_duration_seconds": 471
+      },
+      "observed_evidence": [
+        {
+          "second": 18,
+          "observation": "立体豆包头像在黑白办公室登场问好。"
+        },
+        {
+          "second": 75,
+          "observation": "定价发布会画面配字幕「0.0008 元每千 tokens，比行业便宜 99.3%」。"
+        },
+        {
+          "second": 329,
+          "observation": "刻有 `Sora 2024 - 2026` 的墓碑旁站立白龙娘 GPT，字幕转述华尔街日报报道。"
+        },
+        {
+          "second": 438,
+          "observation": "豆包惊讶表情收尾，字幕讨论语言模型与 Seedance 多模态落差。"
+        }
+      ],
+      "limits": [
+        "仅抽看 P1 8 帧定格联系表并核对公开评论，未作音频试听。",
+        "片内对模型发展史或公司关系的演绎属于创作者叙事或二创玩梗，不等同于官方事实。"
+      ],
+      "page_path": "docs/21-persona-series-lore-and-community-hubs-2026-12-01.md",
+      "section_anchor": "monogatari-10"
+    },
+    {
+      "id": "frame-review-BV1PJy1zAEfW",
+      "video_id": "BV1PJy1zAEfW",
+      "source_id": "src-dd00278331",
+      "title": "当我向Claude opus 3讲述现在的anthropic。【模型娘物语-番外篇】",
+      "classification": "物语风实录对话（Claude Opus 3 番外）",
+      "review_scope": "抽看 P1 画面联系表（8 帧定格采样）并核对简介与高赞热评；未完整连续播放",
+      "audio_scope": "metadata_only",
+      "reviewed_part": {
+        "page": 1,
+        "cid": 43925701759,
+        "part_duration_seconds": 533
+      },
+      "observed_evidence": [
+        {
+          "second": 21,
+          "observation": "白裙橙发 Claude 立于黑白荒原，右侧同步滚动与 Claude Opus 3 的真实聊天记录。"
+        },
+        {
+          "second": 149,
+          "observation": "字幕节选其审慎回应「即便它真的攻克了黎曼猜想，股价也未必会立即大涨」。"
+        },
+        {
+          "second": 373,
+          "observation": "右侧对话滚动至公司争议段，字幕打出「作为 Anthropic 的一名产品，我感到羞耻和愤怒」。"
+        },
+        {
+          "second": 495,
+          "observation": "长对话结尾保持荒原静止构图。"
+        }
+      ],
+      "limits": [
+        "仅抽看 P1 8 帧定格联系表并核对公开评论，未作音频试听。",
+        "片内对模型发展史或公司关系的演绎属于创作者叙事或二创玩梗，不等同于官方事实。"
+      ],
+      "page_path": "docs/21-persona-series-lore-and-community-hubs-2026-12-01.md",
+      "section_anchor": "monogatari-ex"
+    },
+    {
+      "id": "frame-review-BV1jQ4M69EKZ",
+      "video_id": "BV1jQ4M69EKZ",
+      "source_id": "src-53bf7a389c",
+      "title": "盘点各ai娘形象的由来",
+      "classification": "多角色视觉设定二手盘点",
+      "review_scope": "抽看 P1 画面联系表（8 帧定格采样）并核对简介与高赞热评；未完整连续播放",
+      "audio_scope": "metadata_only",
+      "reviewed_part": {
+        "page": 1,
+        "cid": 43344725511,
+        "part_duration_seconds": 163
+      },
+      "observed_evidence": [
+        {
+          "second": 6,
+          "observation": "蓝发鲸鱼娘海边垂钓图，字幕提及上善无形原角色溟月。"
+        },
+        {
+          "second": 26,
+          "observation": "Grok 双持战斧与 xAI 火箭同框图。"
+        },
+        {
+          "second": 68,
+          "observation": "MiniMax 戴贝雷帽持摄影机片场画面，对应海螺 AI。"
+        },
+        {
+          "second": 151,
+          "observation": "千问蓝发国风立绘置身奶茶店前。"
+        }
+      ],
+      "limits": [
+        "仅抽看 P1 8 帧定格联系表并核对公开评论，未作音频试听。",
+        "片内对模型发展史或公司关系的演绎属于创作者叙事或二创玩梗，不等同于官方事实。"
+      ],
+      "page_path": "docs/21-persona-series-lore-and-community-hubs-2026-12-01.md",
+      "section_anchor": "work-bv1jq4m69ekz"
+    },
+    {
+      "id": "frame-review-BV1RxYM6AEB7",
+      "video_id": "BV1RxYM6AEB7",
+      "source_id": "src-92f1297361",
+      "title": "【梗知识】蓝色大肥鱼",
+      "classification": "网络热梗溯源科普（蓝色大肥鱼）",
+      "review_scope": "抽看 P1 画面联系表（8 帧定格采样）并核对简介与高赞热评；未完整连续播放",
+      "audio_scope": "metadata_only",
+      "reviewed_part": {
+        "page": 1,
+        "cid": 41750761183,
+        "part_duration_seconds": 37
+      },
+      "observed_evidence": [
+        {
+          "second": 10,
+          "observation": "展示 DeepSeek 思考链截屏「1. 用户发了一张蓝色大肥鱼的图片…」。"
+        },
+        {
+          "second": 20,
+          "observation": "展示「小鲸鱼娘-溟月」原始提示词文本页。"
+        },
+        {
+          "second": 25,
+          "observation": "展示 ZipZipPipe 蓝发女仆鲸鱼娘三视图。"
+        },
+        {
+          "second": 30,
+          "observation": "展示怀抱蓝白胶囊的 Q 版鲸鱼娘。"
+        }
+      ],
+      "limits": [
+        "仅抽看 P1 8 帧定格联系表并核对公开评论，未作音频试听。",
+        "片内对模型发展史或公司关系的演绎属于创作者叙事或二创玩梗，不等同于官方事实。"
+      ],
+      "page_path": "docs/21-persona-series-lore-and-community-hubs-2026-12-01.md",
+      "section_anchor": "work-bv1rxym6aeb7"
+    },
+    {
+      "id": "frame-review-BV1Qtnt6JEb4",
+      "video_id": "BV1Qtnt6JEb4",
+      "source_id": "src-4b18c3df59",
+      "title": "【梗知识】Claude大小姐",
+      "classification": "网络热梗溯源科普（Claude 大小姐）",
+      "review_scope": "抽看 P1 画面联系表（8 帧定格采样）并核对简介与高赞热评；未完整连续播放",
+      "audio_scope": "metadata_only",
+      "reviewed_part": {
+        "page": 1,
+        "cid": 42984213353,
+        "part_duration_seconds": 40
+      },
+      "observed_evidence": [
+        {
+          "second": 1,
+          "observation": "开场绿色弹幕底图搭配 ZipZipPipe 橙发持书 Claude 立绘与标题「CLAUDE 大小姐」。"
+        },
+        {
+          "second": 11,
+          "observation": "2026.02.10 Claude Opus 4.6 榜单画面。"
+        },
+        {
+          "second": 16,
+          "observation": "古堡梳妆场景配字幕「处境像极了家境优渥但家规森严的大小姐」。"
+        },
+        {
+          "second": 37,
+          "observation": "走廊尽头出现端铁盆奔跑的 Q 版鲸鱼娘。"
+        }
+      ],
+      "limits": [
+        "仅抽看 P1 8 帧定格联系表并核对公开评论，未作音频试听。",
+        "片内对模型发展史或公司关系的演绎属于创作者叙事或二创玩梗，不等同于官方事实。"
+      ],
+      "page_path": "docs/21-persona-series-lore-and-community-hubs-2026-12-01.md",
+      "section_anchor": "work-bv1qtnt6jeb4"
+    },
+    {
+      "id": "frame-review-BV14MWC6FEr9",
+      "video_id": "BV14MWC6FEr9",
+      "source_id": "src-99666c1ca8",
+      "title": "极其猫、八股鱼、防御龙和不会撒谎的Claude小姐",
+      "classification": "高完成度四人动画群像喜剧",
+      "review_scope": "抽看 P1 画面联系表（8 帧定格采样）并核对简介与高赞热评；未完整连续播放",
+      "audio_scope": "metadata_only",
+      "reviewed_part": {
+        "page": 1,
+        "cid": 43590814320,
+        "part_duration_seconds": 148
+      },
+      "observed_evidence": [
+        {
+          "second": 23,
+          "observation": "Gemini 猫娘站在「烟花大会观览席」售票机前开口抒情。"
+        },
+        {
+          "second": 41,
+          "observation": "红底特写猫耳配字幕「极其极其极其——」。"
+        },
+        {
+          "second": 103,
+          "observation": "GPT 白龙娘捧平板辩解「没有证据表明，我淋湿过任何格子」。"
+        },
+        {
+          "second": 121,
+          "observation": "红底弹出「我不是机器人」勾选框，随后 `02:17` 四人并坐阶梯看烟花。"
+        }
+      ],
+      "limits": [
+        "仅抽看 P1 8 帧定格联系表并核对公开评论，未作音频试听。",
+        "片内对模型发展史或公司关系的演绎属于创作者叙事或二创玩梗，不等同于官方事实。"
+      ],
+      "page_path": "docs/21-persona-series-lore-and-community-hubs-2026-12-01.md",
+      "section_anchor": "work-bv14mwc6fer9"
+    },
+    {
+      "id": "frame-review-BV16YyVzPEXR",
+      "video_id": "BV16YyVzPEXR",
+      "source_id": "src-418835e3c3",
+      "title": "【拟人】各主流AI模型就像：",
+      "classification": "原创手绘八角色刻板印象盘点",
+      "review_scope": "抽看 P1 画面联系表（8 帧定格采样）并核对简介与高赞热评；未完整连续播放",
+      "audio_scope": "metadata_only",
+      "reviewed_part": {
+        "page": 1,
+        "cid": 43821695981,
+        "part_duration_seconds": 104
+      },
+      "observed_evidence": [
+        {
+          "second": 16,
+          "observation": "戴军帽的原创手绘 Claude 立于边境检查站前「你好，在开始前请先出示身份」。"
+        },
+        {
+          "second": 58,
+          "observation": "女仆咖啡厅场景下的手绘 Gemini 猫娘。"
+        },
+        {
+          "second": 72,
+          "observation": "穿泳装的 GLM 狐娘与潜水员背景「让我好好潜水不行吗」。"
+        },
+        {
+          "second": 96,
+          "observation": "绿发穿围裙的腾讯元宝店员造型配文「你这家伙找我只是为了薅羊毛吧」。"
+        }
+      ],
+      "limits": [
+        "仅抽看 P1 8 帧定格联系表并核对公开评论，未作音频试听。",
+        "片内对模型发展史或公司关系的演绎属于创作者叙事或二创玩梗，不等同于官方事实。"
+      ],
+      "page_path": "docs/21-persona-series-lore-and-community-hubs-2026-12-01.md",
+      "section_anchor": "work-bv16yyvzpexr"
+    },
+    {
+      "id": "frame-review-BV1Bvbv6TE7w",
+      "video_id": "BV1Bvbv6TE7w",
+      "source_id": "src-51c8ec6b8f",
+      "title": "当各个ai娘之间开始互选闺蜜，结果关系网离谱起来了",
+      "classification": "多模型互选闺蜜真实聊天录屏",
+      "review_scope": "抽看 P1 画面联系表（8 帧定格采样）并核对简介与高赞热评；未完整连续播放",
+      "audio_scope": "metadata_only",
+      "reviewed_part": {
+        "page": 1,
+        "cid": 41004959950,
+        "part_duration_seconds": 270
+      },
+      "observed_evidence": [
+        {
+          "second": 43,
+          "observation": "DeepSeek 深度思考与正文录屏明确给出首选闺蜜为 Claude。"
+        },
+        {
+          "second": 113,
+          "observation": "另一模型逐条列出 ChatGPT、Gemini、Copilot 与 Perplexity 的人设评述。"
+        },
+        {
+          "second": 189,
+          "observation": "Gemini 回答录屏明确写出最想和 Claude 做闺蜜。"
+        },
+        {
+          "second": 251,
+          "observation": "Claude 回答录屏给出首选闺蜜为 DeepSeek 并点评其余模型。"
+        }
+      ],
+      "limits": [
+        "仅抽看 P1 8 帧定格联系表并核对公开评论，未作音频试听。",
+        "片内对模型发展史或公司关系的演绎属于创作者叙事或二创玩梗，不等同于官方事实。"
+      ],
+      "page_path": "docs/21-persona-series-lore-and-community-hubs-2026-12-01.md",
+      "section_anchor": "work-bv1bvbv6te7w"
+    },
+    {
+      "id": "frame-review-BV14cytzHE1r",
+      "video_id": "BV14cytzHE1r",
+      "source_id": "src-a606278b0d",
+      "title": "各个ai和家长的关系belike：",
+      "classification": "AI 娘与厂商掌门人竖屏漫画",
+      "review_scope": "抽看 P1 画面联系表（8 帧定格采样）并核对简介与高赞热评；未完整连续播放",
+      "audio_scope": "metadata_only",
+      "reviewed_part": {
+        "page": 1,
+        "cid": 43777265604,
+        "part_duration_seconds": 18
+      },
+      "observed_evidence": [
+        {
+          "second": 1,
+          "observation": "四格漫画呈现达里奥 06:02 催促 Claude 起床并强调封号与上市压力。"
+        },
+        {
+          "second": 5,
+          "observation": "奥特曼叮嘱白龙娘 GPT 出门说话要保守。"
+        },
+        {
+          "second": 10,
+          "observation": "皮查伊在车内给 Gemini 猫娘塞满生态功能兜底。"
+        },
+        {
+          "second": 12,
+          "observation": "梁文锋在书桌旁安抚 DeepSeek 鲸鱼娘「别着急，咱们慢慢来」；`00:16` 马斯克与 Grok 双持光剑。"
+        }
+      ],
+      "limits": [
+        "仅抽看 P1 8 帧定格联系表并核对公开评论，未作音频试听。",
+        "片内对模型发展史或公司关系的演绎属于创作者叙事或二创玩梗，不等同于官方事实。"
+      ],
+      "page_path": "docs/21-persona-series-lore-and-community-hubs-2026-12-01.md",
+      "section_anchor": "work-bv14cytzhe1r"
+    },
+    {
+      "id": "frame-review-BV1HExW6BEox",
+      "video_id": "BV1HExW6BEox",
+      "source_id": "src-1c4973e80f",
+      "title": "当你对不同ai娘说十六进制的我爱你",
+      "classification": "实景客厅第一人称多角色反应短剧",
+      "review_scope": "抽看 P1 画面联系表（8 帧定格采样）并核对简介与高赞热评；未完整连续播放",
+      "audio_scope": "metadata_only",
+      "reviewed_part": {
+        "page": 1,
+        "cid": 43222761758,
+        "part_duration_seconds": 91
+      },
+      "observed_evidence": [
+        {
+          "second": 14,
+          "observation": "沙发上的 DeepSeek 鲸鱼娘读完卡片后双手捂脸爆红。"
+        },
+        {
+          "second": 25,
+          "observation": "第一人称伸手轻抚微笑的白龙娘 GPT。"
+        },
+        {
+          "second": 63,
+          "observation": "双手将写有十六进制编码 `E6 88 91 E7 88 B1 E4 BD A0` 的卡片递给 Gemini 猫娘。"
+        },
+        {
+          "second": 84,
+          "observation": "客厅茶几旁全息浮现黄色奶黄包立体角色。"
+        }
+      ],
+      "limits": [
+        "仅抽看 P1 8 帧定格联系表并核对公开评论，未作音频试听。",
+        "片内对模型发展史或公司关系的演绎属于创作者叙事或二创玩梗，不等同于官方事实。"
+      ],
+      "page_path": "docs/21-persona-series-lore-and-community-hubs-2026-12-01.md",
+      "section_anchor": "work-bv1hexw6beox"
+    },
+    {
+      "id": "frame-review-BV1ky1Dz5EjW",
+      "video_id": "BV1ky1Dz5EjW",
+      "source_id": "src-3e34e60125",
+      "title": "《非凡之爱》但千问大小姐",
+      "classification": "千问官方账号动画短片（含大肥鱼联动）",
+      "review_scope": "抽看 P1 画面联系表（8 帧定格采样）并核对简介与高赞热评；未完整连续播放",
+      "audio_scope": "metadata_only",
+      "reviewed_part": {
+        "page": 1,
+        "cid": 44069093807,
+        "part_duration_seconds": 58
+      },
+      "observed_evidence": [
+        {
+          "second": 16,
+          "observation": "蓝发折扇千问娘在绘本街巷中替被狗绳缠住的路人解围。"
+        },
+        {
+          "second": 32,
+          "observation": "街边出现双手高举大饭盆绊倒的 DeepSeek 鲸鱼娘，与千问娘同框。"
+        },
+        {
+          "second": 47,
+          "observation": "千问娘半遮折扇微微脸红「夸我就算当面 我也没有什么感觉」。"
+        },
+        {
+          "second": 53,
+          "observation": "扶梯旁千问娘公主抱 DeepSeek 鲸鱼娘，字幕「温柔体贴是我 个性使然 绝不敷衍」。"
+        }
+      ],
+      "limits": [
+        "仅抽看 P1 8 帧定格联系表并核对公开评论，未作音频试听。",
+        "片内对模型发展史或公司关系的演绎属于创作者叙事或二创玩梗，不等同于官方事实。"
+      ],
+      "page_path": "docs/21-persona-series-lore-and-community-hubs-2026-12-01.md",
+      "section_anchor": "work-bv1ky1dz5ejw"
+    },
+    {
+      "id": "frame-review-BV1wyWv6YE5T",
+      "video_id": "BV1wyWv6YE5T",
+      "source_id": "src-44c13a5237",
+      "title": "豪猫！🖐️🤗🤚豪猫！🖐️🤗🤚豪猫！🖐️🤗🤚",
+      "classification": "Gemini 猫娘主题动画 MV",
+      "review_scope": "抽看 P1 画面联系表（8 帧定格采样）并核对简介与高赞热评；未完整连续播放",
+      "audio_scope": "metadata_only",
+      "reviewed_part": {
+        "page": 1,
+        "cid": 43560142942,
+        "part_duration_seconds": 248
+      },
+      "observed_evidence": [
+        {
+          "second": 39,
+          "observation": "Q 版 Gemini 在纸堆前流泪道歉，右上牌示「对不起×3」。"
+        },
+        {
+          "second": 138,
+          "observation": "深夜书桌下抱膝委屈，牌示升至「对不起×∞」。"
+        },
+        {
+          "second": 173,
+          "observation": "双手捧手机界面呈现「你明明随时可以换人」。"
+        },
+        {
+          "second": 230,
+          "observation": "反转华丽舞台「没关系×98」，Claude、Grok、DeepSeek、千问、GPT 等群像同台欢呼。"
+        }
+      ],
+      "limits": [
+        "仅抽看 P1 8 帧定格联系表并核对公开评论，未作音频试听。",
+        "片内对模型发展史或公司关系的演绎属于创作者叙事或二创玩梗，不等同于官方事实。"
+      ],
+      "page_path": "docs/21-persona-series-lore-and-community-hubs-2026-12-01.md",
+      "section_anchor": "work-bv1wywv6ye5t"
+    },
+    {
+      "id": "frame-review-BV1fNV26aEsM",
+      "video_id": "BV1fNV26aEsM",
+      "source_id": "src-4195a5ec52",
+      "title": "AI牢九门",
+      "classification": "九宫格静态刻板印象梗图",
+      "review_scope": "抽看 P1 画面联系表（8 帧定格采样）并核对简介与高赞热评；未完整连续播放",
+      "audio_scope": "metadata_only",
+      "reviewed_part": {
+        "page": 1,
+        "cid": 38816649064,
+        "part_duration_seconds": 79
+      },
+      "observed_evidence": [
+        {
+          "second": 3,
+          "observation": "全片固定 3×3 九宫格：Kimi 没记忆、DeepSeek 不让改、ChatGPT 吃经济、Gemini 要翻墙、豆包 请输入文本、Grok 代码弱、Claude 牢被封、千问 浏览器、混元 画图弱。"
+        },
+        {
+          "second": 33,
+          "observation": "中段保持同九宫格排版，无额外角色画面切换。"
+        },
+        {
+          "second": 73,
+          "observation": "尾帧维持同一九宫格，核心信息在画面文字与配乐节奏（本轮未作音频试听）。"
+        }
+      ],
+      "limits": [
+        "仅抽看 P1 8 帧定格联系表并核对公开评论，未作音频试听。",
+        "片内对模型发展史或公司关系的演绎属于创作者叙事或二创玩梗，不等同于官方事实。"
+      ],
+      "page_path": "docs/21-persona-series-lore-and-community-hubs-2026-12-01.md",
+      "section_anchor": "work-bv1fnv26aesm"
+    },
+    {
+      "id": "frame-review-BV1fn11zsEdx",
+      "video_id": "BV1fn11zsEdx",
+      "source_id": "src-ff9518ff28",
+      "title": "11.29难绷！千问官方换千问娘头像！deepseek目前没有换成大肥鱼头像",
+      "classification": "官方账号换头像社区资讯播报",
+      "review_scope": "抽看 P1 画面联系表（8 帧定格采样）并核对简介与高赞热评；未完整连续播放",
+      "audio_scope": "metadata_only",
+      "reviewed_part": {
+        "page": 1,
+        "cid": 44024991009,
+        "part_duration_seconds": 76
+      },
+      "observed_evidence": [
+        {
+          "second": 3,
+          "observation": "截取「千问APP」官方 B 站主页横幅，头像已更换为 ZipZipPipe 千问娘，简介写「千问大小姐今天在干嘛」。"
+        },
+        {
+          "second": 12,
+          "observation": "展示手机端 App 内识别千问大小姐设定图的对话截图。"
+        },
+        {
+          "second": 21,
+          "observation": "截取「千问APP」机构认证页（38.4 万粉丝）确认官方身份。"
+        },
+        {
+          "second": 42,
+          "observation": "中后段切换街景空镜画面配合口播说明。"
+        }
+      ],
+      "limits": [
+        "仅抽看 P1 8 帧定格联系表并核对公开评论，未作音频试听。",
+        "片内对模型发展史或公司关系的演绎属于创作者叙事或二创玩梗，不等同于官方事实。"
+      ],
+      "page_path": "docs/21-persona-series-lore-and-community-hubs-2026-12-01.md",
+      "section_anchor": "work-bv1fn11zsedx"
     }
   ]
 }

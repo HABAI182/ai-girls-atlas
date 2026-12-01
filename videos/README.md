@@ -8,6 +8,8 @@
 
 [11 月新增的其他角色作品](../docs/15-ai-news-2026-11-19.md#community-works)涵盖 MiniMax、千问、Kimi、MiMo、文心、Llama 与 Copilot。
 
+[12 月 1 日扩展：《模型娘物语》全 11 集、12 条高热人设/科普/官号联动二创与社区合集索引](../docs/21-persona-series-lore-and-community-hubs-2026-12-01.md)覆盖赎罪利亚、千问APP 官方《非凡之爱》、ScientificNNChan、PCKCOOL、小伙伴Ko、梗的知识、新世界需要卡密等 23 条抽帧核对作品。
+
 [12 月 1 日续更：《AI娘人设》合集 12 集整理与评论区考据](../docs/20-persona-series-and-community-discussions-2026-12-01.md)补齐一只摸鱼的可莉 10 条未收录分集抽帧与全 12 集置顶开源文案及评论区纠偏。
 
 [12 月 1 日续更：千问官方《千问GO》与 12 条跨角色二创](../docs/19-official-adoption-works-voices-and-news-2026-12-01.md#community-works)含官方联动 MV、改词翻唱、相声配音、AI 肉鸽解说、开源 Kimi 桌宠与 Clipstral 娘化。
@@ -31,7 +33,7 @@
 
 
 <!-- generated:video-stats:start -->
-当前 **192 条视频记录**：92 条进入现有主品类索引，另 100 条为社区印象或近期作品发现入口，尚未归入画面品类；**36 篇抽帧案例**覆盖 20 个内容品类。其中 34 篇是 AI 娘作品、2 篇是关联制作方法参考。观察范围以每条记录为准。
+当前 **215 条视频记录**：92 条进入现有主品类索引，另 123 条为社区印象或近期作品发现入口，尚未归入画面品类；**36 篇抽帧案例**覆盖 20 个内容品类。其中 34 篇是 AI 娘作品、2 篇是关联制作方法参考。观察范围以每条记录为准。
 <!-- generated:video-stats:end -->
 
 [按视觉风格比较](styles.md) · [素材与工作流入口](materials.md) · [作者与系列](authors.md) · [全部视频CSV](all-videos.csv) · [结构化案例JSON](../data/video-studies.json)

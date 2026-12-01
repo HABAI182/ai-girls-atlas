@@ -85,7 +85,14 @@
         "src-3a11ae476a",
         "src-bae38c7b2f",
         "src-58e9b2d005",
-        "src-e1f4f9f929"
+        "src-e1f4f9f929",
+        "src-cd2f3fbfd9",
+        "src-5f7f2753d6",
+        "src-92f1297361",
+        "src-51c8ec6b8f",
+        "src-1c4973e80f",
+        "src-fdadf39993",
+        "src-3115a28514"
       ],
       "local_asset_ids": [
         "zipzippipe-pixiv-148186519-p00",
@@ -210,7 +217,11 @@
         "src-8ad60f77f3",
         "src-3a11ae476a",
         "src-ce9a139808",
-        "src-c0379d88a3"
+        "src-c0379d88a3",
+        "src-cd2f3fbfd9",
+        "src-fa319c38aa",
+        "src-99666c1ca8",
+        "src-a606278b0d"
       ],
       "local_asset_ids": [
         "zipzippipe-pixiv-148186519-p03",
@@ -304,7 +315,12 @@
         "src-3a11ae476a",
         "src-9227568262",
         "src-d3d3bbde75",
-        "src-8bd4dff227"
+        "src-8bd4dff227",
+        "src-cd2f3fbfd9",
+        "src-c8d99b5776",
+        "src-dd00278331",
+        "src-4b18c3df59",
+        "src-51c8ec6b8f"
       ],
       "local_asset_ids": [
         "zipzippipe-pixiv-148186519-p02",
@@ -390,7 +406,12 @@
         "src-9daf6aa6ed",
         "src-b220049fc1",
         "src-c8b47e6d0b",
-        "src-30c7d59370"
+        "src-30c7d59370",
+        "src-cd2f3fbfd9",
+        "src-6a0a1f9eb7",
+        "src-99666c1ca8",
+        "src-44c13a5237",
+        "src-d2ab4ec89e"
       ],
       "local_asset_ids": [
         "zipzippipe-pixiv-148186519-p04",
@@ -465,7 +486,10 @@
         "src-4ca871cef5",
         "src-3a11ae476a",
         "src-80449526fb",
-        "src-b35c8eb2aa"
+        "src-b35c8eb2aa",
+        "src-cd2f3fbfd9",
+        "src-9b42bb46f4",
+        "src-a606278b0d"
       ],
       "local_asset_ids": [
         "zipzippipe-pixiv-148186519-p07",
@@ -543,7 +567,10 @@
         "src-3a11ae476a",
         "src-10b724f79a",
         "src-432a73b63c",
-        "src-26101427e4"
+        "src-26101427e4",
+        "src-cd2f3fbfd9",
+        "src-795a48af10",
+        "src-4195a5ec52"
       ],
       "local_asset_ids": [
         "zipzippipe-pixiv-148186519-p05",
@@ -620,7 +647,10 @@
         "src-3a11ae476a",
         "src-d8c6561609",
         "src-b55e309e29",
-        "src-b5a3da9552"
+        "src-b5a3da9552",
+        "src-cd2f3fbfd9",
+        "src-b22e2a2022",
+        "src-418835e3c3"
       ],
       "local_asset_ids": [
         "zipzippipe-pixiv-148186519-p06",
@@ -705,7 +735,11 @@
         "src-3a11ae476a",
         "src-5da189df38",
         "src-ee38048ea7",
-        "src-b99cec175f"
+        "src-b99cec175f",
+        "src-cd2f3fbfd9",
+        "src-d00e87f968",
+        "src-3e34e60125",
+        "src-ff9518ff28"
       ],
       "local_asset_ids": [
         "zipzippipe-pixiv-148186519-p12",
@@ -772,7 +806,9 @@
         "src-3a11ae476a",
         "src-33ae9eee60",
         "src-1b9000d75a",
-        "src-45b9107b0d"
+        "src-45b9107b0d",
+        "src-cd2f3fbfd9",
+        "src-943b7d958d"
       ],
       "local_asset_ids": [
         "zipzippipe-pixiv-148186519-p10-seed"
@@ -896,7 +932,9 @@
         "src-3a11ae476a",
         "src-98d8309a58",
         "src-670f12b8d2",
-        "src-fcc5ea129e"
+        "src-fcc5ea129e",
+        "src-cd2f3fbfd9",
+        "src-819829e3f3"
       ],
       "local_asset_ids": [
         "school-op-llama",
@@ -1140,7 +1178,8 @@
         "src-510ddcd4fd",
         "src-364859f834",
         "src-134551c8f4",
-        "src-db9b88b5f5"
+        "src-db9b88b5f5",
+        "src-4195a5ec52"
       ],
       "local_asset_ids": [
         "school-op-hunyuan",
@@ -1244,7 +1283,8 @@
       "identity_rules": "在重点视频与档案站均找到线索；名字、所属品牌和具体作者应分别核验，不凭GLM相似元素推断。",
       "creative_options_original": "可用卷图或工具包作为姿势参考，但精确服装和作者仍以原帖为准。",
       "sources": [
-        "src-de2cb99e15"
+        "src-de2cb99e15",
+        "src-b22e2a2022"
       ],
       "local_asset_ids": [],
       "not_claimed": [
@@ -1502,7 +1542,10 @@
         "src-3a11ae476a",
         "src-33ae9eee60",
         "src-b7c71122fe",
-        "src-520e36b5d2"
+        "src-520e36b5d2",
+        "src-cd2f3fbfd9",
+        "src-943b7d958d",
+        "src-418835e3c3"
       ],
       "local_asset_ids": [
         "school-op-doubao"
@@ -1733,7 +1776,8 @@
         "src-e04709ae31",
         "src-6223692f2e",
         "src-6ed7b5b440",
-        "src-6dc4fc7e4b"
+        "src-6dc4fc7e4b",
+        "src-418835e3c3"
       ],
       "local_asset_ids": [],
       "not_claimed": [

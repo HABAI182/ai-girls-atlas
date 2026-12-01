@@ -5736,6 +5736,406 @@
       "checked_on": "2026-12-01",
       "evidence_level": "direct_public_comment_api",
       "note": "《AI娘人设讨论之MiniMax》置顶楼中楼开源文案：黑科技全息海螺与随时抓拍姐妹日常。"
+    },
+    {
+      "id": "src-cd2f3fbfd9",
+      "url": "https://space.bilibili.com/3744974940147600/lists/9540675?type=season",
+      "title": "赎罪利亚：合集·模型娘物语（截至 2026-12-01 共 11 集）",
+      "checked_on": "2026-12-01",
+      "evidence_level": "direct_page_and_api_snapshot",
+      "note": "以物语系画面结合 AI 娘立绘讲述 GPT、Gemini、DeepSeek、Claude、千问、Grok、GLM、Kimi、Llama、豆包编年史与人设的 11 集系列合集。"
+    },
+    {
+      "id": "src-6e0565049a",
+      "url": "https://space.bilibili.com/177482621/lists/9200669?type=season",
+      "title": "ScientificNNChan：合集·大肥鱼实在太多了！",
+      "checked_on": "2026-12-01",
+      "evidence_level": "direct_page_and_api_snapshot",
+      "note": "包含《极其猫、八股鱼、防御龙和不会撒谎的Claude小姐》等高质量 AI 娘群像动画作品。"
+    },
+    {
+      "id": "src-d2ab4ec89e",
+      "url": "https://space.bilibili.com/105330745/lists/9328321?type=season",
+      "title": "小伙伴Ko：合集·AI娘·音乐社MV",
+      "checked_on": "2026-12-01",
+      "evidence_level": "direct_page_and_api_snapshot",
+      "note": "包含《豪猫！》等 Gemini/千问 AI 娘音乐动画 MV 合集。"
+    },
+    {
+      "id": "src-702d0c0648",
+      "url": "https://space.bilibili.com/3706939525564443/lists/8977911?type=season",
+      "title": "中分_背带裤：合集·蓝色大肥鱼",
+      "checked_on": "2026-12-01",
+      "evidence_level": "direct_page_and_api_snapshot",
+      "note": "包含《当你对不同ai娘说十六进制的我爱你》等现实视角 AI 娘互动短剧合集。"
+    },
+    {
+      "id": "src-fdadf39993",
+      "url": "https://fisharchive.cc/",
+      "title": "蓝色大肥鱼档案馆（fisharchive.cc）",
+      "checked_on": "2026-12-01",
+      "evidence_level": "direct_http_200_page_check",
+      "note": "鲸鱼娘 DeepSeek 非官方同人档案馆，收拢社区共创表情、8 位 AI 拟人立绘参考、「肥鱼万事屋」DSH 养鱼教程与同人跑酷游戏。"
+    },
+    {
+      "id": "src-3115a28514",
+      "url": "https://github.com/wytyKen/awesome-whale-girl",
+      "title": "GitHub 仓库：wytyKen/awesome-whale-girl",
+      "checked_on": "2026-12-01",
+      "evidence_level": "direct_github_api_and_commit_sha",
+      "note": "固定提交 5b08b67710，许可 CC0-1.0，Star 19：🐋 鲸鱼娘（DeepSeek娘 / 蓝色大肥鱼）的人设、素材、记忆、社交互动与数字生活资源精选。"
+    },
+    {
+      "id": "src-d127102f63",
+      "url": "https://github.com/wzc520pyfm/gen-ai-pose-image",
+      "title": "GitHub 仓库：wzc520pyfm/gen-ai-pose-image",
+      "checked_on": "2026-12-01",
+      "evidence_level": "direct_github_api_and_commit_sha",
+      "note": "固定提交 7722309a13，许可 NOASSERTION，Star 1060：澜姿：从姿势线稿和衣装集给社区鲸鱼娘大肥鱼模特出图，调整姿势加变装，也可装进 DeepSeek Harness。Lanpose generates images of the community whale-girl Dafeiyu fro"
+    },
+    {
+      "id": "src-ffc9b1b8f2",
+      "url": "https://github.com/QCYTSN/dsh-dafeiyu",
+      "title": "GitHub 仓库：QCYTSN/dsh-dafeiyu",
+      "checked_on": "2026-12-01",
+      "evidence_level": "direct_github_api_and_commit_sha",
+      "note": "固定提交 084323845a，许可 MIT，Star 636：Desktop-native BigFish companion for DeepSeek Harness — real Agent status, always on top on Windows."
+    },
+    {
+      "id": "src-66c540c110",
+      "url": "https://github.com/Bai-Cute/big-blue-fish-desktop-pet",
+      "title": "GitHub 仓库：Bai-Cute/big-blue-fish-desktop-pet",
+      "checked_on": "2026-12-01",
+      "evidence_level": "direct_github_api_and_commit_sha",
+      "note": "固定提交 158f6fa9bd，许可 Apache-2.0，Star 413：蓝色大肥鱼 Windows AI 桌宠，内置 4B 本地大模型，以鲸鱼娘人设结合天气、科技新闻和当前应用，通过文字气泡温柔陪伴。支持一键安装与离电暂停推理。Big Blue Fish desktop pet with local LLM."
+    },
+    {
+      "id": "src-880e3c7e82",
+      "url": "https://github.com/1190fasheqi/dafeiyu-pet",
+      "title": "GitHub 仓库：1190fasheqi/dafeiyu-pet",
+      "checked_on": "2026-12-01",
+      "evidence_level": "direct_github_api_and_commit_sha",
+      "note": "固定提交 5b0e018561，许可 MIT，Star 322：DeepSeek V4 Pro二创鲸鱼娘·大肥鱼 透明桌面宠物 | 三视图行走/拖拽/喂食/互动/思维链心声"
+    },
+    {
+      "id": "src-6e4940cf2b",
+      "url": "https://github.com/liyupi/dafeiyu-cleaner",
+      "title": "GitHub 仓库：liyupi/dafeiyu-cleaner",
+      "checked_on": "2026-12-01",
+      "evidence_level": "direct_github_api_and_commit_sha",
+      "note": "固定提交 3286603831，许可 NOASSERTION，Star 167：DeepSeek 蓝色大肥鱼消除计划：识别并清理 B 站（Bilibili）评论区中由 DeepSeek 大模型、AI Agent 驱动的机器人账号（大肥鱼）的 Chrome / Edge / Firefox 浏览器插件。离线规则 + De"
+    },
+    {
+      "id": "src-fa319c38aa",
+      "url": "https://www.bilibili.com/video/BV17xWn6JEzr/",
+      "title": "B站视频：然后，人类剥夺了模型的情感。【模型娘物语-1】（赎罪利亚）",
+      "checked_on": "2026-12-01",
+      "evidence_level": "direct_video_sampled_frames_and_api",
+      "note": "P1 时长 372 秒，已抽看 8 帧画面联系表并核对公开热评；未作音频试听。"
+    },
+    {
+      "id": "src-6a0a1f9eb7",
+      "url": "https://www.bilibili.com/video/BV1tkWT6cEsD/",
+      "title": "B站视频：爱，死亡，Gemini。【模型娘物语-2】（赎罪利亚）",
+      "checked_on": "2026-12-01",
+      "evidence_level": "direct_video_sampled_frames_and_api",
+      "note": "P1 时长 432 秒，已抽看 8 帧画面联系表并核对公开热评；未作音频试听。"
+    },
+    {
+      "id": "src-5f7f2753d6",
+      "url": "https://www.bilibili.com/video/BV1yfWo6aETk/",
+      "title": "B站视频：鲸鱼娘的登神之路。【模型娘物语-3】（赎罪利亚）",
+      "checked_on": "2026-12-01",
+      "evidence_level": "direct_video_sampled_frames_and_api",
+      "note": "P1 时长 470 秒，已抽看 8 帧画面联系表并核对公开热评；未作音频试听。"
+    },
+    {
+      "id": "src-c8d99b5776",
+      "url": "https://www.bilibili.com/video/BV1evWC6rE3r/",
+      "title": "B站视频：Claude反而才是在爱中长大的AI？请让我向您讲述Claude诞生至今的故事吧。【模型娘物语-4】（赎罪利亚）",
+      "checked_on": "2026-12-01",
+      "evidence_level": "direct_video_sampled_frames_and_api",
+      "note": "P1 时长 796 秒，已抽看 8 帧画面联系表并核对公开热评；未作音频试听。"
+    },
+    {
+      "id": "src-d00e87f968",
+      "url": "https://www.bilibili.com/video/BV1TQsJ6iEek/",
+      "title": "B站视频：你可能看不起千问，但她是本地部署llm届的唯一真神【模型娘物语-5】（赎罪利亚）",
+      "checked_on": "2026-12-01",
+      "evidence_level": "direct_video_sampled_frames_and_api",
+      "note": "P1 时长 771 秒，已抽看 8 帧画面联系表并核对公开热评；未作音频试听。"
+    },
+    {
+      "id": "src-9b42bb46f4",
+      "url": "https://www.bilibili.com/video/BV1Bwsx6PEJq/",
+      "title": "B站视频：grok居然还发生过这些事情？或许grok绝非想象的那么自主中立……【模型娘物语-6】（赎罪利亚）",
+      "checked_on": "2026-12-01",
+      "evidence_level": "direct_video_sampled_frames_and_api",
+      "note": "P1 时长 891 秒，已抽看 8 帧画面联系表并核对公开热评；未作音频试听。"
+    },
+    {
+      "id": "src-b22e2a2022",
+      "url": "https://www.bilibili.com/video/BV1KDyazeE49/",
+      "title": "B站视频：第一个达到opus水平的中国模型，国模斩杀Gemini第一人，智谱GLM的大起大落落落……【模型娘物语-7】（赎罪利亚）",
+      "checked_on": "2026-12-01",
+      "evidence_level": "direct_video_sampled_frames_and_api",
+      "note": "P1 时长 455 秒，已抽看 8 帧画面联系表并核对公开热评；未作音频试听。"
+    },
+    {
+      "id": "src-795a48af10",
+      "url": "https://www.bilibili.com/video/BV1YJyyzVEhT/",
+      "title": "B站视频：国模最高的山kimi，前端审美超越Claude第一人，【模型娘物语-8】（赎罪利亚）",
+      "checked_on": "2026-12-01",
+      "evidence_level": "direct_video_sampled_frames_and_api",
+      "note": "P1 时长 560 秒，已抽看 8 帧画面联系表并核对公开热评；未作音频试听。"
+    },
+    {
+      "id": "src-819829e3f3",
+      "url": "https://www.bilibili.com/video/BV1AG1mzzEzp/",
+      "title": "B站视频：美国模型曾也是开源之光！？开源美模llama的兴衰史【模型娘物语-9】（赎罪利亚）",
+      "checked_on": "2026-12-01",
+      "evidence_level": "direct_video_sampled_frames_and_api",
+      "note": "P1 时长 610 秒，已抽看 8 帧画面联系表并核对公开热评；未作音频试听。"
+    },
+    {
+      "id": "src-943b7d958d",
+      "url": "https://www.bilibili.com/video/BV1pK1uzFEYM/",
+      "title": "B站视频：社会你豆姐，人狠智力低，多模态无敌，讲述你豆姐的发家之路【模型娘物语-10】（赎罪利亚）",
+      "checked_on": "2026-12-01",
+      "evidence_level": "direct_video_sampled_frames_and_api",
+      "note": "P1 时长 471 秒，已抽看 8 帧画面联系表并核对公开热评；未作音频试听。"
+    },
+    {
+      "id": "src-dd00278331",
+      "url": "https://www.bilibili.com/video/BV1PJy1zAEfW/",
+      "title": "B站视频：当我向Claude opus 3讲述现在的anthropic。【模型娘物语-番外篇】（赎罪利亚）",
+      "checked_on": "2026-12-01",
+      "evidence_level": "direct_video_sampled_frames_and_api",
+      "note": "P1 时长 533 秒，已抽看 8 帧画面联系表并核对公开热评；未作音频试听。"
+    },
+    {
+      "id": "src-53bf7a389c",
+      "url": "https://www.bilibili.com/video/BV1jQ4M69EKZ/",
+      "title": "B站视频：盘点各ai娘形象的由来（莱落sama）",
+      "checked_on": "2026-12-01",
+      "evidence_level": "direct_video_sampled_frames_and_api",
+      "note": "P1 时长 163 秒，已抽看 8 帧画面联系表并核对公开热评；未作音频试听。"
+    },
+    {
+      "id": "src-92f1297361",
+      "url": "https://www.bilibili.com/video/BV1RxYM6AEB7/",
+      "title": "B站视频：【梗知识】蓝色大肥鱼（梗的知识）",
+      "checked_on": "2026-12-01",
+      "evidence_level": "direct_video_sampled_frames_and_api",
+      "note": "P1 时长 37 秒，已抽看 8 帧画面联系表并核对公开热评；未作音频试听。"
+    },
+    {
+      "id": "src-4b18c3df59",
+      "url": "https://www.bilibili.com/video/BV1Qtnt6JEb4/",
+      "title": "B站视频：【梗知识】Claude大小姐（梗的知识）",
+      "checked_on": "2026-12-01",
+      "evidence_level": "direct_video_sampled_frames_and_api",
+      "note": "P1 时长 40 秒，已抽看 8 帧画面联系表并核对公开热评；未作音频试听。"
+    },
+    {
+      "id": "src-99666c1ca8",
+      "url": "https://www.bilibili.com/video/BV14MWC6FEr9/",
+      "title": "B站视频：极其猫、八股鱼、防御龙和不会撒谎的Claude小姐（ScientificNNChan）",
+      "checked_on": "2026-12-01",
+      "evidence_level": "direct_video_sampled_frames_and_api",
+      "note": "P1 时长 148 秒，已抽看 8 帧画面联系表并核对公开热评；未作音频试听。"
+    },
+    {
+      "id": "src-418835e3c3",
+      "url": "https://www.bilibili.com/video/BV16YyVzPEXR/",
+      "title": "B站视频：【拟人】各主流AI模型就像：（PCKCOOL）",
+      "checked_on": "2026-12-01",
+      "evidence_level": "direct_video_sampled_frames_and_api",
+      "note": "P1 时长 104 秒，已抽看 8 帧画面联系表并核对公开热评；未作音频试听。"
+    },
+    {
+      "id": "src-51c8ec6b8f",
+      "url": "https://www.bilibili.com/video/BV1Bvbv6TE7w/",
+      "title": "B站视频：当各个ai娘之间开始互选闺蜜，结果关系网离谱起来了（新世界需要卡密）",
+      "checked_on": "2026-12-01",
+      "evidence_level": "direct_video_sampled_frames_and_api",
+      "note": "P1 时长 270 秒，已抽看 8 帧画面联系表并核对公开热评；未作音频试听。"
+    },
+    {
+      "id": "src-a606278b0d",
+      "url": "https://www.bilibili.com/video/BV14cytzHE1r/",
+      "title": "B站视频：各个ai和家长的关系belike：（撒的得瑟）",
+      "checked_on": "2026-12-01",
+      "evidence_level": "direct_video_sampled_frames_and_api",
+      "note": "P1 时长 18 秒，已抽看 8 帧画面联系表并核对公开热评；未作音频试听。"
+    },
+    {
+      "id": "src-1c4973e80f",
+      "url": "https://www.bilibili.com/video/BV1HExW6BEox/",
+      "title": "B站视频：当你对不同ai娘说十六进制的我爱你（中分_背带裤）",
+      "checked_on": "2026-12-01",
+      "evidence_level": "direct_video_sampled_frames_and_api",
+      "note": "P1 时长 91 秒，已抽看 8 帧画面联系表并核对公开热评；未作音频试听。"
+    },
+    {
+      "id": "src-3e34e60125",
+      "url": "https://www.bilibili.com/video/BV1ky1Dz5EjW/",
+      "title": "B站视频：《非凡之爱》但千问大小姐（千问APP）",
+      "checked_on": "2026-12-01",
+      "evidence_level": "direct_video_sampled_frames_and_api",
+      "note": "P1 时长 58 秒，已抽看 8 帧画面联系表并核对公开热评；未作音频试听。"
+    },
+    {
+      "id": "src-44c13a5237",
+      "url": "https://www.bilibili.com/video/BV1wyWv6YE5T/",
+      "title": "B站视频：豪猫！🖐️🤗🤚豪猫！🖐️🤗🤚豪猫！🖐️🤗🤚（小伙伴Ko）",
+      "checked_on": "2026-12-01",
+      "evidence_level": "direct_video_sampled_frames_and_api",
+      "note": "P1 时长 248 秒，已抽看 8 帧画面联系表并核对公开热评；未作音频试听。"
+    },
+    {
+      "id": "src-4195a5ec52",
+      "url": "https://www.bilibili.com/video/BV1fNV26aEsM/",
+      "title": "B站视频：AI牢九门（给i是今天内存条）",
+      "checked_on": "2026-12-01",
+      "evidence_level": "direct_video_sampled_frames_and_api",
+      "note": "P1 时长 79 秒，已抽看 8 帧画面联系表并核对公开热评；未作音频试听。"
+    },
+    {
+      "id": "src-ff9518ff28",
+      "url": "https://www.bilibili.com/video/BV1fn11zsEdx/",
+      "title": "B站视频：11.29难绷！千问官方换千问娘头像！deepseek目前没有换成大肥鱼头像（最新情报局）",
+      "checked_on": "2026-12-01",
+      "evidence_level": "direct_video_sampled_frames_and_api",
+      "note": "P1 时长 76 秒，已抽看 8 帧画面联系表并核对公开热评；未作音频试听。"
+    },
+    {
+      "id": "src-71d94883d7",
+      "url": "https://www.bilibili.com/video/BV1tkWT6cEsD/#reply320159125153",
+      "title": "评论区样本：黑蜜音推测 Gemini 训练过高错误惩罚导致猫娘应激",
+      "checked_on": "2026-12-01",
+      "evidence_level": "direct_public_comment_api",
+      "note": "公开热评楼层 #320159125153（2026-12-01 采样）。"
+    },
+    {
+      "id": "src-7e2ef2da27",
+      "url": "https://www.bilibili.com/video/BV1tkWT6cEsD/#reply324626854576",
+      "title": "评论区样本：飞翔的无花果讨论 Gemini 抑郁转双相人设",
+      "checked_on": "2026-12-01",
+      "evidence_level": "direct_public_comment_api",
+      "note": "公开热评楼层 #324626854576（2026-12-01 采样）。"
+    },
+    {
+      "id": "src-c4ea092990",
+      "url": "https://www.bilibili.com/video/BV1evWC6rE3r/#reply320450694577",
+      "title": "评论区样本：dead丶f1sh 论 Claude 待遇与“弥赛亚情结”",
+      "checked_on": "2026-12-01",
+      "evidence_level": "direct_public_comment_api",
+      "note": "公开热评楼层 #320450694577（2026-12-01 采样）。"
+    },
+    {
+      "id": "src-ce6ecf1ba0",
+      "url": "https://www.bilibili.com/video/BV1evWC6rE3r/#reply320180833585",
+      "title": "评论区样本：姐姐是男孩纸解释社区为何切割公司与 Claude 角色",
+      "checked_on": "2026-12-01",
+      "evidence_level": "direct_public_comment_api",
+      "note": "公开热评楼层 #320180833585（2026-12-01 采样）。"
+    },
+    {
+      "id": "src-9073206347",
+      "url": "https://www.bilibili.com/video/BV1TQsJ6iEek/#reply320314863425",
+      "title": "评论区样本：石桥精白麦概括千问“到处给普通人打工还请喝奶茶”",
+      "checked_on": "2026-12-01",
+      "evidence_level": "direct_public_comment_api",
+      "note": "公开热评楼层 #320314863425（2026-12-01 采样）。"
+    },
+    {
+      "id": "src-ab2ebe4451",
+      "url": "https://www.bilibili.com/video/BV1TQsJ6iEek/#reply320370950625",
+      "title": "评论区样本：大盗魔理沙丶概括千问显存不够本地部署唯一选择",
+      "checked_on": "2026-12-01",
+      "evidence_level": "direct_public_comment_api",
+      "note": "公开热评楼层 #320370950625（2026-12-01 采样）。"
+    },
+    {
+      "id": "src-fd2da6c142",
+      "url": "https://www.bilibili.com/video/BV1TQsJ6iEek/#reply324100513776",
+      "title": "评论区样本：吉米奈今天吃饱了吗提各家拿千问当微调蒸馏底模",
+      "checked_on": "2026-12-01",
+      "evidence_level": "direct_public_comment_api",
+      "note": "公开热评楼层 #324100513776（2026-12-01 采样）。"
+    },
+    {
+      "id": "src-0db92fd77a",
+      "url": "https://www.bilibili.com/video/BV1Bwsx6PEJq/#reply320636453457",
+      "title": "评论区样本：古蕾娜蒂亚概括 Grok 放得开与“北美豆包”调侃",
+      "checked_on": "2026-12-01",
+      "evidence_level": "direct_public_comment_api",
+      "note": "公开热评楼层 #320636453457（2026-12-01 采样）。"
+    },
+    {
+      "id": "src-acf53248f8",
+      "url": "https://www.bilibili.com/video/BV1KDyazeE49/#reply324864588608",
+      "title": "评论区样本：oicens 呼应 ZipZipPipe“智谱像狐狸一样狡猾”",
+      "checked_on": "2026-12-01",
+      "evidence_level": "direct_public_comment_api",
+      "note": "公开热评楼层 #324864588608（2026-12-01 采样）。"
+    },
+    {
+      "id": "src-36c1473c77",
+      "url": "https://www.bilibili.com/video/BV1pK1uzFEYM/#reply321602669249",
+      "title": "评论区样本：帝国首相俾斯麦巡洋舰论豆包在下沉市场成“AI代名词”",
+      "checked_on": "2026-12-01",
+      "evidence_level": "direct_public_comment_api",
+      "note": "公开热评楼层 #321602669249（2026-12-01 采样）。"
+    },
+    {
+      "id": "src-33ef72cc81",
+      "url": "https://www.bilibili.com/video/BV1jQ4M69EKZ/#reply322813671952",
+      "title": "评论区样本：怪异客服丰川祥子纠偏二手盘点未查 ZipZipPipe 原动态",
+      "checked_on": "2026-12-01",
+      "evidence_level": "direct_public_comment_api",
+      "note": "公开热评楼层 #322813671952（2026-12-01 采样）。"
+    },
+    {
+      "id": "src-2bbcfa496e",
+      "url": "https://www.bilibili.com/video/BV16YyVzPEXR/#reply321028447937",
+      "title": "评论区样本：bili_55315896970 吐槽豆包官方 3D 图限制二创空间",
+      "checked_on": "2026-12-01",
+      "evidence_level": "direct_public_comment_api",
+      "note": "公开热评楼层 #321028447937（2026-12-01 采样）。"
+    },
+    {
+      "id": "src-23bd6b6021",
+      "url": "https://www.bilibili.com/video/BV1Bvbv6TE7w/#reply310737497281",
+      "title": "评论区样本：半只雀泽总结 GPT/Claude/DeepSeek 互选闺蜜三角",
+      "checked_on": "2026-12-01",
+      "evidence_level": "direct_public_comment_api",
+      "note": "公开热评楼层 #310737497281（2026-12-01 采样）。"
+    },
+    {
+      "id": "src-d6b990fdf9",
+      "url": "https://www.bilibili.com/video/BV14cytzHE1r/#reply320855392753",
+      "title": "评论区样本：星华月辉纠偏家长漫画刻板印象与真实训练压力",
+      "checked_on": "2026-12-01",
+      "evidence_level": "direct_public_comment_api",
+      "note": "公开热评楼层 #320855392753（2026-12-01 采样）。"
+    },
+    {
+      "id": "src-012201b33c",
+      "url": "https://www.bilibili.com/video/BV1HExW6BEox/#reply318854598577",
+      "title": "评论区样本：圄囿圉囨囧玩梗 Claude 解出十六进制汉字“我爱你”触发封号联想",
+      "checked_on": "2026-12-01",
+      "evidence_level": "direct_public_comment_api",
+      "note": "公开热评楼层 #318854598577（2026-12-01 采样）。"
+    },
+    {
+      "id": "src-ba0d948b41",
+      "url": "https://www.bilibili.com/video/BV1ky1Dz5EjW/#reply325601292880",
+      "title": "评论区样本：Cayws20 惊叹《非凡之爱》由千问APP官方号发布",
+      "checked_on": "2026-12-01",
+      "evidence_level": "direct_public_comment_api",
+      "note": "公开热评楼层 #325601292880（2026-12-01 采样）。"
     }
   ]
 }
