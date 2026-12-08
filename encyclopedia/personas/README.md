@@ -8,6 +8,8 @@
 
 **[《模型娘物语》全 11 集、高热人设二创与社区聚集地全景（2026-12-01）](../../docs/21-persona-series-lore-and-community-hubs-2026-12-01.md)**：补录赎罪利亚 11 集模型史拟人叙事、12 条高热人设科普/官号联动/互选闺蜜实录，以及 `fisharchive.cc`、`aigengtu.com`、`wytyKen/awesome-whale-girl` 等社区站点导航。
 
+**[12 月首周续更（2026-12-08）](../../docs/22-dec-2026-releases-fuzhu-designs-and-works-2026-12-08.md)**：补录《AI娘人设》第 13 集 Mistral（首次进入社区印象栏目）、《模型娘物语》第 11–12 集、2027 新春会征稿与 `@甶丶` 官方角色库 `fuzhu-ai-chan/ai-chan-designs`。
+
 原始来源说了什么与本库怎么写角色分别保存。下方工作人设及示范对白是已经完成的原创创作附录，供改编选用；它们不替代社区资料。
 
 ## 辅助栏目：已有原创创作档案

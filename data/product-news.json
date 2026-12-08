@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "checked_on": "2026-12-01",
+  "checked_on": "2026-12-08",
   "source_scope": "official_publication_and_documentation; community original uploads reviewed separately",
   "records": [
     {
@@ -1106,6 +1106,172 @@
       "summary": "Suno 推出 Visuals 创意视频工具，可将歌曲直接扩展为音乐短片、歌词视频或完整视觉世界，延续 10 月 Speech 语音能力后的多媒介扩展。",
       "editorial_atlas_use": "补齐上批未收的 Suno 官方动态，与本轮新收 ZipZipPipe Suno 独立立绘相互参照。",
       "page_path": "docs/19-official-adoption-works-voices-and-news-2026-12-01.md",
+      "section_anchor": "product-news"
+    },
+    {
+      "id": "ant-ling-3-2-flash-open",
+      "date": "2026-12-08",
+      "date_kind": "source_event",
+      "status_as_recorded": "开放权重模型发布",
+      "checked_on": "2026-12-08",
+      "title": "蚂蚁百灵开源 Ling-3.2-flash / Ling-3.2-air 与 Ling-3.0-flash-VL",
+      "character_ids": [
+        "ant-ling"
+      ],
+      "source_ids": [
+        "src-ee9e1979d3"
+      ],
+      "summary": "蚂蚁集团 inclusionAI 于 2026 年 12 月 7–8 日在 Hugging Face 发布 Ling-3.2-flash、Ling-3.2-air 与多模态 Ling-3.0-flash-VL 开放权重模型。",
+      "editorial_atlas_use": "与 @甶丶 官方角色库中的蚂蚁百灵 13 张完整物料包相互呼应，补充百灵最新产品节点。",
+      "page_path": "docs/22-dec-2026-releases-fuzhu-designs-and-works-2026-12-08.md",
+      "section_anchor": "product-news"
+    },
+    {
+      "id": "moonshot-kimi-code-dec08",
+      "date": "2026-12-08",
+      "date_kind": "source_event",
+      "status_as_recorded": "开源开发工具持续迭代",
+      "checked_on": "2026-12-08",
+      "title": "月之暗面 Kimi Code 迭代与 Kimi-Vendor-Verifier 开源",
+      "character_ids": [
+        "kimi"
+      ],
+      "source_ids": [
+        "src-d015ca7e50",
+        "src-397339d4c8"
+      ],
+      "summary": "月之暗面在 12 月首周持续更新开源编码代理 Kimi Code（MIT，★8,386），并于 12-06 维护 Kimi-Vendor-Verifier 第三方推理供应商校验工具。",
+      "editorial_atlas_use": "补充 Kimi 开发者工具线近况，不直接推演拟人性格。",
+      "page_path": "docs/22-dec-2026-releases-fuzhu-designs-and-works-2026-12-08.md",
+      "section_anchor": "product-news"
+    },
+    {
+      "id": "deepseek-deepinfer-deepjit",
+      "date": "2026-12-05",
+      "date_kind": "source_event",
+      "status_as_recorded": "开源基础设施发布",
+      "checked_on": "2026-12-08",
+      "title": "DeepSeek 开源 DeepInfer 与 DeepJIT",
+      "character_ids": [
+        "deepseek"
+      ],
+      "source_ids": [
+        "src-be38b11f93",
+        "src-fffb4b264b"
+      ],
+      "summary": "DeepSeek 开源面向大规模生产推理的 DeepInfer 框架以及轻量级 xPU 内核 JIT 编译库 DeepJIT（MIT），强化多硬件推理效率。",
+      "editorial_atlas_use": "记录深度求索 12 月初底层基础设施开源动态，与同周《模型娘物语》第 11–12 集讨论形成对照。",
+      "page_path": "docs/22-dec-2026-releases-fuzhu-designs-and-works-2026-12-08.md",
+      "section_anchor": "product-news"
+    },
+    {
+      "id": "qwen4-35b-a3b-open-weight",
+      "date": "2026-12-04",
+      "date_kind": "source_event",
+      "status_as_recorded": "开放权重旗舰发布",
+      "checked_on": "2026-12-08",
+      "title": "通义千问开源 Qwen4-35B-A3B（含 FP8）",
+      "character_ids": [
+        "qwen"
+      ],
+      "source_ids": [
+        "src-479aad624a"
+      ],
+      "summary": "阿里云通义千问团队于 2026-12-04 在 Hugging Face 发布 Qwen4-35B-A3B（Apache 2.0，35B 总参数/约 3.8B 激活），原生支持图文视频输入与 1M 上下文并支持消费级本地部署。",
+      "editorial_atlas_use": "直接催生了 B 站手机端跑千问小姐流式推理（BV181kQzQEKg）等社区新作。",
+      "page_path": "docs/22-dec-2026-releases-fuzhu-designs-and-works-2026-12-08.md",
+      "section_anchor": "product-news"
+    },
+    {
+      "id": "minimax-m4-open-weight",
+      "date": "2026-12-04",
+      "date_kind": "source_event",
+      "status_as_recorded": "开放权重旗舰发布",
+      "checked_on": "2026-12-08",
+      "title": "MiniMax M4 开源多模态旗舰 MoE",
+      "character_ids": [
+        "minimax"
+      ],
+      "source_ids": [
+        "src-5e91394e5e"
+      ],
+      "summary": "MiniMax 开源原生多模态推理 MoE 模型 MiniMax M4（2.74T 总参数 / 66B 激活，1M 上下文），面向长程编程与智能体场景。",
+      "editorial_atlas_use": "补充 MiniMax 12 月初旗舰节点，与同期 @甶丶 22 张 MiniMax 娘物料包呼应。",
+      "page_path": "docs/22-dec-2026-releases-fuzhu-designs-and-works-2026-12-08.md",
+      "section_anchor": "product-news"
+    },
+    {
+      "id": "bfl-flux-3-1-image",
+      "date": "2026-12-03",
+      "date_kind": "source_event",
+      "status_as_recorded": "官方博客发布",
+      "checked_on": "2026-12-08",
+      "title": "Black Forest Labs 发布 FLUX 3.1 Image",
+      "character_ids": [
+        "flux"
+      ],
+      "source_ids": [
+        "src-797f46c054"
+      ],
+      "summary": "Black Forest Labs 发布 FLUX 3.1 Image，1MP 图像生成/编辑约 3 秒完成，新增遮罩局部修改、最多 32 个边界框区域控制与 10 张参考图一致性编辑。",
+      "editorial_atlas_use": "补充 FLUX 最新官方产品节点；截至 2026-12-08 仍未发现具名 FLUX 娘原作，继续标注缺口。",
+      "page_path": "docs/22-dec-2026-releases-fuzhu-designs-and-works-2026-12-08.md",
+      "section_anchor": "product-news"
+    },
+    {
+      "id": "google-gemini-api-mid-conversation",
+      "date": "2026-12-03",
+      "date_kind": "source_event",
+      "status_as_recorded": "官方开发者博客发布",
+      "checked_on": "2026-12-08",
+      "title": "Google Gemini API 推出对话中途指令",
+      "character_ids": [
+        "gemini"
+      ],
+      "source_ids": [
+        "src-75e5dd0c4a"
+      ],
+      "summary": "Google 官方开发者博客宣布 Gemini API 支持对话中途指令（mid-conversation instructions），改善多轮代理与交互控制。",
+      "editorial_atlas_use": "补充 Gemini 12 月初 API 更新节点。",
+      "page_path": "docs/22-dec-2026-releases-fuzhu-designs-and-works-2026-12-08.md",
+      "section_anchor": "product-news"
+    },
+    {
+      "id": "anthropic-ai-for-science-expands",
+      "date": "2026-12-03",
+      "date_kind": "source_event",
+      "status_as_recorded": "官方新闻发布",
+      "checked_on": "2026-12-08",
+      "title": "Anthropic 扩展 AI for Science 科研支持计划",
+      "character_ids": [
+        "claude"
+      ],
+      "source_ids": [
+        "src-e63c44ee25"
+      ],
+      "summary": "Anthropic 宣布将 AI for Science 计划扩展至基金会与研究机构，向科学探索项目开放模型与资助支持。",
+      "editorial_atlas_use": "记录 Claude 12 月初官方科研生态动态。",
+      "page_path": "docs/22-dec-2026-releases-fuzhu-designs-and-works-2026-12-08.md",
+      "section_anchor": "product-news"
+    },
+    {
+      "id": "openai-alignment-and-codex-dec04",
+      "date": "2026-12-03",
+      "date_kind": "source_event",
+      "status_as_recorded": "官方博客与案例发布",
+      "checked_on": "2026-12-08",
+      "title": "OpenAI 发布对齐评测方法与 Sierra Codex 案例",
+      "character_ids": [
+        "gpt",
+        "codex"
+      ],
+      "source_ids": [
+        "src-945434b71e",
+        "src-d5586bff1a"
+      ],
+      "summary": "OpenAI 于 12-03 公布《How we measure alignment》评测方法，并于 12-04 介绍 Sierra 借助 Codex 在 2 天完成原需 3 个月的研发任务。",
+      "editorial_atlas_use": "记录 GPT 与 Codex 12 月初官方动态。",
+      "page_path": "docs/22-dec-2026-releases-fuzhu-designs-and-works-2026-12-08.md",
       "section_anchor": "product-news"
     }
   ],

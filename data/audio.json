@@ -1007,6 +1007,35 @@
       "direct_audio_performance_ids": [
         "voice-performance-BV1Up1vzVEKS-14"
       ]
+    },
+    {
+      "id": "audio-BV1sby6zDEKY",
+      "title": "模型娘专属曲合集（CC BY 4.0 开源 · 9 首角色进行曲）",
+      "kind": "开源角色专属主题配乐合集",
+      "character_ids": [
+        "gemini",
+        "gpt",
+        "deepseek",
+        "claude",
+        "qwen",
+        "grok",
+        "glm",
+        "kimi"
+      ],
+      "video_id": "BV1sby6zDEKY",
+      "source_id": "src-5ce55bac49",
+      "source_url": "https://www.bilibili.com/video/BV1sby6zDEKY/",
+      "publisher": "赎罪利亚",
+      "duration_seconds": 1013,
+      "source_chain_ids": [],
+      "content_summary": "收录《模型娘物语》9 首角色专属进行曲（基米、星乃/GPT、鲸鱼、梁文锋、Claude、千问、Grok、GLM、Kimi）；本轮仅核对曲目画面与开源声明，未作音频试听。",
+      "access_mode": "original_publication",
+      "local_copy": false,
+      "voice_model_download": null,
+      "review_scope": "metadata_and_sampled_frames_only",
+      "rights_as_recorded": "作者在原视频简介明确声明音乐采用 CC BY 4.0 国际许可协议开源（可自由复制、转载、改编和商用，只需署名）。",
+      "checked_on": "2026-12-08",
+      "performance_case_path": "docs/22-dec-2026-releases-fuzhu-designs-and-works-2026-12-08.md"
     }
   ]
 }

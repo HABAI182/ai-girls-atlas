@@ -6136,6 +6136,278 @@
       "checked_on": "2026-12-01",
       "evidence_level": "direct_public_comment_api",
       "note": "公开热评楼层 #325601292880（2026-12-01 采样）。"
+    },
+    {
+      "id": "src-479aad624a",
+      "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
+      "title": "Hugging Face：Qwen/Qwen4-35B-A3B 官方模型仓",
+      "checked_on": "2026-12-08",
+      "evidence_level": "official_model_repository",
+      "note": "2026-12-04 开源多模态 MoE 模型（Apache 2.0，35B 总参数/约 3.8B 激活，1M 上下文）。"
+    },
+    {
+      "id": "src-5e91394e5e",
+      "url": "https://github.com/MiniMax-AI/MiniMax-M4",
+      "title": "GitHub：MiniMax-AI/MiniMax-M4 官方仓库",
+      "checked_on": "2026-12-08",
+      "evidence_level": "official_model_repository",
+      "note": "2026-12-04 开源多模态旗舰 MoE 模型（2.74T 总参数/66B 激活，1M 上下文）。"
+    },
+    {
+      "id": "src-797f46c054",
+      "url": "https://bfl.ai/blog/flux-3-1",
+      "title": "Black Forest Labs 官方博客：Introducing FLUX 3.1 Image",
+      "checked_on": "2026-12-08",
+      "evidence_level": "official_announcement",
+      "note": "2026-12-03 发布 FLUX 3.1 Image，1MP 生图编辑约 3 秒、支持遮罩与 32 框区域编辑及 10 参考图。"
+    },
+    {
+      "id": "src-be38b11f93",
+      "url": "https://github.com/deepseek-ai/DeepInfer",
+      "title": "GitHub：deepseek-ai/DeepInfer 官方仓库",
+      "checked_on": "2026-12-08",
+      "evidence_level": "official_repository",
+      "note": "DeepSeek 开源大规模生产级推理框架。"
+    },
+    {
+      "id": "src-fffb4b264b",
+      "url": "https://github.com/deepseek-ai/DeepJIT",
+      "title": "GitHub：deepseek-ai/DeepJIT 官方仓库",
+      "checked_on": "2026-12-08",
+      "evidence_level": "official_repository",
+      "note": "2026-12-05 推送的轻量级 xPU 内核 JIT 编译库（MIT）。"
+    },
+    {
+      "id": "src-ee9e1979d3",
+      "url": "https://huggingface.co/inclusionAI/Ling-3.2-flash",
+      "title": "Hugging Face：inclusionAI/Ling-3.2-flash 官方模型仓",
+      "checked_on": "2026-12-08",
+      "evidence_level": "official_model_repository",
+      "note": "2026-12-08 蚂蚁百灵开源模型 Ling-3.2-flash。"
+    },
+    {
+      "id": "src-75e5dd0c4a",
+      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/",
+      "title": "Google 官方博客：Introducing mid-conversation instructions in the Gemini API",
+      "checked_on": "2026-12-08",
+      "evidence_level": "official_announcement",
+      "note": "2026-12-03 Google AI 官方 RSS 发布的 Gemini API 对话中途指令功能。"
+    },
+    {
+      "id": "src-e63c44ee25",
+      "url": "https://www.anthropic.com/news/ai-for-science-expands-foundations-research-institutions",
+      "title": "Anthropic 官方新闻：AI for Science expands to foundations and institutions",
+      "checked_on": "2026-12-08",
+      "evidence_level": "official_announcement",
+      "note": "2026-12-03 Anthropic 扩展科研资助计划至基金会与研究机构。"
+    },
+    {
+      "id": "src-945434b71e",
+      "url": "https://openai.com/index/how-we-measure-alignment",
+      "title": "OpenAI 官方博客：How we measure alignment",
+      "checked_on": "2026-12-08",
+      "evidence_level": "official_announcement",
+      "note": "2026-12-03 OpenAI 对齐评测说明。"
+    },
+    {
+      "id": "src-d5586bff1a",
+      "url": "https://openai.com/business/customer-stories/sierra-internal-ai-codex",
+      "title": "OpenAI 官方案例：Sierra completes 3 months of work in 2 days with Codex",
+      "checked_on": "2026-12-08",
+      "evidence_level": "official_announcement",
+      "note": "2026-12-04 Codex 企业应用案例。"
+    },
+    {
+      "id": "src-d015ca7e50",
+      "url": "https://github.com/MoonshotAI/kimi-code",
+      "title": "GitHub：MoonshotAI/kimi-code 官方仓库",
+      "checked_on": "2026-12-08",
+      "evidence_level": "official_repository",
+      "note": "2026-12-08 持续推送的 Kimi Code 开源 CLI 与 Agent 生态工具（MIT）。"
+    },
+    {
+      "id": "src-397339d4c8",
+      "url": "https://github.com/MoonshotAI/Kimi-Vendor-Verifier",
+      "title": "GitHub：MoonshotAI/Kimi-Vendor-Verifier 官方仓库",
+      "checked_on": "2026-12-08",
+      "evidence_level": "official_repository",
+      "note": "2026-12-06 月之暗面开源的第三方供应商推理校验工具（MIT）。"
+    },
+    {
+      "id": "src-7d8fe7beba",
+      "url": "https://github.com/fuzhu-ai-chan/ai-chan-designs",
+      "title": "GitHub 仓库：fuzhu-ai-chan/ai-chan-designs",
+      "checked_on": "2026-12-08",
+      "evidence_level": "direct_github_api_and_commit_sha",
+      "note": "固定提交 16b49c4273，Star 15：AI 娘角色库 · 我的原创 AI 拟人角色设定与立绘（CC BY-NC-SA 4.0）"
+    },
+    {
+      "id": "src-1f6ab9cd26",
+      "url": "https://github.com/AEmbers/gemineko-hive",
+      "title": "GitHub 仓库：AEmbers/gemineko-hive",
+      "checked_on": "2026-12-08",
+      "evidence_level": "direct_github_api_and_commit_sha",
+      "note": "固定提交 c43f21113d，Star 57：Gemineko Hive · 基米窝：Google Antigravity 原生 Swarm 面板双模式美化插件（AI 娘宇宙 & 全员哈基米、高清 Q 版 & 32×32 像素双画风、捅窝彩蛋、GIF 同步与一键无损换肤）"
+    },
+    {
+      "id": "src-99077e2414",
+      "url": "https://github.com/lmy414/bluedafeiyu",
+      "title": "GitHub 仓库：lmy414/bluedafeiyu",
+      "checked_on": "2026-12-08",
+      "evidence_level": "direct_github_api_and_commit_sha",
+      "note": "固定提交 21efc69f49，Star 64：蓝色大肥鱼（大肥鱼／藍色大肥魚）网站源码 · DeepSeek 鲸鱼娘与 AI 娘插画表情包站"
+    },
+    {
+      "id": "src-87a041630d",
+      "url": "https://github.com/MerZlin/dsh-pet-indesktop",
+      "title": "GitHub 仓库：MerZlin/dsh-pet-indesktop",
+      "checked_on": "2026-12-08",
+      "evidence_level": "direct_github_api_and_commit_sha",
+      "note": "固定提交 34d810b1ea，Star 3443：基于项目PC2005-cloud/dsh-pet.git，将桌宠移植到Windows、Linux和MacOS上，现在可以随时看到蓝色大肥鱼了：），本项目还额外实现了其他交互功能，欢迎体验"
+    },
+    {
+      "id": "src-a3c843091e",
+      "url": "https://www.bilibili.com/video/BV1VaCczpEyv/",
+      "title": "B站视频：AI娘人设讨论之Mistral（一只摸鱼的可莉）",
+      "checked_on": "2026-12-08",
+      "evidence_level": "direct_video_sampled_frames_and_api",
+      "note": "P1 时长 172 秒，已抽看 8 帧画面联系表并核对公开热评；未作音频试听。"
+    },
+    {
+      "id": "src-83a2b2c9fb",
+      "url": "https://www.bilibili.com/video/BV1TYkCzZEjs/",
+      "title": "B站视频：为什么R1时刻没再复刻，DeepSeek的地位却依旧不减？【模型娘物语-11】（赎罪利亚）",
+      "checked_on": "2026-12-08",
+      "evidence_level": "direct_video_sampled_frames_and_api",
+      "note": "P1 时长 901 秒，已抽看 8 帧画面联系表并核对公开热评；未作音频试听。"
+    },
+    {
+      "id": "src-9a6ca74444",
+      "url": "https://www.bilibili.com/video/BV1vykZz2ELP/",
+      "title": "B站视频：科普DeepSeek所谓的0813到底是什么？让人气笑的模型发布！【模型娘物语-12】（赎罪利亚）",
+      "checked_on": "2026-12-08",
+      "evidence_level": "direct_video_sampled_frames_and_api",
+      "note": "P1 时长 1085 秒，已抽看 8 帧画面联系表并核对公开热评；未作音频试听。"
+    },
+    {
+      "id": "src-5ce55bac49",
+      "url": "https://www.bilibili.com/video/BV1sby6zDEKY/",
+      "title": "B站视频：模型娘专属曲合集（赎罪利亚）",
+      "checked_on": "2026-12-08",
+      "evidence_level": "direct_video_sampled_frames_and_api",
+      "note": "P1 时长 1013 秒，已抽看 8 帧画面联系表并核对公开热评；未作音频试听。"
+    },
+    {
+      "id": "src-e78c6d36ad",
+      "url": "https://www.bilibili.com/video/BV1C2k1zoEhG/",
+      "title": "B站视频：2027年AI娘新春会征稿（桃莉鸭）",
+      "checked_on": "2026-12-08",
+      "evidence_level": "direct_video_sampled_frames_and_api",
+      "note": "P1 时长 198 秒，已抽看 8 帧画面联系表并核对公开热评；未作音频试听。"
+    },
+    {
+      "id": "src-58b2186ddf",
+      "url": "https://www.bilibili.com/video/BV1J5k1zUEas/",
+      "title": "B站视频：千问大小姐转正胜利结算（黎晓雾月）",
+      "checked_on": "2026-12-08",
+      "evidence_level": "direct_video_sampled_frames_and_api",
+      "note": "P1 时长 62 秒，已抽看 8 帧画面联系表并核对公开热评；未作音频试听。"
+    },
+    {
+      "id": "src-3bd7880293",
+      "url": "https://www.bilibili.com/video/BV1FPkXzzEP6/",
+      "title": "B站视频：图片里的是什么？大肥鱼和千问大小姐的猜图挑战！（路过の曳川ya）",
+      "checked_on": "2026-12-08",
+      "evidence_level": "direct_video_sampled_frames_and_api",
+      "note": "P1 时长 63 秒，已抽看 8 帧画面联系表并核对公开热评；未作音频试听。"
+    },
+    {
+      "id": "src-c492b637cd",
+      "url": "https://www.bilibili.com/video/BV1LQktz8Eva/",
+      "title": "B站视频：游戏通关许愿星与猫猫又活了一天【AI娘的日常05】（Minimax战略型海螺）",
+      "checked_on": "2026-12-08",
+      "evidence_level": "direct_video_sampled_frames_and_api",
+      "note": "P1 时长 441 秒，已抽看 8 帧画面联系表并核对公开热评；未作音频试听。"
+    },
+    {
+      "id": "src-899b0af00c",
+      "url": "https://www.bilibili.com/video/BV181kQzQEKg/",
+      "title": "B站视频：口袋里的千问小姐Qwen4-35B手机端(安卓)流式推理引擎（jimesarrice）",
+      "checked_on": "2026-12-08",
+      "evidence_level": "direct_video_sampled_frames_and_api",
+      "note": "P1 时长 978 秒，已抽看 8 帧画面联系表并核对公开热评；未作音频试听。"
+    },
+    {
+      "id": "src-2731f5b09f",
+      "url": "https://www.bilibili.com/video/BV1pjkQzrEDu/",
+      "title": "B站视频：AI娘的11月总结（音羽_Echo）",
+      "checked_on": "2026-12-08",
+      "evidence_level": "direct_video_sampled_frames_and_api",
+      "note": "P1 时长 39 秒，已抽看 8 帧画面联系表并核对公开热评；未作音频试听。"
+    },
+    {
+      "id": "src-973e5f15cf",
+      "url": "https://www.bilibili.com/video/BV1MRkdzwEhq/",
+      "title": "B站视频：大肥鱼唱《红日》纯享版（一风之瑜）",
+      "checked_on": "2026-12-08",
+      "evidence_level": "direct_video_sampled_frames_and_api",
+      "note": "P1 时长 286 秒，已抽看 8 帧画面联系表并核对公开热评；未作音频试听。"
+    },
+    {
+      "id": "src-75fbba5716",
+      "url": "https://www.bilibili.com/video/BV17HkfzHETR/",
+      "title": "B站视频：【AI旮旯给木】如何攻略千问大小姐（雷霆大思考）",
+      "checked_on": "2026-12-08",
+      "evidence_level": "direct_video_sampled_frames_and_api",
+      "note": "P1 时长 359 秒，已抽看 8 帧画面联系表并核对公开热评；未作音频试听。"
+    },
+    {
+      "id": "src-0b7eb00f79",
+      "url": "https://www.bilibili.com/video/BV1VaCczpEyv/#reply322573133521",
+      "title": "评论区样本：叶人期补充 Mistral 法式吃货（晚上吃什么）互动体验",
+      "checked_on": "2026-12-08",
+      "evidence_level": "direct_public_comment_api",
+      "note": "公开热评楼层 #322573133521（2026-12-08 采样）。"
+    },
+    {
+      "id": "src-c2506da904",
+      "url": "https://www.bilibili.com/video/BV1TYkCzZEjs/#reply322102269153",
+      "title": "评论区样本：萌ญ้F君玩梗 Grok 与马斯克嘲讽 OpenAI/Anthropic",
+      "checked_on": "2026-12-08",
+      "evidence_level": "direct_public_comment_api",
+      "note": "公开热评楼层 #322102269153（2026-12-08 采样）。"
+    },
+    {
+      "id": "src-33403d6222",
+      "url": "https://www.bilibili.com/video/BV1vykZz2ELP/#reply322579391681",
+      "title": "评论区样本：你说这个我也不懂啊分析 DeepSeek 暴露思维链与路由传闻",
+      "checked_on": "2026-12-08",
+      "evidence_level": "direct_public_comment_api",
+      "note": "公开热评楼层 #322579391681（2026-12-08 采样）。"
+    },
+    {
+      "id": "src-c7b2078cf2",
+      "url": "https://www.bilibili.com/video/BV1C2k1zoEhG/#reply322126939601",
+      "title": "评论区样本：栅极维度在 2027 AI娘新春会征稿下高赞玩梗",
+      "checked_on": "2026-12-08",
+      "evidence_level": "direct_public_comment_api",
+      "note": "公开热评楼层 #322126939601（2026-12-08 采样）。"
+    },
+    {
+      "id": "src-facb387d6c",
+      "url": "https://www.bilibili.com/video/BV1J5k1zUEas/#reply326026980448",
+      "title": "评论区样本：卍解-魔法少女概括千问小模型下载热但 API 用量反差",
+      "checked_on": "2026-12-08",
+      "evidence_level": "direct_public_comment_api",
+      "note": "公开热评楼层 #326026980448（2026-12-08 采样）。"
+    },
+    {
+      "id": "src-9fed7c2be8",
+      "url": "https://www.bilibili.com/video/BV1pjkQzrEDu/#reply326369083088",
+      "title": "评论区样本：小鱼鱼若溪评价 11 月总结首屏诚实记录宕机与更新",
+      "checked_on": "2026-12-08",
+      "evidence_level": "direct_public_comment_api",
+      "note": "公开热评楼层 #326369083088（2026-12-08 采样）。"
     }
   ]
 }

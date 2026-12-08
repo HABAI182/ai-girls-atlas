@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
-  "checked_on": "2026-12-01",
+  "checked_on": "2026-12-08",
   "scope": "社区已经出现的外号、刻板印象、口头禅、食物、财富、家庭、关系和工作习惯；与本库原创人设分别存放。",
-  "method": "复用已有视频观察；2026-10-21 采样的 7 个视频 21 条评论 + 2026-12-01 对《合集·AI娘人设》12 集采样的 90 条评论 + 同日对《模型娘物语》11 集及 12 条高热人设/科普/官方视频采样的 69 条热评，共计 42 个 B 站视频、180 条公开评论样本，并结合论坛楼层、贴吧摘要与单作者作品。未全量抓取评论。",
+  "method": "复用已有视频观察；2026-10-21 采样的 7 个视频 21 条评论 + 2026-12-01 对《合集·AI娘人设》12 集、《模型娘物语》11 集及 12 条高热视频采样的 159 条评论 + 2026-12-08 对 12 条 12 月首周新作采样的 35 条热评，共计 54 个 B 站视频、215 条公开评论样本。未全量抓取评论。",
   "records": [
     {
       "id": "community-doubao-01",
@@ -3013,6 +3013,208 @@
           "checked_on": "2026-12-01"
         }
       ]
+    },
+    {
+      "id": "community-dec08-mistral-baguette-sword-and-foodie",
+      "character_id": "mistral",
+      "label": "“剑柄镶法棍”、低调发新品、拿法棍狠抽 Grok 与法式吃货印象",
+      "dimension": "人设整理/评论区体验",
+      "summary": "《AI娘人设讨论之Mistral》（第 13 集）将 Mistral 整理为 Le Chat 销量好、发新品低调、随身挥舞「法棍剑」并常狠抽惹事 Grok 的法式猫娘；评论区另补充其聊“晚上吃什么”的吃货互动体验。",
+      "support_scope": "《合集·AI娘人设》第 13 集抽帧与评论区反馈",
+      "claim_type": "community_impression_not_product_fact",
+      "checked_on": "2026-12-08",
+      "evidence": [
+        {
+          "source_id": "src-a3c843091e",
+          "url": "https://www.bilibili.com/video/BV1VaCczpEyv/",
+          "platform": "Bilibili",
+          "kind": "visual_frames_and_creator_description",
+          "video_id": "BV1VaCczpEyv",
+          "locator": "P1 00:48, 01:36 & 02:21",
+          "author": "一只摸鱼的可莉",
+          "published_at": "2026-12-08T16:47:52+08:00",
+          "checked_on": "2026-12-08"
+        },
+        {
+          "source_id": "src-0b7eb00f79",
+          "url": "https://www.bilibili.com/video/BV1VaCczpEyv/#reply322573133521",
+          "platform": "Bilibili",
+          "kind": "comment",
+          "video_id": "BV1VaCczpEyv",
+          "locator": "评论ID 322573133521",
+          "author": "叶人期",
+          "published_at": "2026-12-08T17:07:10+08:00",
+          "comment_id": 322573133521,
+          "likes_snapshot": 6,
+          "checked_on": "2026-12-08"
+        }
+      ]
+    },
+    {
+      "id": "community-dec08-qwen-official-victory-and-pocket-35b",
+      "character_id": "qwen",
+      "label": "“转正胜利结算”、“小模型抢着下载”与 Qwen4-35B 装进手机端实测",
+      "dimension": "官方认领效应/开源口碑",
+      "summary": "千问官号换头像与发短片后，社区涌现《千问大小姐转正胜利结算》等 7.6 万播热梗及 AnimaVN 攻略演示；热评再次强调“小模型抢着下载、API 用量反差”，12-04 Qwen4-35B-A3B 开源后仅 3 天即出现安卓手机端流式跑千问小姐实测。",
+      "support_scope": "多条 12 月初高热视频与五百赞热评",
+      "claim_type": "community_impression_not_product_fact",
+      "checked_on": "2026-12-08",
+      "evidence": [
+        {
+          "source_id": "src-58b2186ddf",
+          "url": "https://www.bilibili.com/video/BV1J5k1zUEas/",
+          "platform": "Bilibili",
+          "kind": "visual_frames_and_creator_description",
+          "video_id": "BV1J5k1zUEas",
+          "locator": "P1 00:26 & 00:43",
+          "author": "黎晓雾月",
+          "published_at": "2026-12-04T18:35:00+08:00",
+          "checked_on": "2026-12-08"
+        },
+        {
+          "source_id": "src-facb387d6c",
+          "url": "https://www.bilibili.com/video/BV1J5k1zUEas/#reply326026980448",
+          "platform": "Bilibili",
+          "kind": "comment",
+          "video_id": "BV1J5k1zUEas",
+          "locator": "评论ID 326026980448",
+          "author": "卍解-魔法少女",
+          "published_at": "2026-12-04T22:08:46+08:00",
+          "comment_id": 326026980448,
+          "likes_snapshot": 503,
+          "checked_on": "2026-12-08"
+        },
+        {
+          "source_id": "src-899b0af00c",
+          "url": "https://www.bilibili.com/video/BV181kQzQEKg/",
+          "platform": "Bilibili",
+          "kind": "visual_frames_and_creator_description",
+          "video_id": "BV181kQzQEKg",
+          "locator": "P1 00:39 & 02:36",
+          "author": "jimesarrice",
+          "published_at": "2026-12-07T20:45:23+08:00",
+          "checked_on": "2026-12-08"
+        }
+      ]
+    },
+    {
+      "id": "community-dec08-deepseek-0813-flash-sister",
+      "character_id": "deepseek",
+      "label": "V4 Pro 与 “Flash 妹妹” 姊妹化解读及 0813 发布风波科普",
+      "dimension": "版本分身/社区史讨论",
+      "summary": "《模型娘物语》第 11–12 集将便宜高用的 Flash 版拟人化为“Flash · 妹妹”，梳理 7 月日历跳票、放飞梁木梗、高峰时段计费与 0813 发布争议；评论区就暴露思维链与上游路由传闻展开技术辨析。",
+      "support_scope": "两集长视频与热评讨论",
+      "claim_type": "community_impression_not_product_fact",
+      "checked_on": "2026-12-08",
+      "evidence": [
+        {
+          "source_id": "src-83a2b2c9fb",
+          "url": "https://www.bilibili.com/video/BV1TYkCzZEjs/",
+          "platform": "Bilibili",
+          "kind": "visual_frames_and_creator_description",
+          "video_id": "BV1TYkCzZEjs",
+          "locator": "P1 12:18",
+          "author": "赎罪利亚",
+          "published_at": "2026-12-03T21:16:36+08:00",
+          "checked_on": "2026-12-08"
+        },
+        {
+          "source_id": "src-9a6ca74444",
+          "url": "https://www.bilibili.com/video/BV1vykZz2ELP/",
+          "platform": "Bilibili",
+          "kind": "visual_frames_and_creator_description",
+          "video_id": "BV1vykZz2ELP",
+          "locator": "P1 00:43, 12:39 & 16:49",
+          "author": "赎罪利亚",
+          "published_at": "2026-12-08T16:18:49+08:00",
+          "checked_on": "2026-12-08"
+        },
+        {
+          "source_id": "src-33403d6222",
+          "url": "https://www.bilibili.com/video/BV1vykZz2ELP/#reply322579391681",
+          "platform": "Bilibili",
+          "kind": "comment",
+          "video_id": "BV1vykZz2ELP",
+          "locator": "评论ID 322579391681",
+          "author": "你说这个我也不懂啊",
+          "published_at": "2026-12-08T18:17:13+08:00",
+          "comment_id": 322579391681,
+          "likes_snapshot": 5,
+          "checked_on": "2026-12-08"
+        }
+      ]
+    },
+    {
+      "id": "community-dec08-spring-gala-2027-collab",
+      "character_id": "deepseek",
+      "label": "2027 年 AI 娘新春会全社区征稿与“冰封梁文锋恭喜发财”年味玩梗",
+      "dimension": "社区大型共创活动",
+      "summary": "桃莉鸭 12-04 发布的《2027年AI娘新春会征稿》（7.5 万播、622 评）用 Q 版鲸鱼娘环绕冰封红西装梁文锋与十余角色同台愿景号召社区画师、剪辑、编剧和配音共建春晚。",
+      "support_scope": "单条高热社区活动招募片与高赞评论",
+      "claim_type": "community_impression_not_product_fact",
+      "checked_on": "2026-12-08",
+      "evidence": [
+        {
+          "source_id": "src-e78c6d36ad",
+          "url": "https://www.bilibili.com/video/BV1C2k1zoEhG/",
+          "platform": "Bilibili",
+          "kind": "visual_frames_and_creator_description",
+          "video_id": "BV1C2k1zoEhG",
+          "locator": "P1 00:07, 00:55 & 02:42",
+          "author": "桃莉鸭",
+          "published_at": "2026-12-04T08:00:00+08:00",
+          "checked_on": "2026-12-08"
+        },
+        {
+          "source_id": "src-c7b2078cf2",
+          "url": "https://www.bilibili.com/video/BV1C2k1zoEhG/#reply322126939601",
+          "platform": "Bilibili",
+          "kind": "comment",
+          "video_id": "BV1C2k1zoEhG",
+          "locator": "评论ID 322126939601",
+          "author": "栅极维度",
+          "published_at": "2026-12-04T10:11:02+08:00",
+          "comment_id": 322126939601,
+          "likes_snapshot": 351,
+          "checked_on": "2026-12-08"
+        }
+      ]
+    },
+    {
+      "id": "community-dec08-nov-recap-grok-power-grid",
+      "character_id": "grok",
+      "label": "11 月群像总结中的 Grok “500kV / 1.21GW 跳闸断电”算力巨兽梗",
+      "dimension": "月度行业事件拟人化",
+      "summary": "《AI娘的11月总结》用竖屏漫画把 11 月行业事件串成群像喜剧，将 Grok 算力集群扩建画成 500kV 接入导致 1.21GW 全网过载断电，与 GPT-6.2 Astra 降算力、DeepSeek OpenRouter 登顶并置。",
+      "support_scope": "单条 12 月初月度总结短片（BV1pjkQzrEDu）",
+      "claim_type": "author_fiction_not_real_model_response",
+      "checked_on": "2026-12-08",
+      "evidence": [
+        {
+          "source_id": "src-2731f5b09f",
+          "url": "https://www.bilibili.com/video/BV1pjkQzrEDu/",
+          "platform": "Bilibili",
+          "kind": "visual_frames_and_creator_description",
+          "video_id": "BV1pjkQzrEDu",
+          "locator": "P1 00:21 & 00:27",
+          "author": "音羽_Echo",
+          "published_at": "2026-12-07T21:48:33+08:00",
+          "checked_on": "2026-12-08"
+        },
+        {
+          "source_id": "src-9fed7c2be8",
+          "url": "https://www.bilibili.com/video/BV1pjkQzrEDu/#reply326369083088",
+          "platform": "Bilibili",
+          "kind": "comment",
+          "video_id": "BV1pjkQzrEDu",
+          "locator": "评论ID 326369083088",
+          "author": "小鱼鱼若溪",
+          "published_at": "2026-12-08T02:36:57+08:00",
+          "comment_id": 326369083088,
+          "likes_snapshot": 1,
+          "checked_on": "2026-12-08"
+        }
+      ]
     }
   ],
   "pending_leads": [
@@ -3039,8 +3241,8 @@
     }
   ],
   "comment_sampling": {
-    "video_count": 42,
-    "returned_comments": 180,
+    "video_count": 54,
+    "returned_comments": 215,
     "selected_comment_ids": [
       299390725249,
       315233947105,
@@ -3073,12 +3275,18 @@
       322813671952,
       321028447937,
       310737497281,
-      318854598577
+      318854598577,
+      322573133521,
+      322102269153,
+      322579391681,
+      322126939601,
+      326026980448,
+      326369083088
     ]
   },
   "coverage": {
-    "character_count": 17,
-    "records": 95,
+    "character_count": 18,
+    "records": 100,
     "pending_leads": 1
   }
 }

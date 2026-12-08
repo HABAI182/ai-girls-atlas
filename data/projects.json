@@ -6,7 +6,7 @@
       "repository": "SelinLee/ai-moe-atlas",
       "url": "https://github.com/SelinLee/ai-moe-atlas",
       "homepage": "https://selinlee.github.io/ai-moe-atlas/",
-      "commit_sha": "e396e0305caba54f4a9b3a929f27f4af70489310",
+      "commit_sha": "6bd43ae3a88742850fbb583dfdfd0cb7094dc4e8",
       "git_tree_sha": "e396e0305caba54f4a9b3a929f27f4af70489310",
       "kind": "多语图鉴与素材工坊",
       "value_for_atlas": "补全MiniMax/Llama原图，借鉴逐作品来源与文件处理记录。",
@@ -31,12 +31,16 @@
       ],
       "review_scope": "public_repository_docs_and_tree",
       "runtime_tested": false,
-      "checked_on": "2026-11-16",
+      "checked_on": "2026-12-08",
       "previous_snapshots": [
         {
           "commit_sha": "018bc3ca6c8d946006dacfc0bca7bf65a6dff4d6",
           "git_tree_sha": "0d954517b34f94b133e67aa72e099cfc24a79678",
           "checked_on": "2026-10-21"
+        },
+        {
+          "checked_on": "2026-11-16",
+          "commit_sha": "e396e0305caba54f4a9b3a929f27f4af70489310"
         }
       ]
     },
@@ -248,7 +252,7 @@
       "repository": "EDMOK/blue-fish-archive",
       "url": "https://github.com/EDMOK/blue-fish-archive",
       "homepage": "",
-      "commit_sha": "b498c80d69fe81f766422bd0c45e857d3a68ba34",
+      "commit_sha": "d62163ec038b8406690689a3f9c308133a1e620f",
       "git_tree_sha": "d8440685bdae8d28c3be2e6f3e68c28ebc0b14ee",
       "kind": "表情包原始档案",
       "value_for_atlas": "补上lmy414部分早期档案的上游来源关系。",
@@ -262,7 +266,13 @@
       ],
       "review_scope": "public_repository_docs_and_tree",
       "runtime_tested": false,
-      "checked_on": "2026-10-21"
+      "checked_on": "2026-12-08",
+      "previous_snapshots": [
+        {
+          "checked_on": "2026-10-21",
+          "commit_sha": "b498c80d69fe81f766422bd0c45e857d3a68ba34"
+        }
+      ]
     },
     {
       "id": "project-the-beating-light-of-the-nail",
@@ -486,7 +496,7 @@
       "repository": "lmy414/ai-chan-sheets",
       "url": "https://github.com/lmy414/ai-chan-sheets",
       "homepage": "",
-      "commit_sha": "171116808adad57f1c0ec347ff50c07d5095676f",
+      "commit_sha": "b998430770222245039fe5eb95824527524290f9",
       "kind": "完整设定板与切片来源",
       "value_for_atlas": "19板；作者原图与推定补全分开，6张预览本轮实际查看。",
       "rights_note": "代码、提示词、角色原图与补全各按来源范围；本轮不加入Release。",
@@ -512,7 +522,13 @@
       ],
       "review_scope": "pinned_repository_text_only",
       "runtime_tested": false,
-      "checked_on": "2026-11-16"
+      "checked_on": "2026-12-08",
+      "previous_snapshots": [
+        {
+          "checked_on": "2026-11-16",
+          "commit_sha": "171116808adad57f1c0ec347ff50c07d5095676f"
+        }
+      ]
     },
     {
       "id": "project-ferngherng-pose",
@@ -636,7 +652,7 @@
       "repository": "wytyKen/awesome-whale-girl",
       "url": "https://github.com/wytyKen/awesome-whale-girl",
       "homepage": "",
-      "commit_sha": "5b08b677101ec90b8ba67a0722c2cf4299c47e2b",
+      "commit_sha": "5c6880d341a89dfe631523c7446170c522f366bb",
       "git_tree_sha": "fcc8f817ca0a9ebb042e300e0bbbfcd42eb80615",
       "kind": "社区生态精选总清单（Awesome List）",
       "value_for_atlas": "系统归类鲸鱼娘素材、人设、记忆、QQ/微信/B站生活、桌宠、语音及反制工具，已收录于 Awesome DeepSeek Harness，是发现大肥鱼生态项目的一级社区目录。",
@@ -650,7 +666,13 @@
       ],
       "review_scope": "public_readme_and_commit_sha",
       "runtime_tested": false,
-      "checked_on": "2026-12-01"
+      "checked_on": "2026-12-08",
+      "previous_snapshots": [
+        {
+          "checked_on": "2026-12-01",
+          "commit_sha": "5b08b677101ec90b8ba67a0722c2cf4299c47e2b"
+        }
+      ]
     },
     {
       "id": "project-wzc520pyfm-gen-ai-pose-image",
@@ -756,6 +778,106 @@
       "review_scope": "public_github_metadata_and_commit_sha",
       "runtime_tested": false,
       "checked_on": "2026-12-01"
+    },
+    {
+      "id": "project-fuzhu-ai-chan-designs",
+      "repository": "fuzhu-ai-chan/ai-chan-designs",
+      "url": "https://github.com/fuzhu-ai-chan/ai-chan-designs",
+      "homepage": "",
+      "commit_sha": "16b49c42735c7140c98a2c81cb42c6887bc2e7c1",
+      "git_tree_sha": "bb0a942a1d71ddd0118b5a388e3f6a59fbf4a6a8",
+      "kind": "原创 AI 娘角色设定与标准物料仓库（19 角色＋7 衍生族）",
+      "value_for_atlas": "@甶丶官方仓库，提供 MOSS/点点/蚂蚁百灵/云知声/MiniMax/Muse/混元/StepFun/Nemotron/Gemma 等 14 个已有角色及 WorkBuddy/Mercury/Amazon Ergo/HappyWan/MiniCPM 5 个新角色的 13–26 张满编标准物料包与设定文档。",
+      "rights_note": "作者明示采用 CC BY-NC-SA 4.0（署名-非商业-相同方式共享），图片带右下角水印；本库仅登记仓库外链与固定提交，未搬运原图文件。",
+      "character_ids": [
+        "moss-image",
+        "mimo",
+        "longcat",
+        "diandian",
+        "codex",
+        "ant-ling",
+        "unisound-u2",
+        "mai",
+        "hunyuan",
+        "stepfun",
+        "minimax",
+        "muse",
+        "nemotron",
+        "gemma"
+      ],
+      "local_asset_ids": [],
+      "source_ids": [
+        "src-7d8fe7beba"
+      ],
+      "review_scope": "public_readme_and_commit_sha",
+      "runtime_tested": false,
+      "checked_on": "2026-12-08"
+    },
+    {
+      "id": "project-aembers-gemineko-hive",
+      "repository": "AEmbers/gemineko-hive",
+      "url": "https://github.com/AEmbers/gemineko-hive",
+      "homepage": "",
+      "commit_sha": "c43f21113d1d93fd04ef9a96f95c2efbbd2b7dfb",
+      "git_tree_sha": "aa8334b40e3e72aaf5506c6116bea650637817cf",
+      "kind": "Antigravity Swarm 面板 AI 娘美化插件",
+      "value_for_atlas": "「基米窝」，提供 AI 娘宇宙与全员哈基米双模式、高清 Q 版与 32×32 像素素材的 Swarm 面板主题插件。",
+      "rights_note": "README 标注代码 MIT、美术 CC BY-NC-SA 4.0；本库仅登记外链与固定提交，未实测运行。",
+      "character_ids": [
+        "gemini",
+        "deepseek",
+        "claude",
+        "gpt"
+      ],
+      "local_asset_ids": [],
+      "source_ids": [
+        "src-1f6ab9cd26"
+      ],
+      "review_scope": "public_readme_and_commit_sha",
+      "runtime_tested": false,
+      "checked_on": "2026-12-08"
+    },
+    {
+      "id": "project-lmy414-bluedafeiyu",
+      "repository": "lmy414/bluedafeiyu",
+      "url": "https://github.com/lmy414/bluedafeiyu",
+      "homepage": "https://蓝色大肥鱼.com",
+      "commit_sha": "21efc69f49042def67dce6fe0b4c122915783c71",
+      "git_tree_sha": "bf7d31d5be97277be633afdc0a240d93e1936e50",
+      "kind": "蓝色大肥鱼插画表情包站开源源码",
+      "value_for_atlas": "对应蓝色大肥鱼社区图库站点的前端与归档源码，便于了解社区表情与投稿目录结构。",
+      "rights_note": "代码采用 MIT 许可；站点收录的社区二创图片遵循各自作者授权，本库仅登记外链。",
+      "character_ids": [
+        "deepseek"
+      ],
+      "local_asset_ids": [],
+      "source_ids": [
+        "src-99077e2414"
+      ],
+      "review_scope": "public_github_metadata_and_commit_sha",
+      "runtime_tested": false,
+      "checked_on": "2026-12-08"
+    },
+    {
+      "id": "project-merzlin-dsh-pet-indesktop",
+      "repository": "MerZlin/dsh-pet-indesktop",
+      "url": "https://github.com/MerZlin/dsh-pet-indesktop",
+      "homepage": "",
+      "commit_sha": "34d810b1eadd98d00e7cb9b3b51428a45b5bf03e",
+      "git_tree_sha": "fd594b948c690dd1a0fac0b7c4841cf857c7f203",
+      "kind": "跨平台透明大肥鱼桌面宠物",
+      "value_for_atlas": "高星跨平台（Windows/Linux/macOS）透明桌面大肥鱼宠物项目（★3,443），基于 dsh-pet 扩展桌面交互功能。",
+      "rights_note": "代码声明 MIT 许可；附属二创美术授权需另核，本库仅登记公开外链与固定提交。",
+      "character_ids": [
+        "deepseek"
+      ],
+      "local_asset_ids": [],
+      "source_ids": [
+        "src-87a041630d"
+      ],
+      "review_scope": "public_github_metadata_and_commit_sha",
+      "runtime_tested": false,
+      "checked_on": "2026-12-08"
     }
   ]
 }

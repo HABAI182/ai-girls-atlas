@@ -1,5 +1,5 @@
 {
-  "checked_on": "2026-12-01",
+  "checked_on": "2026-12-08",
   "relations": [
     {
       "id": "roommates-ds-gpt",
@@ -631,6 +631,55 @@
       "source_ids": [
         "src-99666c1ca8",
         "src-6e0565049a"
+      ]
+    },
+    {
+      "id": "s9540033-mistral-grok-baguette",
+      "character_ids": [
+        "mistral",
+        "grok"
+      ],
+      "other_participants": [],
+      "relation": "小恶魔 Grok 惹事后被 Mistral 举法棍剑狠抽的喜剧互动",
+      "series": "一只摸鱼的可莉·合集·AI娘人设（第 13 集）",
+      "video_id": "BV1VaCczpEyv",
+      "url": "https://www.bilibili.com/video/BV1VaCczpEyv/",
+      "seconds": [
+        120,
+        141
+      ],
+      "evidence": "02:00 字幕称“罪魁祸首往往是小恶魔 Grok”，02:21 展示 Mistral 手持法棍追抽 Grok 的同人插画。",
+      "scope": "observed_visual_and_subtitles",
+      "canon_status": "仅适用于《合集·AI娘人设》第 13 集单作者整理，不外推为全社区共通设定。",
+      "source_ids": [
+        "src-a3c843091e"
+      ]
+    },
+    {
+      "id": "quiz-gemini-deepseek-qwen",
+      "character_ids": [
+        "gemini",
+        "deepseek",
+        "qwen"
+      ],
+      "other_participants": [
+        "glm",
+        "claude"
+      ],
+      "relation": "Gemini 主持猜图综艺、Q 版大肥鱼与千问大小姐同台竞猜",
+      "series": "路过の曳川ya·猜图挑战",
+      "video_id": "BV1FPkXzzEP6",
+      "url": "https://www.bilibili.com/video/BV1FPkXzzEP6/",
+      "seconds": [
+        2,
+        35,
+        44
+      ],
+      "evidence": "00:02 与 00:35 可见 Gemini 持话筒在倒计时牌下主持，00:02/00:44 分别采访 Q 版 DeepSeek 与 Q 版千问作答，题目含 GLM 与 Claude 画面。",
+      "scope": "observed_visual_and_subtitles",
+      "canon_status": "仅适用于该竖屏综艺动画短片，不外推为固定设定。",
+      "source_ids": [
+        "src-3bd7880293"
       ]
     }
   ]

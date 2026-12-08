@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "checked_on": "2026-12-01",
+  "checked_on": "2026-12-08",
   "setting_id": "atlas-ensemble-v1",
   "scope": "人设资料索引：作者设定摘要与本库原创工作草案分别标记；作者造型、社区印象和真实产品采样分开。",
   "dialogue_origin": "全部117句均为本库原创示范，不是模型实测、视频逐字稿或社区通用原设。",
@@ -936,6 +936,12 @@
           "source_id": "src-45cae556eb",
           "scope": "AI Model Musume独立文字企划",
           "summary": "该版本偏独立、利落的工程角色。"
+        },
+        {
+          "author": "一只摸鱼的可莉",
+          "source_id": "src-a3c843091e",
+          "scope": "《合集·AI娘人设》第 13 集（2026-12-08，单作者整理）",
+          "summary": "以红白裙橘金发法式猫娘形象展开：在老家一带面包销量好（Le Chat）、推新品低调、标志武器为剑柄镶法棍的「法棍剑」，常因 Grok 惹事而拿法棍狠抽 Grok；评论区另补“法式吃货”互动印象。"
         }
       ],
       "product_basis": [

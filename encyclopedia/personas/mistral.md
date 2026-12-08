@@ -42,3 +42,7 @@
 选择角色页中的一个作者版本再使用；本库原创口吻不反向归给视觉原作者。
 
 [真实对话样本的当前状态与记录格式](real-dialogue-samples.md)。
+
+## 《AI娘人设》合集与评论区补充（2026-12-08）
+
+一只摸鱼的可莉《AI娘人设讨论之Mistral》（[BV1VaCczpEyv](https://www.bilibili.com/video/BV1VaCczpEyv/)，合集第 13 集）以红白裙橘金发法式猫娘形象展开：Le Chat 在欧洲老家销量高、推出新品一贯低调、标志武器为剑柄镶法棍的「法棍剑」，并常因小恶魔 Grok 惹事而举法棍狠抽 Grok；评论区另补充其聊“晚上吃什么”的法式吃货互动体验。完整抽帧与同周《AI娘的日常05》Mistral 主视角短剧见[12 月首周续更](../../docs/22-dec-2026-releases-fuzhu-designs-and-works-2026-12-08.md#work-bv1vacczpeyv)。

@@ -34,6 +34,8 @@
 
 **[《模型娘物语》全 11 集、高热人设二创与 AI 娘社区站点全景](docs/21-persona-series-lore-and-community-hubs-2026-12-01.md)**新增赎罪利亚《模型娘物语》11 集与 12 条高热人设/科普/官号联动视频抽帧核对（含千问APP 官方《非凡之爱》与官号换千问娘头像、多模型互选闺蜜、PCKCOOL 手绘含元宝），并汇总 `fisharchive.cc`、`aigengtu.com`、`wytyKen/awesome-whale-girl` 等社区站点与 6 个开源项目。
 
+**[2026 年 12 月首周续更：模型发布、@甶丶官方角色库与新二创（12-01 至 12-08）](docs/22-dec-2026-releases-fuzhu-designs-and-works-2026-12-08.md)**收录 Qwen4-35B-A3B、MiniMax M4、FLUX 3.1 Image、DeepInfer/DeepJIT、蚂蚁百灵 Ling-3.2-flash 等 9 条官方动态，补录《AI娘人设》第 13 集 Mistral、《模型娘物语》第 11–12 集与 CC BY 4.0 专属曲合集、2027 AI 娘新春会征稿等 12 条抽帧视频，以及 `@甶丶` 官方角色库 `fuzhu-ai-chan/ai-chan-designs`（19 套满编原设包）。
+
 ## 想找什么
 
 | 目标 | 入口 |
@@ -47,9 +49,9 @@
 ## 当前收录
 
 <!-- generated:stats:start -->
-**54 个角色及关联条目 · 85 份本地参考文件 · 215 条视频 · 767 个来源入口 · 14 组下载素材**
+**54 个角色及关联条目 · 85 份本地参考文件 · 227 条视频 · 801 个来源入口 · 14 组下载素材**
 
-社区印象：17 个角色、95 条记录；另有 117 句本库原创对白。数量口径见[收录统计](docs/collection-status.md)。
+社区印象：18 个角色、100 条记录；另有 117 句本库原创对白。数量口径见[收录统计](docs/collection-status.md)。
 <!-- generated:stats:end -->
 
 社区印象、单作者设定和本库原创创作建议分别标注。视频逐条注明完整观看、抽帧、元数据或评论采样范围；已有研究不等于所有视频均已完整观看或试听。
@@ -58,6 +60,6 @@
 
 原作、具体作者、供应方及文件摘要见[数据入口](data/README.md)和[逐文件署名](THIRD_PARTY_NOTICES.md)。素材沿用各自许可；官方品牌资料以原站入口提供。素材用途和条件见[使用说明](docs/06-rights-and-provenance.md)，声音与图像分别记录。
 
-资料采集日期保存在各条记录；本次目录维护于 **2026-12-01**。[仍待补的内容](docs/07-gaps-and-roadmap.md)保留具体缺口。
+资料采集日期保存在各条记录；本次目录维护于 **2026-12-08**。[仍待补的内容](docs/07-gaps-and-roadmap.md)保留具体缺口。
 
 维护者：修改 JSON 后运行 `python scripts/generate_catalog.py`。提交前检查方法见[维护说明](docs/maintenance.md)。

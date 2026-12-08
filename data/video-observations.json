@@ -1,5 +1,5 @@
 {
-  "checked_on": "2026-12-01",
+  "checked_on": "2026-12-08",
   "observations": [
     {
       "video_id": "BV1JHhn6qEDU",
@@ -3850,6 +3850,458 @@
       ],
       "page_path": "docs/21-persona-series-lore-and-community-hubs-2026-12-01.md",
       "section_anchor": "work-bv1fn11zsedx"
+    },
+    {
+      "id": "frame-review-BV1VaCczpEyv",
+      "video_id": "BV1VaCczpEyv",
+      "source_id": "src-a3c843091e",
+      "title": "AI娘人设讨论之Mistral",
+      "classification": "社区人设口播整理（Mistral，第 13 集）",
+      "review_scope": "抽看 P1 画面联系表（8 帧定格采样）并核对简介与高赞热评；未完整连续播放",
+      "audio_scope": "metadata_only",
+      "reviewed_part": {
+        "page": 1,
+        "cid": 44277500110,
+        "part_duration_seconds": 172
+      },
+      "observed_evidence": [
+        {
+          "second": 27,
+          "observation": "四格漫呈现 Le Chat 手机端「14天100万下载」，字幕称其面包在老家一带销量很好。"
+        },
+        {
+          "second": 48,
+          "observation": "四格漫回顾 Mistral 推出新品低调，与 Llama 2 等角色同框。"
+        },
+        {
+          "second": 96,
+          "observation": "局部特写红白裙下剑柄镶嵌整根法棍的「法棍剑」。"
+        },
+        {
+          "second": 141,
+          "observation": "双人插画呈现 Mistral 举法棍抽打小恶魔 Grok 的跨角色互动。"
+        }
+      ],
+      "limits": [
+        "仅抽看 P1 8 帧定格联系表并核对简介与公开热评，未作音频试听。",
+        "视频中对人物性格、剧情或行业事件的演绎仅代表该作者视角，不外推为官方事实。"
+      ],
+      "page_path": "docs/22-dec-2026-releases-fuzhu-designs-and-works-2026-12-08.md",
+      "section_anchor": "work-bv1vacczpeyv"
+    },
+    {
+      "id": "frame-review-BV1TYkCzZEjs",
+      "video_id": "BV1TYkCzZEjs",
+      "source_id": "src-83a2b2c9fb",
+      "title": "为什么R1时刻没再复刻，DeepSeek的地位却依旧不减？【模型娘物语-11】",
+      "classification": "物语风模型史与拟人叙事（DeepSeek，第 11 集）",
+      "review_scope": "抽看 P1 画面联系表（8 帧定格采样）并核对简介与高赞热评；未完整连续播放",
+      "audio_scope": "metadata_only",
+      "reviewed_part": {
+        "page": 1,
+        "cid": 44137646668,
+        "part_duration_seconds": 901
+      },
+      "observed_evidence": [
+        {
+          "second": 36,
+          "observation": "黑底大字卡「英伟达跌约 17% / 一天蒸发约 5890 亿美元」。"
+        },
+        {
+          "second": 504,
+          "observation": "持笛 Kimi 立绘讨论榜单排名，随后 `10:30` GLM 狐娘提及论文摘要中的 DSA。"
+        },
+        {
+          "second": 738,
+          "observation": "海边黑白背景下 DeepSeek 鲸鱼娘张开双臂介绍 V4 Pro 与 Flash 双版本。"
+        },
+        {
+          "second": 837,
+          "observation": "剧场屏幕字幕对比百度在 Hugging Face 开源数量从零到一百多个。"
+        }
+      ],
+      "limits": [
+        "仅抽看 P1 8 帧定格联系表并核对简介与公开热评，未作音频试听。",
+        "视频中对人物性格、剧情或行业事件的演绎仅代表该作者视角，不外推为官方事实。"
+      ],
+      "page_path": "docs/22-dec-2026-releases-fuzhu-designs-and-works-2026-12-08.md",
+      "section_anchor": "work-bv1tykczzejs"
+    },
+    {
+      "id": "frame-review-BV1vykZz2ELP",
+      "video_id": "BV1vykZz2ELP",
+      "source_id": "src-9a6ca74444",
+      "title": "科普DeepSeek所谓的0813到底是什么？让人气笑的模型发布！【模型娘物语-12】",
+      "classification": "物语风模型史与拟人叙事（DeepSeek 0813，第 12 集）",
+      "review_scope": "抽看 P1 画面联系表（8 帧定格采样）并核对简介与高赞热评；未完整连续播放",
+      "audio_scope": "metadata_only",
+      "reviewed_part": {
+        "page": 1,
+        "cid": 44275990694,
+        "part_duration_seconds": 1085
+      },
+      "observed_evidence": [
+        {
+          "second": 43,
+          "observation": "黑白栈桥上出现标注「Flash · 妹妹」的小号鲸鱼娘。"
+        },
+        {
+          "second": 173,
+          "observation": "2026 年 7 月日历划满红叉，字幕追问七月中旬正式版去向。"
+        },
+        {
+          "second": 607,
+          "observation": "DeepSeek 鲸鱼娘站在定价板（`$1.1` 至 `$0.3`）前，随后 `12:39` 与 Flash 妹妹同框。"
+        },
+        {
+          "second": 1009,
+          "observation": "红底巨字「高峰时段·输出 9 × 4.5 元/百万 tokens」配鲸鱼娘正面立绘。"
+        }
+      ],
+      "limits": [
+        "仅抽看 P1 8 帧定格联系表并核对简介与公开热评，未作音频试听。",
+        "视频中对人物性格、剧情或行业事件的演绎仅代表该作者视角，不外推为官方事实。"
+      ],
+      "page_path": "docs/22-dec-2026-releases-fuzhu-designs-and-works-2026-12-08.md",
+      "section_anchor": "work-bv1vykzz2elp"
+    },
+    {
+      "id": "frame-review-BV1sby6zDEKY",
+      "video_id": "BV1sby6zDEKY",
+      "source_id": "src-5ce55bac49",
+      "title": "模型娘专属曲合集",
+      "classification": "CC BY 4.0 开源角色专属进行曲合集（9 首）",
+      "review_scope": "抽看 P1 画面联系表（8 帧定格采样）并核对简介与高赞热评；未完整连续播放",
+      "audio_scope": "metadata_only",
+      "reviewed_part": {
+        "page": 1,
+        "cid": 43908664574,
+        "part_duration_seconds": 1013
+      },
+      "observed_evidence": [
+        {
+          "second": 40,
+          "observation": "曲目 `01/09 基米进行曲（Gemini娘·基米）`配动态音频波形与立绘卡。"
+        },
+        {
+          "second": 162,
+          "observation": "曲目 `02/09 星乃进行曲（GPT娘·星乃）`配白龙娘立绘与波形。"
+        },
+        {
+          "second": 425,
+          "observation": "曲目 `04/09 梁文锋进行曲`与前后鲸鱼/千问/Grok/GLM 进行曲保持统一版式。"
+        },
+        {
+          "second": 942,
+          "observation": "曲目 `09/09 Kimi进行曲`收尾，全片简介明确采用 CC BY 4.0 开源。"
+        }
+      ],
+      "limits": [
+        "仅抽看 P1 8 帧定格联系表并核对简介与公开热评，未作音频试听。",
+        "视频中对人物性格、剧情或行业事件的演绎仅代表该作者视角，不外推为官方事实。"
+      ],
+      "page_path": "docs/22-dec-2026-releases-fuzhu-designs-and-works-2026-12-08.md",
+      "section_anchor": "work-bv1sby6zdeky"
+    },
+    {
+      "id": "frame-review-BV1C2k1zoEhG",
+      "video_id": "BV1C2k1zoEhG",
+      "source_id": "src-e78c6d36ad",
+      "title": "2027年AI娘新春会征稿",
+      "classification": "大型社区共创活动征稿宣传片",
+      "review_scope": "抽看 P1 画面联系表（8 帧定格采样）并核对简介与高赞热评；未完整连续播放",
+      "audio_scope": "metadata_only",
+      "reviewed_part": {
+        "page": 1,
+        "cid": 44134172111,
+        "part_duration_seconds": 198
+      },
+      "observed_evidence": [
+        {
+          "second": 7,
+          "observation": "红西装梁文锋被封在带「恭喜发财」条幅的冰块中，周围围满 Q 版鲸鱼娘。"
+        },
+        {
+          "second": 55,
+          "observation": "Q 版鲸鱼娘戴耳机操作专业电影摄影机，字幕称「桃莉老师」。"
+        },
+        {
+          "second": 110,
+          "observation": "暗调走廊内 DeepSeek 鲸鱼娘与 Claude 大小姐同框。"
+        },
+        {
+          "second": 162,
+          "observation": "鲸鱼娘踏巨浪冲向华丽剧场舞台，呼吁社区画师、剪辑与配音加入 2027 新春会。"
+        }
+      ],
+      "limits": [
+        "仅抽看 P1 8 帧定格联系表并核对简介与公开热评，未作音频试听。",
+        "视频中对人物性格、剧情或行业事件的演绎仅代表该作者视角，不外推为官方事实。"
+      ],
+      "page_path": "docs/22-dec-2026-releases-fuzhu-designs-and-works-2026-12-08.md",
+      "section_anchor": "work-bv1c2k1zoehg"
+    },
+    {
+      "id": "frame-review-BV1J5k1zUEas",
+      "video_id": "BV1J5k1zUEas",
+      "source_id": "src-58b2186ddf",
+      "title": "千问大小姐转正胜利结算",
+      "classification": "千问官号认领转正胜利结算短片",
+      "review_scope": "抽看 P1 画面联系表（8 帧定格采样）并核对简介与高赞热评；未完整连续播放",
+      "audio_scope": "metadata_only",
+      "reviewed_part": {
+        "page": 1,
+        "cid": 44142956307,
+        "part_duration_seconds": 62
+      },
+      "observed_evidence": [
+        {
+          "second": 2,
+          "observation": "先以大肥鱼表情包及搜索页对比呈现民间二创阶段。"
+        },
+        {
+          "second": 9,
+          "observation": "叠入豆包捧书「如何最直白最不绕弯子地说人话」梗图。"
+        },
+        {
+          "second": 26,
+          "observation": "切出千问官方蓝紫 Logo 与挥扇 Q 版千问大小姐立绘。"
+        },
+        {
+          "second": 43,
+          "observation": "Q 版千问娘脚踏地球张臂，配大字「我来拆墙！」「你的问题，我的地基！」。"
+        }
+      ],
+      "limits": [
+        "仅抽看 P1 8 帧定格联系表并核对简介与公开热评，未作音频试听。",
+        "视频中对人物性格、剧情或行业事件的演绎仅代表该作者视角，不外推为官方事实。"
+      ],
+      "page_path": "docs/22-dec-2026-releases-fuzhu-designs-and-works-2026-12-08.md",
+      "section_anchor": "work-bv1j5k1zueas"
+    },
+    {
+      "id": "frame-review-BV1FPkXzzEP6",
+      "video_id": "BV1FPkXzzEP6",
+      "source_id": "src-3bd7880293",
+      "title": "图片里的是什么？大肥鱼和千问大小姐的猜图挑战！",
+      "classification": "多角色竖屏猜图综艺动画",
+      "review_scope": "抽看 P1 画面联系表（8 帧定格采样）并核对简介与高赞热评；未完整连续播放",
+      "audio_scope": "metadata_only",
+      "reviewed_part": {
+        "page": 1,
+        "cid": 44254888068,
+        "part_duration_seconds": 63
+      },
+      "observed_evidence": [
+        {
+          "second": 2,
+          "observation": "Gemini 持话筒站在倒计时牌下，Q 版 DeepSeek 面对龙尾线索图作答。"
+        },
+        {
+          "second": 10,
+          "observation": "画面切出端着一篮鸡蛋的 Q 版 GLM 狐娘。"
+        },
+        {
+          "second": 17,
+          "observation": "题目板更换为 Claude 立绘，Gemini 继续采访 Q 版大肥鱼。"
+        },
+        {
+          "second": 44,
+          "observation": "Q 版千问大小姐持扇接过话筒作答，尾帧 `00:58` 为三只迷你鲸鱼小人。"
+        }
+      ],
+      "limits": [
+        "仅抽看 P1 8 帧定格联系表并核对简介与公开热评，未作音频试听。",
+        "视频中对人物性格、剧情或行业事件的演绎仅代表该作者视角，不外推为官方事实。"
+      ],
+      "page_path": "docs/22-dec-2026-releases-fuzhu-designs-and-works-2026-12-08.md",
+      "section_anchor": "work-bv1fpkxzzep6"
+    },
+    {
+      "id": "frame-review-BV1LQktz8Eva",
+      "video_id": "BV1LQktz8Eva",
+      "source_id": "src-c492b637cd",
+      "title": "游戏通关许愿星与猫猫又活了一天【AI娘的日常05】",
+      "classification": "AI 生成剧情向连载短剧（Mistral 主视角）",
+      "review_scope": "抽看 P1 画面联系表（8 帧定格采样）并核对简介与高赞热评；未完整连续播放",
+      "audio_scope": "metadata_only",
+      "reviewed_part": {
+        "page": 1,
+        "cid": 44178082750,
+        "part_duration_seconds": 441
+      },
+      "observed_evidence": [
+        {
+          "second": 17,
+          "observation": "红白裙橘发猫娘 Mistral 在雨巷触碰水龙头，随后 `01:10` 出现在工地旁。"
+        },
+        {
+          "second": 123,
+          "observation": "紫发 Gemini 猫娘抓绳跃过地下铁轨。"
+        },
+        {
+          "second": 246,
+          "observation": "戴细框眼镜的橙发 Claude 在餐厅卡座讲述「由星星组成的权杖」。"
+        },
+        {
+          "second": 410,
+          "observation": "片尾制作名单注明「模型：MiniMax H3 INT8」，Mistral 在车厢打盹、宽檐帽内躺着两只小猫。"
+        }
+      ],
+      "limits": [
+        "仅抽看 P1 8 帧定格联系表并核对简介与公开热评，未作音频试听。",
+        "视频中对人物性格、剧情或行业事件的演绎仅代表该作者视角，不外推为官方事实。"
+      ],
+      "page_path": "docs/22-dec-2026-releases-fuzhu-designs-and-works-2026-12-08.md",
+      "section_anchor": "work-bv1lqktz8eva"
+    },
+    {
+      "id": "frame-review-BV181kQzQEKg",
+      "video_id": "BV181kQzQEKg",
+      "source_id": "src-899b0af00c",
+      "title": "口袋里的千问小姐Qwen4-35B手机端(安卓)流式推理引擎",
+      "classification": "Qwen4-35B 安卓手机端流式推理技术演示",
+      "review_scope": "抽看 P1 画面联系表（8 帧定格采样）并核对简介与高赞热评；未完整连续播放",
+      "audio_scope": "metadata_only",
+      "reviewed_part": {
+        "page": 1,
+        "cid": 44256004331,
+        "part_duration_seconds": 978
+      },
+      "observed_evidence": [
+        {
+          "second": 39,
+          "observation": "开篇手机模型内嵌 ZipZipPipe 千问娘立绘，标题「把模型带出桌面 35B Qwen4-A3B / 骁龙移动端」。"
+        },
+        {
+          "second": 156,
+          "observation": "实测卡片显示 `5.10 token/s`、峰值 RSS `8.7 GiB`（5GB 专家缓存 + Hexagon NPU 卸载）。"
+        },
+        {
+          "second": 273,
+          "observation": "图解 `10,986 MiB` 单个 `IQ4_NL` PLE 张量体积与 `06:50` 虚拟地址按需换页机制。"
+        },
+        {
+          "second": 909,
+          "observation": "四轮实测柱状图对比 NPU 宽批（23.38s）与 CPU（29.83s）。"
+        }
+      ],
+      "limits": [
+        "仅抽看 P1 8 帧定格联系表并核对简介与公开热评，未作音频试听。",
+        "视频中对人物性格、剧情或行业事件的演绎仅代表该作者视角，不外推为官方事实。"
+      ],
+      "page_path": "docs/22-dec-2026-releases-fuzhu-designs-and-works-2026-12-08.md",
+      "section_anchor": "work-bv181kqzqekg"
+    },
+    {
+      "id": "frame-review-BV1pjkQzrEDu",
+      "video_id": "BV1pjkQzrEDu",
+      "source_id": "src-2731f5b09f",
+      "title": "AI娘的11月总结",
+      "classification": "竖屏群像动态漫画行业月报",
+      "review_scope": "抽看 P1 画面联系表（8 帧定格采样）并核对简介与高赞热评；未完整连续播放",
+      "audio_scope": "metadata_only",
+      "reviewed_part": {
+        "page": 1,
+        "cid": 44257708920,
+        "part_duration_seconds": 39
+      },
+      "observed_evidence": [
+        {
+          "second": 1,
+          "observation": "GPT-6.2 Astra 登场与 `00:10` 算力过载降幅 -40% 蒸汽筒漫画。"
+        },
+        {
+          "second": 16,
+          "observation": "Gemini 4 登场与 DeepSeek、小 GPT 同框。"
+        },
+        {
+          "second": 27,
+          "observation": "Grok 500kV 高压接入导致 `1.21 GW` 全网过载停电黑屏笑点。"
+        },
+        {
+          "second": 36,
+          "observation": "尾屏展示 11.25 OpenRouter 榜首 DeepSeek V4.1 Flash，众 AI 娘同框收尾。"
+        }
+      ],
+      "limits": [
+        "仅抽看 P1 8 帧定格联系表并核对简介与公开热评，未作音频试听。",
+        "视频中对人物性格、剧情或行业事件的演绎仅代表该作者视角，不外推为官方事实。"
+      ],
+      "page_path": "docs/22-dec-2026-releases-fuzhu-designs-and-works-2026-12-08.md",
+      "section_anchor": "work-bv1pjkqzredu"
+    },
+    {
+      "id": "frame-review-BV1MRkdzwEhq",
+      "video_id": "BV1MRkdzwEhq",
+      "source_id": "src-973e5f15cf",
+      "title": "大肥鱼唱《红日》纯享版",
+      "classification": "QQ 群聊机器人翻唱实录",
+      "review_scope": "抽看 P1 画面联系表（8 帧定格采样）并核对简介与高赞热评；未完整连续播放",
+      "audio_scope": "metadata_only",
+      "reviewed_part": {
+        "page": 1,
+        "cid": 44268847288,
+        "part_duration_seconds": 286
+      },
+      "observed_evidence": [
+        {
+          "second": 11,
+          "observation": "手机 QQ 聊天界面录屏显示大肥鱼人格机器人回复「《红日》，李克勤原唱，本鱼懂的。」并发送语音条。"
+        },
+        {
+          "second": 80,
+          "observation": "持续展示聊天语音播放界面与下方鲸鱼娘表情包，未作实际音频试听。"
+        },
+        {
+          "second": 265,
+          "observation": "尾段维持同一录屏构图结束。"
+        }
+      ],
+      "limits": [
+        "仅抽看 P1 8 帧定格联系表并核对简介与公开热评，未作音频试听。",
+        "视频中对人物性格、剧情或行业事件的演绎仅代表该作者视角，不外推为官方事实。"
+      ],
+      "page_path": "docs/22-dec-2026-releases-fuzhu-designs-and-works-2026-12-08.md",
+      "section_anchor": "work-bv1mrkdzwehq"
+    },
+    {
+      "id": "frame-review-BV17HkfzHETR",
+      "video_id": "BV17HkfzHETR",
+      "source_id": "src-75fbba5716",
+      "title": "【AI旮旯给木】如何攻略千问大小姐",
+      "classification": "开源视觉小说引擎（AnimaVN）千问攻略演示",
+      "review_scope": "抽看 P1 画面联系表（8 帧定格采样）并核对简介与高赞热评；未完整连续播放",
+      "audio_scope": "metadata_only",
+      "reviewed_part": {
+        "page": 1,
+        "cid": 44271471698,
+        "part_duration_seconds": 359
+      },
+      "observed_evidence": [
+        {
+          "second": 14,
+          "observation": "片头打字「被攻略后的千问大小姐 belike」，呈现古风夜景恋爱 CG 与对话气泡。"
+        },
+        {
+          "second": 100,
+          "observation": "花灯古街背景下展示 ZipZipPipe 蓝发千问娘立绘与 AnimaVN 底部对话框。"
+        },
+        {
+          "second": 251,
+          "observation": "切换游船俯身互动 CG，配文「她侧过脸颊，用指尖轻轻点了一下自己右…」。"
+        },
+        {
+          "second": 333,
+          "observation": "尾段再次切入河畔灯火双人 CG 与深情台词。"
+        }
+      ],
+      "limits": [
+        "仅抽看 P1 8 帧定格联系表并核对简介与公开热评，未作音频试听。",
+        "视频中对人物性格、剧情或行业事件的演绎仅代表该作者视角，不外推为官方事实。"
+      ],
+      "page_path": "docs/22-dec-2026-releases-fuzhu-designs-and-works-2026-12-08.md",
+      "section_anchor": "work-bv17hkfzhetr"
     }
   ]
 }
