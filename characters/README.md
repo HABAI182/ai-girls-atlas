@@ -1,10 +1,10 @@
-# 角色与作者版本索引
+# 角色与作者版本图鉴
 
-[看图与快速入口](../README.md) · [社区印象](../encyclopedia/personas/community-impressions.md) · [版本比较](../docs/10-variant-guide.md) · [外部项目目录](../docs/projects.md)
+[首页](../README.md) / **角色图鉴** · [社区印象](../encyclopedia/personas/community-impressions.md) · [版本指南](../docs/10-variant-guide.md) · [开源项目全表](../docs/projects.md)
 
-由 `data/characters.json` 自动生成并按领域分组（组内按资料完整度排序）；同产品的不同作者版本在各角色页分别列出。
+由 `data/characters.json` 自动生成，按领域分为四大类（组内按资料完整度排序）；同产品的不同作者版本在各角色页并列展示。
 
-> **当前状态速览（共 59 条）**：本地图片 **21** · 档案与外链 **14** · 作品线索 **22** · 待补 **2**（Runway、FLUX）
+> **状态速览（共 59 条）**：本地图片 **21** · 档案与外链 **14** · 作品线索 **22** · 待补 **2**（Runway、FLUX）
 
 ## 一、通用与多模态大模型 / 对话产品（36）
 

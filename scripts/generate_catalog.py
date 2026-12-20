@@ -153,11 +153,11 @@ def outputs():
     count_lead = sum(c['status'] in ('visual_lead', 'external_work_lead') for c in chars)
     wanted_names = '、'.join(c['name'] for c in chars if c['status'] == 'wanted') or '无'
     index = [
-        '# 角色与作者版本索引', '',
-        '[看图与快速入口](../README.md) · [社区印象](../encyclopedia/personas/community-impressions.md) · '
-        '[版本比较](../docs/10-variant-guide.md) · [外部项目目录](../docs/projects.md)', '',
-        f'由 `data/characters.json` 自动生成并按领域分组（组内按资料完整度排序）；同产品的不同作者版本在各角色页分别列出。', '',
-        f'> **当前状态速览（共 {len(chars)} 条）**：本地图片 **{count_local}** · 档案与外链 **{count_profile}** · '
+        '# 角色与作者版本图鉴', '',
+        '[首页](../README.md) / **角色图鉴** · [社区印象](../encyclopedia/personas/community-impressions.md) · '
+        '[版本指南](../docs/10-variant-guide.md) · [开源项目全表](../docs/projects.md)', '',
+        '由 `data/characters.json` 自动生成，按领域分为四大类（组内按资料完整度排序）；同产品的不同作者版本在各角色页并列展示。', '',
+        f'> **状态速览（共 {len(chars)} 条）**：本地图片 **{count_local}** · 档案与外链 **{count_profile}** · '
         f'作品线索 **{count_lead}** · 待补 **{coverage["wanted_entities"]}**（{wanted_names}）', '',
     ]
     group_titles = [t for t, _ in char_groups] + ['四、平台、社区企划与历史条目']
@@ -208,10 +208,10 @@ def outputs():
         '四、社区导航、表情包与专题研究',
     ]
     p_lines = [
-        '# 外部 GitHub 项目与开源生态目录', '',
-        '[首页](../README.md) · [外部资源总导航](resource-hubs.md) · [角色索引](../characters/README.md) · [数据入口](../data/README.md)', '',
+        '# GitHub 开源项目全表', '',
+        '[首页](../README.md) / [文档中心](README.md) / **GitHub 开源项目全表** · [外部社区发现地图](resource-hubs.md)', '',
         f'由 `data/projects.json` 自动生成，汇总本库已核对固定提交的 **{len(projects)} 个公开 GitHub 仓库**。'
-        '除少数明确声明可再分发许可并登记在 `data/assets.json` 的精选图片外，其余项目仅登记外链与提交哈希，不复制其代码或素材。', '',
+        '除明确声明开放许可并登记在 `data/assets.json` 的精选图片外，其余仓库仅登记外链与提交哈希，不复制其代码或素材。', '',
     ]
     for title in p_titles:
         items = p_buckets[title]

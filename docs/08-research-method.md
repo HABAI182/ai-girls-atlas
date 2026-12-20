@@ -50,3 +50,11 @@ lmy414的作品数为固定`works.json`中的记录数；不是逐图检查后�
 ## 2026-10-21视频专题
 
 新增23篇抽帧案例，区分21篇AI娘作品与2篇相关制作方法。短片通常每秒生成1帧后抽选联系表查看，部分补看独立原帧；手工长片为60秒间隔。未连续完整播放，全部音频未试听。案例记录分P、时间点、可见观察、作者自述与编者提炼，见[视频栏目](../videos/README.md)及[video-studies.json](../data/video-studies.json)。正文发布原创分析和原片时间链接，不将研究缓存另作素材包。
+
+## 多平台社区采集与核验规范（2026-12 扩展）
+
+除 B 站与 GitHub 外，后续更新将 **Pixiv、X（Twitter）、Aipictors、韩国社区（DCInside 衍生开源库）及独立社区档案馆** 纳入常规发现渠道（入口汇总见 [外部社区与素材发现地图](resource-hubs.md)）：
+
+- **Pixiv / X / Aipictors**：优先通过标签（`AI娘`、`AI擬人化`、`DeepSeek`、`Claude娘`、`Gemini娘`、`ChatGPT擬人化` 等）与原作者主页交叉核验发布者、作品说明与原图版本；默认只登记外链与视觉要点，**仅在作者明示开放许可（如 CC BY-NC-SA 4.0 / CC0）或通过 Issue/PR 直接授权时**才将原图收入 `assets/` 并留存上游许可文本于 `licenses/upstream/`。
+- **GitHub 开源仓库**：必须记录固定 `commit_sha`（及可选 `git_tree_sha`），区分代码许可与美术许可，不把 MIT 代码许可误推为内嵌图片许可。
+- **社区评论与视频**：视频抽帧联系表统一标注 `audio_scope: "metadata_only"`，不把画面观察写成音频试听；公开评论楼层保留 `#reply<rpid>` 定位并区分作者自述、读者讨论与官方事实。

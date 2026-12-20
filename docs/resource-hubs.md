@@ -1,61 +1,76 @@
-# 外部资源、仓库与社区总导航
+# 外部社区、图库与素材发现地图
 
-把分散在各期续更里的核心外部资源集中归类，方便直接找**角色原设、社区图库、B 站合集、桌宠/Live2D 工具与跨语种资料**。本页仅提供外链导航，具体许可协议与固定提交以各上游原页及 [data/projects.json](../data/projects.json) 为准。
+[首页](../README.md) / [文档导航](README.md) / **外部社区与素材发现地图**
+
+集中整理跨平台寻找 **AI 娘原设、设定板、同人插画、视频合集与桌宠/Live2D 开源生态** 的公开入口。本页仅提供发现导航；具体许可协议与固定提交以各原页及 [GitHub 开源项目全表（docs/projects.md）](projects.md) 为准。
 
 ---
 
-## 一、角色设定板与原画仓库
+## 一、插画与多语种创作社区（Pixiv / X / Aipictors / 韩国社区）
 
-| 仓库 | 作者/维护者 | 协议 | 特点与收录范围 |
+> **素材合规提示**：插画社区作品默认受作者版权保护，仅可作外链参考与视觉研究；如需收入本库 `assets/` 或用于二次创作分发，须确认作者明确的开放许可（如 CC BY-NC-SA 4.0 / CC0）或直接授权（例见 [Issue #1](https://github.com/HABAI182/ai-girls-atlas/issues/1)）。
+
+| 平台 | 检索标签 / 社区入口 | 特色与已核验代表 |
+| --- | --- | --- |
+| **Pixiv** | [`#AI娘`](https://www.pixiv.net/tags/AI%E5%A8%98/artworks)（430+） · [`#AI擬人化`](https://www.pixiv.net/tags/AI%E6%93%AC%E4%BA%BA%E5%8C%96/artworks)（190+） · [`#DeepSeek`](https://www.pixiv.net/tags/DeepSeek/artworks)（1,600+） · [`#Claude娘`](https://www.pixiv.net/tags/Claude%E5%A8%98/artworks) · [`#Gemini娘`](https://www.pixiv.net/tags/Gemini%E5%A8%98/artworks) · [`#ChatGPT擬人化`](https://www.pixiv.net/tags/ChatGPT%E6%93%AC%E4%BA%BA%E5%8C%96/artworks) | 东亚核心同人插画与设定首发地；已核验 [ZipZipPipe 合集 `148186519`](https://www.pixiv.net/artworks/148186519)、[ReiYuki Gemini `153130259`](https://www.pixiv.net/artworks/153130259)、[`@甶丶` 主页 `72492206`](https://www.pixiv.net/users/72492206) |
+| **Aipictors** | AI 创作社区专题检索 | 日本 AI 拟人独立分支来源（如 Yellow Friday 的 [DALL·E 3](../characters/dalle3/README.md) 与 [Nano Banana 2 五人组](../characters/nano-banana/README.md)） |
+| **X / Twitter** | 创作者账号与话题（如 `@geminichanai`、`#AI擬人化`、`#GeminiChan`） | 日英双语独立角色更新、四格漫画与官方账号互动第一现场 |
+| **韩国 DCInside 衍生库** | [`nonunsaram/ai-chan-sheets-kr`](https://github.com/nonunsaram/ai-chan-sheets-kr) | 整理自韩国 DCInside 特异点画廊的四主角统一画风设定板与 143 张 PNG（**CC0-1.0**） |
+| **中文社区与贴吧** | 百度贴吧、LINUX DO、知乎相关话题 | 社区刻板印象、版本考据与原创角色讨论 |
+
+---
+
+## 二、GitHub 设定板与角色原画仓库
+
+> 全部 44 个已核对提交的公开仓库完整清单见 **[docs/projects.md](projects.md)**（由 `data/projects.json` 自动生成）。以下精选最常用的设定源头：
+
+| 仓库 | 维护者 | 协议 | 收录范围 |
 | --- | --- | --- | --- |
-| [`fuzhu-ai-chan/ai-chan-designs`](https://github.com/fuzhu-ai-chan/ai-chan-designs) | `@甶丶` | CC BY-NC-SA 4.0 | 25 套满编原创 AI 娘设定包（含可灵、MOSS、点点、百灵、U2、WorkBuddy、Mercury、Amazon Ergo、HappyWan、MiniCPM 等），另有 9 族衍生差分与 2026 圣诞限定皮肤区 |
-| [`YukiTojo/Gemini-artwork`](https://github.com/YukiTojo/Gemini-artwork) | ReiYuki (`@YukiTojo`) | CC BY-NC-SA 4.0 | 独立原创 Gemini-chan（ReiYuki ver.）8 张高分辨率设定集（立绘、三视图、Q 版、表情与配件），附完整 SHA-256 清单与第三方元素排除声明（[Issue #1](https://github.com/HABAI182/ai-girls-atlas/issues/1) 直接授权） |
+| [`fuzhu-ai-chan/ai-chan-designs`](https://github.com/fuzhu-ai-chan/ai-chan-designs) | `@甶丶` | CC BY-NC-SA 4.0 | 25 套满编原创 AI 娘设定包（含可灵、MOSS、点点、百灵、U2、WorkBuddy、Mercury、Amazon Ergo、HappyWan、MiniCPM 等）+ 9 族衍生差分 + 限定皮肤区 |
+| [`YukiTojo/Gemini-artwork`](https://github.com/YukiTojo/Gemini-artwork) | ReiYuki (`@YukiTojo`) | CC BY-NC-SA 4.0 | 独立原创 Gemini-chan（ReiYuki ver.）8 张高分辨率设定集，附 SHA-256 清单与第三方权利排除声明 |
+| [`nonunsaram/ai-chan-sheets-kr`](https://github.com/nonunsaram/ai-chan-sheets-kr) | nonunsaram | CC0-1.0 | 韩国社区四主角（Claude、Gemini、GPT、Grok）设定板与 143 张独立 PNG |
 | [`lmy414/ai-chan-sheets`](https://github.com/lmy414/ai-chan-sheets) | lmy414 | 见原仓库 | 19 套常见 AI 娘设定板汇总 |
-| [`lmy414/ai-girl-stickers`](https://github.com/lmy414/ai-girl-stickers) | lmy414 | 见原仓库 | 表情包与衍生贴纸合集（最初六大重点来源之一） |
-| [`nonunsaram/ai-chan-sheets-kr`](https://github.com/nonunsaram/ai-chan-sheets-kr) | nonunsaram | CC0-1.0 | 韩国社区四主角（Claude、Gemini、GPT、Grok）143 张设定图与 25 份设定板 |
-| [`shuaizenge/ai-girls`](https://github.com/shuaizenge/ai-girls) | shuaizenge | 见原仓库 | 早期主流形象与预览图汇总（本库首页缩略图上游） |
-| [`TreapGoGo/deepseek-whale-girl`](https://github.com/TreapGoGo/deepseek-whale-girl) | TreapGoGo | 见原仓库 | DeepSeek 鲸鱼娘精选资产、Release 打包与多图汇总 |
-| [`saya-ch/model-muses`](https://github.com/saya-ch/model-muses) | saya-ch | 见原仓库 | 跨模型拟人角色资料与作品合集 |
+| [`shuaizenge/ai-girls`](https://github.com/shuaizenge/ai-girls) | shuaizenge | 见原仓库 | 早期主流形象与预览图汇总 |
+| [`TreapGoGo/deepseek-whale-girl`](https://github.com/TreapGoGo/deepseek-whale-girl) | TreapGoGo | 见原仓库 | DeepSeek 鲸鱼娘精选资产、Release 与多图汇总 |
+| [`saya-ch/model-muses`](https://github.com/saya-ch/model-muses) | saya-ch | 见原仓库 | 跨模型拟人角色与逐图来源归档 |
 
 ---
 
-## 二、社区图库、专题网站与互动站点
+## 三、社区档案馆与专题站点
 
-| 站点 | 类型 | 说明 |
+| 站点 | 定位 | 说明 |
 | --- | --- | --- |
-| [`fisharchive.cc`](https://fisharchive.cc/) | 社区档案馆 | AI 娘/大肥鱼梗图与作品归档站点 |
-| [`aigengtu.com`](https://aigengtu.com/) | 梗图库 | AI 梗图浏览与社区投稿聚合 |
-| [`xn--pssy23gqgbz2d718b.com`](https://xn--pssy23gqgbz2d718b.com/) | 社区专题 | 中文 AI 娘角色与二创导航站 |
-| [`genderswapai.com/zh-CN/ai-gijinka`](https://genderswapai.com/zh-CN/ai-gijinka) | 跨语种专题 | GenderSwapAI 的 AI 娘化图鉴专题（[英文版](https://genderswapai.com/ai-gijinka)） |
-| [`bilibili.com/toy/ai-model-world`](https://bilibili.com/toy/ai-model-world) | 可视化像素广场 | 配套 [`liyupi/ai-model-world`](https://github.com/liyupi/ai-model-world)，556 个大模型拟人化像素小人广场与榜单 |
+| [`fisharchive.cc`](https://fisharchive.cc/) | 社区档案馆 | AI 娘 / 大肥鱼梗图与二创归档 |
+| [`aigengtu.com`](https://aigengtu.com/) | 梗图库 | AI 梗图浏览与投稿聚合 |
+| [`xn--pssy23gqgbz2d718b.com`](https://xn--pssy23gqgbz2d718b.com/) | 社区导航站 | 中文 AI 娘角色与三视图作品索引 |
+| [`genderswapai.com/zh-CN/ai-gijinka`](https://genderswapai.com/zh-CN/ai-gijinka) | 跨语种图鉴 | GenderSwapAI AI 娘化专题（[English](https://genderswapai.com/ai-gijinka)） |
+| [`bilibili.com/toy/ai-model-world`](https://bilibili.com/toy/ai-model-world) | 可视化像素广场 | 配套 [`liyupi/ai-model-world`](https://github.com/liyupi/ai-model-world)，556 个大模型像素拟人广场与榜单 |
 
 ---
 
-## 三、B 站核心合集与高密度作者
+## 四、B 站核心合集与高密度作者
 
-| 频道 / 合集 | 类型 | 入口与本库对应 |
+| 系列 / 创作者 | 题材 | 入口与本库对应 |
 | --- | --- | --- |
-| **一只摸鱼的可莉 · 《合集·AI娘人设》** | 角色人设与评论考据（13 集） | [合集页](https://space.bilibili.com/1773141484/lists/9540033?type=season) · 详录见 [docs/20](20-persona-series-and-community-discussions-2026-12-01.md) / [docs/22](22-dec-2026-releases-fuzhu-designs-and-works-2026-12-08.md) |
-| **赎罪利亚 · 《模型娘物语》** | 连载设定与 CC BY 4.0 专属曲 | 详录见 [docs/21](21-persona-series-lore-and-community-hubs-2026-12-01.md) / [docs/22](22-dec-2026-releases-fuzhu-designs-and-works-2026-12-08.md) / [docs/23](23-mid-dec-2026-qwen-app-ip-releases-and-works-2026-12-20.md) |
-| **小伙伴Ko · AI 角色主题曲系列** | 4K 角色主题曲与群像 MV | 详录见 [docs/24](24-deep-collection-kling-and-classics-2026-12-20.md)（GPT/Claude/Grok/DeepSeek 主题曲与《谢谢你们陪着我》） |
-| **ACity_莫铃 · 《请叫我的名字》模板与 Claude 翻唱** | 音乐 MV 模板 | 详录见 [docs/24](24-deep-collection-kling-and-classics-2026-12-20.md)（已衍生 Gemini / ChatGPT 同题二创） |
-| **ScientificNNChan · 《败犬AI太多了》等番剧戏仿** | OP/PV 戏仿 | [代表案例 `BV1Nfag6xEHQ`](../videos/cases/BV1Nfag6xEHQ.md) |
+| **一只摸鱼的可莉 · 《合集·AI娘人设》** | 角色人设整理与评论区考据 | [合集页](https://space.bilibili.com/1773141484/lists/9540033?type=season) · 详录见 [docs/20](20-persona-series-and-community-discussions-2026-12-01.md) / [docs/22](22-dec-2026-releases-fuzhu-designs-and-works-2026-12-08.md) |
+| **赎罪利亚 · 《模型娘物语》** | 模型史连载与 CC BY 4.0 专属曲 | 详录见 [docs/21](21-persona-series-lore-and-community-hubs-2026-12-01.md) / [docs/22](22-dec-2026-releases-fuzhu-designs-and-works-2026-12-08.md) / [docs/23](23-mid-dec-2026-qwen-app-ip-releases-and-works-2026-12-20.md) |
+| **小伙伴Ko · AI 角色主题曲** | 4K 角色主题曲与群像 MV | 详录见 [docs/24](24-deep-collection-kling-and-classics-2026-12-20.md) |
+| **ACity_莫铃 · 翻唱 MV 模板** | 《请叫我的名字》等音乐 MV | 详录见 [docs/24](24-deep-collection-kling-and-classics-2026-12-20.md) |
+| **ScientificNNChan** | 番剧 OP/PV 戏仿 | [代表案例 `BV1Nfag6xEHQ`](../videos/cases/BV1Nfag6xEHQ.md) |
 
 ---
 
-## 四、桌宠、Live2D、3D 建模与实用插件
+## 五、桌宠、Live2D、3D 与实用插件（精选）
 
 | 仓库 | 协议 | 说明 |
 | --- | --- | --- |
-| [`Pal-AI-Lab/Coopanion`](https://github.com/Pal-AI-Lab/Coopanion) | NOASSERTION | 一键导入 Live2D 与 3 秒语音克隆的桌面伙伴（★4.2k+） |
-| [`morettt/my-neuro`](https://github.com/morettt/my-neuro) | MIT | 可定制 Live2D 角色、长期记忆与低延迟语音对话桌宠（★1.4k+） |
-| [`vlln/whale-girl`](https://github.com/vlln/whale-girl) | MIT | DSH Web GUI 桌面鲸鱼娘宠物插件 |
-| [`Sutera-Diffusus/dsh-whale-musume`](https://github.com/Sutera-Diffusus/dsh-whale-musume) | MIT | 元气鲸鱼娘桌宠：45 项成就、3 个小游戏、双端支持 |
-| [`wssfk12138/dsh-damage-pulse`](https://github.com/wssfk12138/dsh-damage-pulse) | MIT | DSH Token 余额监控插件（含鲸鱼娘扣费/复苏动画） |
-| [`OrangeOrcaDraws/gemini-chan-antigravity-pet`](https://github.com/OrangeOrcaDraws/gemini-chan-antigravity-pet) | NOASSERTION | Google Antigravity 用 Gemini 娘 / Claude 娘侧边栏与桌宠 |
-| [`CXP-2024/cxp-character-forge`](https://github.com/CXP-2024/cxp-character-forge) | NOASSERTION | 单图→MMD 3D 角色（Tripo + Blender MCP）工作流 Skill |
-| [`wytyKen/awesome-whale-girl`](https://github.com/wytyKen/awesome-whale-girl) | 见原仓库 | DeepSeek 鲸鱼娘开源生态 awesome 列表 |
+| [`Pal-AI-Lab/Coopanion`](https://github.com/Pal-AI-Lab/Coopanion) | 见原仓库 | 一键导入 Live2D 与 3 秒语音克隆桌面伙伴 |
+| [`morettt/my-neuro`](https://github.com/morettt/my-neuro) | MIT | 可定制 Live2D、长期记忆与低延迟语音对话桌宠 |
+| [`MerZlin/dsh-pet-indesktop`](https://github.com/MerZlin/dsh-pet-indesktop) | MIT | 跨平台透明桌面大肥鱼宠物 |
+| [`MeteorNOX/DeepSeek-Balance-Whale-Widget`](https://github.com/MeteorNOX/DeepSeek-Balance-Whale-Widget) | MIT | DSH 余额监控小鲸鱼挂件 |
+| [`wssfk12138/dsh-damage-pulse`](https://github.com/wssfk12138/dsh-damage-pulse) | MIT | DSH Token 余额监控与扣费动画插件 |
+| [`OrangeOrcaDraws/gemini-chan-antigravity-pet`](https://github.com/OrangeOrcaDraws/gemini-chan-antigravity-pet) | 见原仓库 | Antigravity 侧边栏与 Gemini/Claude 桌宠 |
+| [`CXP-2024/cxp-character-forge`](https://github.com/CXP-2024/cxp-character-forge) | 见原仓库 | 单图转 MMD 3D 角色（Tripo + Blender MCP）工作流 |
+| [`wytyKen/awesome-whale-girl`](https://github.com/wytyKen/awesome-whale-girl) | CC0-1.0（清单） | DeepSeek 鲸鱼娘开源生态 Awesome 列表 |
 
-> 全部已登记开源仓库的自动生成完整清单见 **[GitHub 开源项目全表（docs/projects.md）](projects.md)**（源自 [`data/projects.json`](../data/projects.json)）；可下载素材包核验清单见 [素材包](../encyclopedia/ready-packages.md) 与 [逐包许可范围](package-rights-audit.md)。
-
-返回[首页](../README.md) · [研究与专题导航](README.md) · [更新日志](updates.md) · [收录统计](collection-status.md)
+> 查看全部 44 个仓库：[**GitHub 开源项目全表（docs/projects.md）**](projects.md) · 查看可下载压缩包核验：[**素材包**](../encyclopedia/ready-packages.md) / [**逐包许可审计**](package-rights-audit.md)

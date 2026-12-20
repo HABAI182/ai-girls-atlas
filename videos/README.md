@@ -1,30 +1,16 @@
-# AI娘视频：品类、风格与案例库
+# 视频案例与品类库
 
-> **最新补录**：[24 · 可灵娘突破与 15 条经典 MV/Live2D/桌宠抽帧核对（2026-12-20）](../docs/24-deep-collection-kling-and-classics-2026-12-20.md)（涵盖《请叫我的名字》三角色联唱、《谷谷歌歌！视而不见！》、小伙伴Ko 角色主题曲、免费 Live2D 大肥鱼与开源桌宠 `my-neuro` / `Coopanion`）。
->
-> **全部历次更新**：[更新日志（13–24 期）](../docs/updates.md) · **代表作人设演出**：[13 部作品的人设演出分析](persona-performance.md) · **B 站合集导航**：[外部资源总导航](../docs/resource-hubs.md)
+[首页](../README.md) / **视频案例与品类库**
 
-## 新增社区印象入口
-
-本轮另读4条视频的标题、简介与评论，并补读原有《各个ai刻板印象》的字幕。它们接入[社区人设栏目](../encyclopedia/personas/community-impressions.md)，这部分为字幕与评论资料。
-
-| 视频 | 本次用途 |
-| --- | --- |
-| [豆包：这次直接说人话](https://www.bilibili.com/video/BV1kf9xBjECD/) | 直白口头禅与评论区复读 |
-| [Claude Dreaming](https://www.bilibili.com/video/BV1KChX6kEmE/) | 大小姐与原生家庭的评论用法 |
-| [大肥鱼欺负小毛咪](https://www.bilibili.com/video/BV18dbN63EMw/) | GLM昵称与价格战拟人关系 |
-| [大肥鱼贪墨Token](https://www.bilibili.com/video/BV1hi8Z6fEoy/) | 摸鱼、资源消耗与吃饭的标题语境 |
-
+优先收录**模型、产品与工具拟人角色**的二创视频及相关制作参考，按「内容品类 × 视觉风格 × 核对范围」分层建档。
 
 <!-- generated:video-stats:start -->
 当前 **257 条视频记录**：92 条进入现有主品类索引，另 165 条为社区印象或近期作品发现入口，尚未归入画面品类；**36 篇抽帧案例**覆盖 20 个内容品类。其中 34 篇是 AI 娘作品、2 篇是关联制作方法参考。观察范围以每条记录为准。
 <!-- generated:video-stats:end -->
 
-[按视觉风格比较](styles.md) · [素材与工作流入口](materials.md) · [作者与系列](authors.md) · [全部视频CSV](all-videos.csv) · [结构化案例JSON](../data/video-studies.json)
+[视觉风格比较](styles.md) · [素材与工作流入口](materials.md) · [作者与系列](authors.md) · [人设演出专题](persona-performance.md) · [全部视频 CSV](all-videos.csv) · [历次续更](../docs/updates.md)
 
-不是把所有“AI生成的动漫女孩”都收进来：这里优先收集模型、产品与工具的拟人角色，以及被这些作品明确引用的制作参考。
-
-## 先看这几条
+## 入门示例
 
 | 想研究什么 | 案例入口 | 可以看到的差别 |
 | --- | --- | --- |

@@ -1,8 +1,8 @@
-# 外部 GitHub 项目与开源生态目录
+# GitHub 开源项目全表
 
-[首页](../README.md) · [外部资源总导航](resource-hubs.md) · [角色索引](../characters/README.md) · [数据入口](../data/README.md)
+[首页](../README.md) / [文档中心](README.md) / **GitHub 开源项目全表** · [外部社区发现地图](resource-hubs.md)
 
-由 `data/projects.json` 自动生成，汇总本库已核对固定提交的 **44 个公开 GitHub 仓库**。除少数明确声明可再分发许可并登记在 `data/assets.json` 的精选图片外，其余项目仅登记外链与提交哈希，不复制其代码或素材。
+由 `data/projects.json` 自动生成，汇总本库已核对固定提交的 **44 个公开 GitHub 仓库**。除明确声明开放许可并登记在 `data/assets.json` 的精选图片外，其余仓库仅登记外链与提交哈希，不复制其代码或素材。
 
 ## 一、角色原设、设定板与图集仓库（14）
 
