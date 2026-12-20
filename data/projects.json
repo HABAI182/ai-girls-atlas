@@ -6,8 +6,8 @@
       "repository": "SelinLee/ai-moe-atlas",
       "url": "https://github.com/SelinLee/ai-moe-atlas",
       "homepage": "https://selinlee.github.io/ai-moe-atlas/",
-      "commit_sha": "6bd43ae3a88742850fbb583dfdfd0cb7094dc4e8",
-      "git_tree_sha": "e396e0305caba54f4a9b3a929f27f4af70489310",
+      "commit_sha": "c98baf766599eaabde381c57e8423149d72c58db",
+      "git_tree_sha": "b7c016e44b3b6118c7f132c9a06f1ea4be7bbb23",
       "kind": "多语图鉴与素材工坊",
       "value_for_atlas": "补全MiniMax/Llama原图，借鉴逐作品来源与文件处理记录。",
       "rights_note": "逐图条件；生成参考与作者原图分开。",
@@ -31,7 +31,7 @@
       ],
       "review_scope": "public_repository_docs_and_tree",
       "runtime_tested": false,
-      "checked_on": "2026-12-08",
+      "checked_on": "2026-12-20",
       "previous_snapshots": [
         {
           "commit_sha": "018bc3ca6c8d946006dacfc0bca7bf65a6dff4d6",
@@ -41,6 +41,10 @@
         {
           "checked_on": "2026-11-16",
           "commit_sha": "e396e0305caba54f4a9b3a929f27f4af70489310"
+        },
+        {
+          "checked_on": "2026-12-08",
+          "commit_sha": "6bd43ae3a88742850fbb583dfdfd0cb7094dc4e8"
         }
       ]
     },
@@ -496,7 +500,7 @@
       "repository": "lmy414/ai-chan-sheets",
       "url": "https://github.com/lmy414/ai-chan-sheets",
       "homepage": "",
-      "commit_sha": "b998430770222245039fe5eb95824527524290f9",
+      "commit_sha": "13e1920873f3dfef588f8ccb59141814c097d340",
       "kind": "完整设定板与切片来源",
       "value_for_atlas": "19板；作者原图与推定补全分开，6张预览本轮实际查看。",
       "rights_note": "代码、提示词、角色原图与补全各按来源范围；本轮不加入Release。",
@@ -522,13 +526,18 @@
       ],
       "review_scope": "pinned_repository_text_only",
       "runtime_tested": false,
-      "checked_on": "2026-12-08",
+      "checked_on": "2026-12-20",
       "previous_snapshots": [
         {
           "checked_on": "2026-11-16",
           "commit_sha": "171116808adad57f1c0ec347ff50c07d5095676f"
+        },
+        {
+          "checked_on": "2026-12-08",
+          "commit_sha": "b998430770222245039fe5eb95824527524290f9"
         }
-      ]
+      ],
+      "git_tree_sha": "4ba4d389a72fd229f58602d52f9edb25733dabfc"
     },
     {
       "id": "project-ferngherng-pose",
@@ -608,7 +617,7 @@
       "repository": "saya-ch/model-muses",
       "url": "https://github.com/saya-ch/model-muses",
       "homepage": "",
-      "commit_sha": "12f2f4468338d5cce365afd54f88b21a6710cdd2",
+      "commit_sha": "23294f68ada0dea0b1cd07ef1cfd65468bf1a312",
       "kind": "模型与工具逐图档案",
       "value_for_atlas": "本轮实际查阅其 ComfyUI 立绘、所列作者原帖和版权链。已收角色不整批重复导入。",
       "rights_note": "外链与逐图来源定位。",
@@ -623,7 +632,14 @@
       ],
       "review_scope": "pinned_provenance_and_one_artwork",
       "runtime_tested": false,
-      "checked_on": "2026-11-19"
+      "checked_on": "2026-12-20",
+      "previous_snapshots": [
+        {
+          "checked_on": "2026-11-19",
+          "commit_sha": "12f2f4468338d5cce365afd54f88b21a6710cdd2"
+        }
+      ],
+      "git_tree_sha": "ab3f178c606d86115210a9189b346a5ce257e872"
     },
     {
       "id": "project-momoyeyu-kimi-pet",
@@ -652,8 +668,8 @@
       "repository": "wytyKen/awesome-whale-girl",
       "url": "https://github.com/wytyKen/awesome-whale-girl",
       "homepage": "",
-      "commit_sha": "5c6880d341a89dfe631523c7446170c522f366bb",
-      "git_tree_sha": "fcc8f817ca0a9ebb042e300e0bbbfcd42eb80615",
+      "commit_sha": "81bb7eb5c23edb9bf7c713a6751f44f35bf1ad79",
+      "git_tree_sha": "9c554a55c7e67c8b5ecd2eaa85cd7611be50bb9b",
       "kind": "社区生态精选总清单（Awesome List）",
       "value_for_atlas": "系统归类鲸鱼娘素材、人设、记忆、QQ/微信/B站生活、桌宠、语音及反制工具，已收录于 Awesome DeepSeek Harness，是发现大肥鱼生态项目的一级社区目录。",
       "rights_note": "目录文字采用 CC0-1.0；所链接各上游仓库及美术素材遵循各自许可，本库仅作目录外链。",
@@ -666,11 +682,15 @@
       ],
       "review_scope": "public_readme_and_commit_sha",
       "runtime_tested": false,
-      "checked_on": "2026-12-08",
+      "checked_on": "2026-12-20",
       "previous_snapshots": [
         {
           "checked_on": "2026-12-01",
           "commit_sha": "5b08b677101ec90b8ba67a0722c2cf4299c47e2b"
+        },
+        {
+          "checked_on": "2026-12-08",
+          "commit_sha": "5c6880d341a89dfe631523c7446170c522f366bb"
         }
       ]
     },
@@ -784,10 +804,10 @@
       "repository": "fuzhu-ai-chan/ai-chan-designs",
       "url": "https://github.com/fuzhu-ai-chan/ai-chan-designs",
       "homepage": "",
-      "commit_sha": "16b49c42735c7140c98a2c81cb42c6887bc2e7c1",
-      "git_tree_sha": "bb0a942a1d71ddd0118b5a388e3f6a59fbf4a6a8",
+      "commit_sha": "ade334b1d74461477334fde107c4b129923bb162",
+      "git_tree_sha": "0b0aeb557c3534c87e031ffe833525829fe2e2c9",
       "kind": "原创 AI 娘角色设定与标准物料仓库（19 角色＋7 衍生族）",
-      "value_for_atlas": "@甶丶官方仓库，提供 MOSS/点点/蚂蚁百灵/云知声/MiniMax/Muse/混元/StepFun/Nemotron/Gemma 等 14 个已有角色及 WorkBuddy/Mercury/Amazon Ergo/HappyWan/MiniCPM 5 个新角色的 13–26 张满编标准物料包与设定文档。",
+      "value_for_atlas": "@甶丶官方仓库，提供 MOSS/点点/蚂蚁百灵/云知声/MiniMax/Muse/混元/StepFun/Nemotron/Gemma 等 14 个已有角色及 WorkBuddy/Mercury/Amazon Ergo/HappyWan/MiniCPM 5 个新角色的 13–26 张满编标准物料包与设定文档。 2026-12-20 同步 v1.41–v1.44：全面翻新 Claude 五档与 Muse 娘立绘，并新建顶层限定皮肤区上线 2026 圣诞特辑（Muse 娘、MiMo 兔娘）。",
       "rights_note": "作者明示采用 CC BY-NC-SA 4.0（署名-非商业-相同方式共享），图片带右下角水印；本库仅登记仓库外链与固定提交，未搬运原图文件。",
       "character_ids": [
         "moss-image",
@@ -811,15 +831,21 @@
       ],
       "review_scope": "public_readme_and_commit_sha",
       "runtime_tested": false,
-      "checked_on": "2026-12-08"
+      "checked_on": "2026-12-20",
+      "previous_snapshots": [
+        {
+          "checked_on": "2026-12-08",
+          "commit_sha": "16b49c42735c7140c98a2c81cb42c6887bc2e7c1"
+        }
+      ]
     },
     {
       "id": "project-aembers-gemineko-hive",
       "repository": "AEmbers/gemineko-hive",
       "url": "https://github.com/AEmbers/gemineko-hive",
       "homepage": "",
-      "commit_sha": "c43f21113d1d93fd04ef9a96f95c2efbbd2b7dfb",
-      "git_tree_sha": "aa8334b40e3e72aaf5506c6116bea650637817cf",
+      "commit_sha": "2efd422a6c1decd80901145c78a09c4845600558",
+      "git_tree_sha": "b161b44c6f42f9fcf9d3916a5e19d111b5f74593",
       "kind": "Antigravity Swarm 面板 AI 娘美化插件",
       "value_for_atlas": "「基米窝」，提供 AI 娘宇宙与全员哈基米双模式、高清 Q 版与 32×32 像素素材的 Swarm 面板主题插件。",
       "rights_note": "README 标注代码 MIT、美术 CC BY-NC-SA 4.0；本库仅登记外链与固定提交，未实测运行。",
@@ -835,15 +861,21 @@
       ],
       "review_scope": "public_readme_and_commit_sha",
       "runtime_tested": false,
-      "checked_on": "2026-12-08"
+      "checked_on": "2026-12-20",
+      "previous_snapshots": [
+        {
+          "checked_on": "2026-12-08",
+          "commit_sha": "c43f21113d1d93fd04ef9a96f95c2efbbd2b7dfb"
+        }
+      ]
     },
     {
       "id": "project-lmy414-bluedafeiyu",
       "repository": "lmy414/bluedafeiyu",
       "url": "https://github.com/lmy414/bluedafeiyu",
       "homepage": "https://蓝色大肥鱼.com",
-      "commit_sha": "21efc69f49042def67dce6fe0b4c122915783c71",
-      "git_tree_sha": "bf7d31d5be97277be633afdc0a240d93e1936e50",
+      "commit_sha": "2bc586b9bb2171db4a2257638aa011bb15300bb3",
+      "git_tree_sha": "e862ebdd13c4cecd4f6e8c45bb8d6a7a57ce8daa",
       "kind": "蓝色大肥鱼插画表情包站开源源码",
       "value_for_atlas": "对应蓝色大肥鱼社区图库站点的前端与归档源码，便于了解社区表情与投稿目录结构。",
       "rights_note": "代码采用 MIT 许可；站点收录的社区二创图片遵循各自作者授权，本库仅登记外链。",
@@ -856,7 +888,13 @@
       ],
       "review_scope": "public_github_metadata_and_commit_sha",
       "runtime_tested": false,
-      "checked_on": "2026-12-08"
+      "checked_on": "2026-12-20",
+      "previous_snapshots": [
+        {
+          "checked_on": "2026-12-08",
+          "commit_sha": "21efc69f49042def67dce6fe0b4c122915783c71"
+        }
+      ]
     },
     {
       "id": "project-merzlin-dsh-pet-indesktop",
@@ -878,6 +916,96 @@
       "review_scope": "public_github_metadata_and_commit_sha",
       "runtime_tested": false,
       "checked_on": "2026-12-08"
+    },
+    {
+      "id": "project-nonunsaram-ai-chan-sheets-kr",
+      "repository": "nonunsaram/ai-chan-sheets-kr",
+      "url": "https://github.com/nonunsaram/ai-chan-sheets-kr",
+      "homepage": "",
+      "commit_sha": "414d2538895559a8115a303a0ce03f4176ad9480",
+      "git_tree_sha": "e2bab68aa72a4737de9ffb7dafccf1de550ddf9a",
+      "kind": "韩国社区 AI 娘统一画风设定板（CC0-1.0）",
+      "value_for_atlas": "整理自韩国 DCInside 특이점이 온다 갤러리 的 ChatGPT、Gemini、Claude、Grok 4 位拟人角色统一画风设定板与 111 张独立 PNG（含脱外套差分与奖励插画），是跨语言/海外 AI 娘重要一手整理源。",
+      "rights_note": "仓库声明 CC0-1.0 许可；本库当前仅作外链与固定提交登记，后续可按需选收单图并保留原社区署名。",
+      "character_ids": [
+        "gpt",
+        "gemini",
+        "claude",
+        "grok"
+      ],
+      "local_asset_ids": [],
+      "source_ids": [
+        "src-06db98e13c"
+      ],
+      "review_scope": "public_readme_and_commit_sha",
+      "runtime_tested": false,
+      "checked_on": "2026-12-20"
+    },
+    {
+      "id": "project-meteornox-balance-whale-widget",
+      "repository": "MeteorNOX/DeepSeek-Balance-Whale-Widget",
+      "url": "https://github.com/MeteorNOX/DeepSeek-Balance-Whale-Widget",
+      "homepage": "",
+      "commit_sha": "eba73e9bab96179bab2fa500319a7642218eb21d",
+      "git_tree_sha": "794514ceea1bf48a16dcfa6566d6926fc5fa514a",
+      "kind": "DSH 余额监控小鲸鱼挂件（高星标杆）",
+      "value_for_atlas": "★7,690 的 DeepSeek Harness 生态现象级插件：界面右下角 Q 弹鲸鱼娘实时盯账户余额，支持拖拽吸附与数字滚动。",
+      "rights_note": "仓库声明 MIT 许可；本库仅登记公开外链与固定提交，未实测运行。",
+      "character_ids": [
+        "deepseek"
+      ],
+      "local_asset_ids": [],
+      "source_ids": [
+        "src-cfdf7b11f1"
+      ],
+      "review_scope": "public_github_metadata_and_commit_sha",
+      "runtime_tested": false,
+      "checked_on": "2026-12-20"
+    },
+    {
+      "id": "project-eas00000n-openfish",
+      "repository": "Eas00000n/OpenFish",
+      "url": "https://github.com/Eas00000n/OpenFish",
+      "homepage": "",
+      "commit_sha": "b12533f3c2e00a69d7ca699b7538143b6a7a069d",
+      "git_tree_sha": "a7eccc4c9ffeb1ee0d10b35d5c8184956720ff66",
+      "kind": "个人拟人 Agent Harness（OpenFish）",
+      "value_for_atlas": "2026-12-17 新建（★176），主打“养一条像人的大肥鱼（也可换人设）”的个人 Agent 运行框架。",
+      "rights_note": "仓库声明 MIT 许可；本库仅登记公开外链与固定提交，未实测运行。",
+      "character_ids": [
+        "deepseek"
+      ],
+      "local_asset_ids": [],
+      "source_ids": [
+        "src-810654e2ab"
+      ],
+      "review_scope": "public_github_metadata_and_commit_sha",
+      "runtime_tested": false,
+      "checked_on": "2026-12-20"
+    },
+    {
+      "id": "project-tests4gptplay-art-world",
+      "repository": "Tests4gptplay/ai-gijinka-art-world",
+      "url": "https://github.com/Tests4gptplay/ai-gijinka-art-world",
+      "homepage": "",
+      "commit_sha": "1d7b74250a7179db10d326f5c208f42c3aa6939f",
+      "git_tree_sha": "2144644d67f4db0795770b9d05956567ecd28638",
+      "kind": "AI 娘二创视觉设定与世界观研究工作区",
+      "value_for_atlas": "同好维护的 AI 拟人视觉设定与世界观资料库，可作为跨站参考对照线索。",
+      "rights_note": "仓库未声明标准 SPDX（NOASSERTION），仅登记公开外链，不复制其内容。",
+      "character_ids": [
+        "deepseek",
+        "claude",
+        "gpt",
+        "gemini"
+      ],
+      "local_asset_ids": [],
+      "source_ids": [
+        "src-3d3db34ec3"
+      ],
+      "review_scope": "public_github_metadata_and_commit_sha",
+      "runtime_tested": false,
+      "checked_on": "2026-12-20"
     }
   ]
 }

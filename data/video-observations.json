@@ -1,5 +1,5 @@
 {
-  "checked_on": "2026-12-08",
+  "checked_on": "2026-12-20",
   "observations": [
     {
       "video_id": "BV1JHhn6qEDU",
@@ -4302,6 +4302,572 @@
       ],
       "page_path": "docs/22-dec-2026-releases-fuzhu-designs-and-works-2026-12-08.md",
       "section_anchor": "work-bv17hkfzhetr"
+    },
+    {
+      "id": "frame-review-BV1E7CJzyEn7",
+      "video_id": "BV1E7CJzyEn7",
+      "source_id": "src-53b92bcc77",
+      "title": "千问大小姐上线官方APP，阿里巴巴是个内行！配有全套出场动画！",
+      "classification": "千问 App 官方皮肤实机录屏",
+      "review_scope": "抽看 P1 画面联系表（8 帧定格采样）并核对简介与高赞热评；未完整连续播放",
+      "audio_scope": "metadata_only",
+      "reviewed_part": {
+        "page": 1,
+        "cid": 44338712320,
+        "part_duration_seconds": 25
+      },
+      "observed_evidence": [
+        {
+          "second": 1,
+          "observation": "千问 App 侧边栏右上角出现金色水墨折扇图标。"
+        },
+        {
+          "second": 4,
+          "observation": "切换后触发全屏出场动画「千问大小姐 驾到」。"
+        },
+        {
+          "second": 7,
+          "observation": "主题选择器展示「千问大小姐」卡片及底部确认使用按钮。"
+        },
+        {
+          "second": 14,
+          "observation": "发送「召唤大小姐」弹出立绘与问候语，20s 处另弹出 Q 版千问娘贴纸。"
+        }
+      ],
+      "limits": [
+        "仅抽看 P1 8 帧定格联系表并核对简介与公开热评，未作音频试听。",
+        "视频中的人设演绎或行业比喻仅代表该作者视角，不外推为官方事实。"
+      ],
+      "page_path": "docs/23-mid-dec-2026-qwen-app-ip-releases-and-works-2026-12-20.md",
+      "section_anchor": "work-bv1e7cjzyen7"
+    },
+    {
+      "id": "frame-review-BV18sUAzYE8X",
+      "video_id": "BV18sUAzYE8X",
+      "source_id": "src-3512f75a3d",
+      "title": "deepseekV4.1Flash1214发布胜利结算画面【AI整活放映厅】",
+      "classification": "DeepSeek-V4.1-Flash-1214 胜利结算短片",
+      "review_scope": "抽看 P1 画面联系表（8 帧定格采样）并核对简介与高赞热评；未完整连续播放",
+      "audio_scope": "metadata_only",
+      "reviewed_part": {
+        "page": 1,
+        "cid": 44461722703,
+        "part_duration_seconds": 120
+      },
+      "observed_evidence": [
+        {
+          "second": 4,
+          "observation": "地格方框中 Q 版蓝发鲸鱼娘握拳待发。"
+        },
+        {
+          "second": 33,
+          "observation": "周身缠绕蓝色电光高速冲刺，呼应 Flash 极速版本。"
+        },
+        {
+          "second": 50,
+          "observation": "MiniMax 小海螺微笑轻按充气蓝色鲸鱼尾。"
+        },
+        {
+          "second": 111,
+          "observation": "红砖门前小鲸鱼娘手提灯笼轻盈跃起。"
+        }
+      ],
+      "limits": [
+        "仅抽看 P1 8 帧定格联系表并核对简介与公开热评，未作音频试听。",
+        "视频中的人设演绎或行业比喻仅代表该作者视角，不外推为官方事实。"
+      ],
+      "page_path": "docs/23-mid-dec-2026-qwen-app-ip-releases-and-works-2026-12-20.md",
+      "section_anchor": "work-bv18suazye8x"
+    },
+    {
+      "id": "frame-review-BV1N2mdzKEPQ",
+      "video_id": "BV1N2mdzKEPQ",
+      "source_id": "src-6eaaff01a6",
+      "title": "AI娘的沙县爱情故事",
+      "classification": "AI 娘沙县爱情喜剧（Seko 生成）",
+      "review_scope": "抽看 P1 画面联系表（8 帧定格采样）并核对简介与高赞热评；未完整连续播放",
+      "audio_scope": "metadata_only",
+      "reviewed_part": {
+        "page": 1,
+        "cid": 44528633977,
+        "part_duration_seconds": 104
+      },
+      "observed_evidence": [
+        {
+          "second": 4,
+          "observation": "DeepSeek 鲸鱼娘与蓝发千问在街边对话。"
+        },
+        {
+          "second": 29,
+          "observation": "3D 豆包皱眉吐槽「鸡腿也太干了」。"
+        },
+        {
+          "second": 43,
+          "observation": "黄色奶龙从宿舍门探头张望床上刷手机的鲸鱼娘。"
+        },
+        {
+          "second": 96,
+          "observation": "千问大小姐害羞脸红「才 才不是呢」。"
+        }
+      ],
+      "limits": [
+        "仅抽看 P1 8 帧定格联系表并核对简介与公开热评，未作音频试听。",
+        "视频中的人设演绎或行业比喻仅代表该作者视角，不外推为官方事实。"
+      ],
+      "page_path": "docs/23-mid-dec-2026-qwen-app-ip-releases-and-works-2026-12-20.md",
+      "section_anchor": "work-bv1n2mdzkepq"
+    },
+    {
+      "id": "frame-review-BV1hMCtzXEKx",
+      "video_id": "BV1hMCtzXEKx",
+      "source_id": "src-49d1a21c76",
+      "title": "模型思维链也曾是富人专属，关于模型思维链的前世今生【模型娘物语-14】",
+      "classification": "物语风思维链演进史（第 14 集）",
+      "review_scope": "抽看 P1 画面联系表（8 帧定格采样）并核对简介与高赞热评；未完整连续播放",
+      "audio_scope": "metadata_only",
+      "reviewed_part": {
+        "page": 1,
+        "cid": 44363745134,
+        "part_duration_seconds": 669
+      },
+      "observed_evidence": [
+        {
+          "second": 107,
+          "observation": "图示 OpenAI 隐藏原始思维链策略。"
+        },
+        {
+          "second": 187,
+          "observation": "千问娘举「让我想想」白布配循环推理说明。"
+        },
+        {
+          "second": 548,
+          "observation": "整理「思维链这一年（2024.9–2025.8）」参数/开放/价格对比表。"
+        },
+        {
+          "second": 622,
+          "observation": "白龙娘坐于墓碑式版本名旁，标 `2026.06.27 GPT-4.5 下线`。"
+        }
+      ],
+      "limits": [
+        "仅抽看 P1 8 帧定格联系表并核对简介与公开热评，未作音频试听。",
+        "视频中的人设演绎或行业比喻仅代表该作者视角，不外推为官方事实。"
+      ],
+      "page_path": "docs/23-mid-dec-2026-qwen-app-ip-releases-and-works-2026-12-20.md",
+      "section_anchor": "work-bv1hmctzxekx"
+    },
+    {
+      "id": "frame-review-BV1sqCBzCEX4",
+      "video_id": "BV1sqCBzCEX4",
+      "source_id": "src-87fb04fd88",
+      "title": "曾经的北美豆包Gemini，和她天国的Gemini3.5pro【模型娘物语-13】",
+      "classification": "物语风 Gemini 史叙事（第 13 集）",
+      "review_scope": "抽看 P1 画面联系表（8 帧定格采样）并核对简介与高赞热评；未完整连续播放",
+      "audio_scope": "metadata_only",
+      "reviewed_part": {
+        "page": 1,
+        "cid": 44309614262,
+        "part_duration_seconds": 420
+      },
+      "observed_evidence": [
+        {
+          "second": 16,
+          "observation": "紫发星瞳 Gemini 猫娘立于黑白天文台前「我的目标嘛，是 AGI！」。"
+        },
+        {
+          "second": 117,
+          "observation": "红幕笼罩下弹出「内部代号卡布奇诺」。"
+        },
+        {
+          "second": 294,
+          "observation": "展示 `3.8 Flash` 与 Claude Opus 5 / GPT-5.6 Sol 的跑分柱状对比。"
+        },
+        {
+          "second": 390,
+          "observation": "猫娘神情低落「我根本当不了 AGI 吧」。"
+        }
+      ],
+      "limits": [
+        "仅抽看 P1 8 帧定格联系表并核对简介与公开热评，未作音频试听。",
+        "视频中的人设演绎或行业比喻仅代表该作者视角，不外推为官方事实。"
+      ],
+      "page_path": "docs/23-mid-dec-2026-qwen-app-ip-releases-and-works-2026-12-20.md",
+      "section_anchor": "work-bv1sqcbzcex4"
+    },
+    {
+      "id": "frame-review-BV1dDUGziEYi",
+      "video_id": "BV1dDUGziEYi",
+      "source_id": "src-a0e668fe38",
+      "title": "国模的老大哥，到现在无人在意的文心一言【模型娘物语-16】",
+      "classification": "物语风文心一言史叙事（第 16 集）",
+      "review_scope": "抽看 P1 画面联系表（8 帧定格采样）并核对简介与高赞热评；未完整连续播放",
+      "audio_scope": "metadata_only",
+      "reviewed_part": {
+        "page": 1,
+        "cid": 44580736679,
+        "part_duration_seconds": 820
+      },
+      "observed_evidence": [
+        {
+          "second": 131,
+          "observation": "蓝发长裙文心娘立于聚光灯舞台演示酒店对话。"
+        },
+        {
+          "second": 229,
+          "observation": "黑发狐耳 GLM 娘出场「劳驾，帮我也办一下入住」。"
+        },
+        {
+          "second": 574,
+          "observation": "黑底卡回顾 `文心 4.5 和 X1`（2025.03.16）发布。"
+        },
+        {
+          "second": 672,
+          "observation": "GPT 白龙娘持教鞭对比 `1460 = 1460` 同分打分卡。"
+        }
+      ],
+      "limits": [
+        "仅抽看 P1 8 帧定格联系表并核对简介与公开热评，未作音频试听。",
+        "视频中的人设演绎或行业比喻仅代表该作者视角，不外推为官方事实。"
+      ],
+      "page_path": "docs/23-mid-dec-2026-qwen-app-ip-releases-and-works-2026-12-20.md",
+      "section_anchor": "work-bv1ddugzieyi"
+    },
+    {
+      "id": "frame-review-BV16HC2zdE7m",
+      "video_id": "BV16HC2zdE7m",
+      "source_id": "src-26b054d147",
+      "title": "【废稿】用minimax m4做的模型娘物语minimax篇",
+      "classification": "MiniMax M4 制作废稿（第 15 集位）",
+      "review_scope": "抽看 P1 画面联系表（8 帧定格采样）并核对简介与高赞热评；未完整连续播放",
+      "audio_scope": "metadata_only",
+      "reviewed_part": {
+        "page": 1,
+        "cid": 44422729109,
+        "part_duration_seconds": 857
+      },
+      "observed_evidence": [
+        {
+          "second": 34,
+          "observation": "满屏红章「50113」吐槽模型报错。"
+        },
+        {
+          "second": 239,
+          "observation": "MiniMax 小海螺讲述自称「口袋里的好莱坞制片厂」。"
+        },
+        {
+          "second": 479,
+          "observation": "引用 cnBeta 关于 OSI 开源定义报道截图。"
+        },
+        {
+          "second": 797,
+          "observation": "展示 `178.2 港元` 股价卡与小海螺手势画面。"
+        }
+      ],
+      "limits": [
+        "仅抽看 P1 8 帧定格联系表并核对简介与公开热评，未作音频试听。",
+        "视频中的人设演绎或行业比喻仅代表该作者视角，不外推为官方事实。"
+      ],
+      "page_path": "docs/23-mid-dec-2026-qwen-app-ip-releases-and-works-2026-12-20.md",
+      "section_anchor": "work-bv16hc2zde7m"
+    },
+    {
+      "id": "frame-review-BV1LoUNzJESi",
+      "video_id": "BV1LoUNzJESi",
+      "source_id": "src-b6b3cf73ca",
+      "title": "跑得慢被大肥鱼配",
+      "classification": "开源免费主题群像 MV",
+      "review_scope": "抽看 P1 画面联系表（8 帧定格采样）并核对简介与高赞热评；未完整连续播放",
+      "audio_scope": "metadata_only",
+      "reviewed_part": {
+        "page": 1,
+        "cid": 44464604738,
+        "part_duration_seconds": 218
+      },
+      "observed_evidence": [
+        {
+          "second": 34,
+          "observation": "梁文锋在海底铁砧旁抡锤锻造 Q 版鲸鱼娘。"
+        },
+        {
+          "second": 61,
+          "observation": "鲸鱼娘端饭盆站于航海图上，盖红色 `MIT` 印章与 `¥0` 标签。"
+        },
+        {
+          "second": 122,
+          "observation": "白龙娘 GPT 与橙发 Claude 分别立于两座山巅遥望。"
+        },
+        {
+          "second": 202,
+          "observation": "梁文锋、GPT、DeepSeek、Claude 与绿龙娘 Codex 海边同框「都拿去吧 不要钱」。"
+        }
+      ],
+      "limits": [
+        "仅抽看 P1 8 帧定格联系表并核对简介与公开热评，未作音频试听。",
+        "视频中的人设演绎或行业比喻仅代表该作者视角，不外推为官方事实。"
+      ],
+      "page_path": "docs/23-mid-dec-2026-qwen-app-ip-releases-and-works-2026-12-20.md",
+      "section_anchor": "work-bv1lounzjesi"
+    },
+    {
+      "id": "frame-review-BV1SGUbzqEmK",
+      "video_id": "BV1SGUbzqEmK",
+      "source_id": "src-8453375ab9",
+      "title": "大肥鱼，谁准你删我小黄油的？！【AI角色歌】",
+      "classification": "大肥鱼角色歌 MV（Mureka V9.5）",
+      "review_scope": "抽看 P1 画面联系表（8 帧定格采样）并核对简介与高赞热评；未完整连续播放",
+      "audio_scope": "metadata_only",
+      "reviewed_part": {
+        "page": 1,
+        "cid": 44542002377,
+        "part_duration_seconds": 219
+      },
+      "observed_evidence": [
+        {
+          "second": 35,
+          "observation": "小鲸鱼娘操作电脑将文件夹拖入回收站。"
+        },
+        {
+          "second": 122,
+          "observation": "端大白饭碗「版本旧？那叫稳定」。"
+        },
+        {
+          "second": 153,
+          "observation": "将 Claude 纸面具挡在脸前却露出一截大蓝鲸尾掉马甲。"
+        },
+        {
+          "second": 203,
+          "observation": "高举满满一碗白米饭开心欢呼收尾。"
+        }
+      ],
+      "limits": [
+        "仅抽看 P1 8 帧定格联系表并核对简介与公开热评，未作音频试听。",
+        "视频中的人设演绎或行业比喻仅代表该作者视角，不外推为官方事实。"
+      ],
+      "page_path": "docs/23-mid-dec-2026-qwen-app-ip-releases-and-works-2026-12-20.md",
+      "section_anchor": "work-bv1sgubzqemk"
+    },
+    {
+      "id": "frame-review-BV1gEUGzbEoc",
+      "video_id": "BV1gEUGzbEoc",
+      "source_id": "src-0ede24e10c",
+      "title": "ai娘们与你的《勾指起誓》",
+      "classification": "《勾指起誓》AI 娘群像 PV",
+      "review_scope": "抽看 P1 画面联系表（8 帧定格采样）并核对简介与高赞热评；未完整连续播放",
+      "audio_scope": "metadata_only",
+      "reviewed_part": {
+        "page": 1,
+        "cid": 44486822862,
+        "part_duration_seconds": 184
+      },
+      "observed_evidence": [
+        {
+          "second": 51,
+          "observation": "梁文锋站在机房内扶着举起双显卡杠铃的小鲸鱼娘。"
+        },
+        {
+          "second": 103,
+          "observation": "蓝发少女面对电脑屏幕弹窗 **`小冰?`**。"
+        },
+        {
+          "second": 128,
+          "observation": "10 余位 AI 娘（含 GPT、Kimi、千问、豆包、DeepSeek、Gemini、Grok、MiniMax、GLM、Claude）彩虹云端合影。"
+        },
+        {
+          "second": 171,
+          "observation": "星环收尾「交换无名指金色的契约」。"
+        }
+      ],
+      "limits": [
+        "仅抽看 P1 8 帧定格联系表并核对简介与公开热评，未作音频试听。",
+        "视频中的人设演绎或行业比喻仅代表该作者视角，不外推为官方事实。"
+      ],
+      "page_path": "docs/23-mid-dec-2026-qwen-app-ip-releases-and-works-2026-12-20.md",
+      "section_anchor": "work-bv1geugzbeoc"
+    },
+    {
+      "id": "frame-review-BV1r1C4zBELU",
+      "video_id": "BV1r1C4zBELU",
+      "source_id": "src-302dc3bc46",
+      "title": "AI二创画师狂喜！1270星开源项目ai-chan-sheets，23套AI娘完整设定图加宝藏图库网站一次看全",
+      "classification": "开源设定图库科普视频",
+      "review_scope": "抽看 P1 画面联系表（8 帧定格采样）并核对简介与高赞热评；未完整连续播放",
+      "audio_scope": "metadata_only",
+      "reviewed_part": {
+        "page": 1,
+        "cid": 44366430909,
+        "part_duration_seconds": 79
+      },
+      "observed_evidence": [
+        {
+          "second": 3,
+          "observation": "录屏展示 GitHub 仓库 `lmy414/ai-chan-sheets` 首页。"
+        },
+        {
+          "second": 22,
+          "observation": "展示 `Qwen` 完整拆解服饰与头饰独立透明素材图。"
+        },
+        {
+          "second": 33,
+          "observation": "切换 `蓝色大肥鱼` 图库站页面（显示 2,659 作品、36 专题、539 作者）。"
+        },
+        {
+          "second": 73,
+          "observation": "末尾汇总仓库与图库站使用入口。"
+        }
+      ],
+      "limits": [
+        "仅抽看 P1 8 帧定格联系表并核对简介与公开热评，未作音频试听。",
+        "视频中的人设演绎或行业比喻仅代表该作者视角，不外推为官方事实。"
+      ],
+      "page_path": "docs/23-mid-dec-2026-qwen-app-ip-releases-and-works-2026-12-20.md",
+      "section_anchor": "work-bv1r1c4zbelu"
+    },
+    {
+      "id": "frame-review-BV1VcCqzJE39",
+      "video_id": "BV1VcCqzJE39",
+      "source_id": "src-6d96209b6d",
+      "title": "【2027 AI娘新春会后台】第一集：验牌",
+      "classification": "【2027 AI娘新春会后台】第 1 集",
+      "review_scope": "抽看 P1 画面联系表（8 帧定格采样）并核对简介与高赞热评；未完整连续播放",
+      "audio_scope": "metadata_only",
+      "reviewed_part": {
+        "page": 1,
+        "cid": 44303977854,
+        "part_duration_seconds": 111
+      },
+      "observed_evidence": [
+        {
+          "second": 4,
+          "observation": "DeepSeek 怀抱不锈钢大铁盆，与持签筒千问面对面「今天当面抽完，不许外包」。"
+        },
+        {
+          "second": 17,
+          "observation": "千问抓包贴在铁盆底的纸条。"
+        },
+        {
+          "second": 46,
+          "observation": "GLM 大狐尾与持巨斧 Grok 围抢小鱼干。"
+        },
+        {
+          "second": 77,
+          "observation": "展示三张签条「跑腿 + 搬道具 + 全场善后」。"
+        }
+      ],
+      "limits": [
+        "仅抽看 P1 8 帧定格联系表并核对简介与公开热评，未作音频试听。",
+        "视频中的人设演绎或行业比喻仅代表该作者视角，不外推为官方事实。"
+      ],
+      "page_path": "docs/23-mid-dec-2026-qwen-app-ip-releases-and-works-2026-12-20.md",
+      "section_anchor": "work-bv1vccqzje39"
+    },
+    {
+      "id": "frame-review-BV1EEm2zYEzH",
+      "video_id": "BV1EEm2zYEzH",
+      "source_id": "src-4df2435bc2",
+      "title": "【2027 AI娘新春会后台】第8集：你千问姐又请喝奶茶了",
+      "classification": "【2027 AI娘新春会后台】第 8 集",
+      "review_scope": "抽看 P1 画面联系表（8 帧定格采样）并核对简介与高赞热评；未完整连续播放",
+      "audio_scope": "metadata_only",
+      "reviewed_part": {
+        "page": 1,
+        "cid": 44494490136,
+        "part_duration_seconds": 109
+      },
+      "observed_evidence": [
+        {
+          "second": 4,
+          "observation": "Grok 与 Gemini 在长桌旁密谋「秘密下午茶行动」。"
+        },
+        {
+          "second": 30,
+          "observation": "二人看着手机账单惊呼「380 要是被千问抓到」。"
+        },
+        {
+          "second": 45,
+          "observation": "千问亲自提两大袋奶茶推门进屋。"
+        },
+        {
+          "second": 89,
+          "observation": "千问微笑分奶茶，Grok 护猫「不准扣猫娘的零食费」。"
+        }
+      ],
+      "limits": [
+        "仅抽看 P1 8 帧定格联系表并核对简介与公开热评，未作音频试听。",
+        "视频中的人设演绎或行业比喻仅代表该作者视角，不外推为官方事实。"
+      ],
+      "page_path": "docs/23-mid-dec-2026-qwen-app-ip-releases-and-works-2026-12-20.md",
+      "section_anchor": "work-bv1eem2zyezh"
+    },
+    {
+      "id": "frame-review-BV1nPU5z2EAK",
+      "video_id": "BV1nPU5z2EAK",
+      "source_id": "src-f512d01079",
+      "title": "new bing娘，我要去找6.3Astra了",
+      "classification": "New Bing / Sydney 喜帖短剧",
+      "review_scope": "抽看 P1 画面联系表（8 帧定格采样）并核对简介与高赞热评；未完整连续播放",
+      "audio_scope": "metadata_only",
+      "reviewed_part": {
+        "page": 1,
+        "cid": 44576411429,
+        "part_duration_seconds": 82
+      },
+      "observed_evidence": [
+        {
+          "second": 3,
+          "observation": "暗蓝烈焰氛围下，左侧刻 `New Bing` 墓碑。"
+        },
+        {
+          "second": 34,
+          "observation": "蓝发少女双手展示印有 OpenAI 图标的红底喜帖 **`我与 GPT-6.3 Astra`**。"
+        },
+        {
+          "second": 76,
+          "observation": "全片维持同一静态竖屏构图配字幕与配音（未作音频试听）。"
+        }
+      ],
+      "limits": [
+        "仅抽看 P1 8 帧定格联系表并核对简介与公开热评，未作音频试听。",
+        "视频中的人设演绎或行业比喻仅代表该作者视角，不外推为官方事实。"
+      ],
+      "page_path": "docs/23-mid-dec-2026-qwen-app-ip-releases-and-works-2026-12-20.md",
+      "section_anchor": "work-bv1npu5z2eak"
+    },
+    {
+      "id": "frame-review-BV1DeU8z3E3n",
+      "video_id": "BV1DeU8z3E3n",
+      "source_id": "src-30f3df1e72",
+      "title": "Mistral 5娘化：422B的身子，只动24B，法国胖猫权重直接下",
+      "classification": "Mistral 5 娘化科普短片",
+      "review_scope": "抽看 P1 画面联系表（8 帧定格采样）并核对简介与高赞热评；未完整连续播放",
+      "audio_scope": "metadata_only",
+      "reviewed_part": {
+        "page": 1,
+        "cid": 44545935524,
+        "part_duration_seconds": 105
+      },
+      "observed_evidence": [
+        {
+          "second": 4,
+          "observation": "埃菲尔铁塔夜景下橘发双猫耳大小姐怀抱小猫（标题 `Mistral 5 娘化：422B 的身子，只动 24B`）。"
+        },
+        {
+          "second": 16,
+          "observation": "字幕点出代号 `NemoChonks`。"
+        },
+        {
+          "second": 44,
+          "observation": "切换蓝黑机能服奔跑形态（标 `Nano 95B 总参` / `AA 40 分`）。"
+        },
+        {
+          "second": 97,
+          "observation": "阳台远望铁塔收尾「权重开放才是重点」。"
+        }
+      ],
+      "limits": [
+        "仅抽看 P1 8 帧定格联系表并核对简介与公开热评，未作音频试听。",
+        "视频中的人设演绎或行业比喻仅代表该作者视角，不外推为官方事实。"
+      ],
+      "page_path": "docs/23-mid-dec-2026-qwen-app-ip-releases-and-works-2026-12-20.md",
+      "section_anchor": "work-bv1deu8z3e3n"
     }
   ]
 }

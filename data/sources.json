@@ -6408,6 +6408,310 @@
       "checked_on": "2026-12-08",
       "evidence_level": "direct_public_comment_api",
       "note": "公开热评楼层 #326369083088（2026-12-08 采样）。"
+    },
+    {
+      "id": "src-59a3bc9939",
+      "url": "https://openai.com/index/introducing-gpt-live-1-2",
+      "title": "OpenAI 官方博客：Introducing GPT-Live-1.2 with full-duplex video",
+      "checked_on": "2026-12-20",
+      "evidence_level": "official_announcement",
+      "note": "2026-12-18 OpenAI 官方 RSS 发布的全双工视频实时模型 GPT-Live-1.2。"
+    },
+    {
+      "id": "src-88243b2551",
+      "url": "https://openai.com/index/how-we-built-intelligent-ui",
+      "title": "OpenAI 官方博客：How we built Intelligent UI in ChatGPT",
+      "checked_on": "2026-12-20",
+      "evidence_level": "official_announcement",
+      "note": "2026-12-18 ChatGPT 智能界面技术说明。"
+    },
+    {
+      "id": "src-1a6b30badb",
+      "url": "https://openai.com/index/introducing-gpt-6-3-astra/",
+      "title": "OpenAI 官方博客：Introducing GPT-6.3 Astra",
+      "checked_on": "2026-12-20",
+      "evidence_level": "official_announcement",
+      "note": "2026-12-11 OpenAI 发布新一代旗舰 GPT-6.3 Astra，支持原生音视频理解与持久模式。"
+    },
+    {
+      "id": "src-050531955e",
+      "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
+      "title": "Hugging Face：deepseek-ai/DeepSeek-V4.1-Flash-1214 官方模型仓",
+      "checked_on": "2026-12-20",
+      "evidence_level": "official_model_repository",
+      "note": "2026-12-14 DeepSeek 开源 V4.1-Flash-1214，强化长程代理、编程与并行工具调用。"
+    },
+    {
+      "id": "src-ebba7d7b1d",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
+      "title": "Google 官方博客：Advancing frontier cyber defense with Gemini Titanium",
+      "checked_on": "2026-12-20",
+      "evidence_level": "official_announcement",
+      "note": "2026-12-16 Google 与 Wiz 合作发布前沿网安防御模型 Gemini Titanium。"
+    },
+    {
+      "id": "src-cb97825bf0",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/",
+      "title": "Google 官方博客：Gemini Transcribe 1",
+      "checked_on": "2026-12-20",
+      "evidence_level": "official_announcement",
+      "note": "2026-12-10 Google 发布高精度语音转写模型 Gemini Transcribe 1 及 Live 1。"
+    },
+    {
+      "id": "src-da98d010a0",
+      "url": "https://blog.google/products-and-platforms/products/search/search-live-visual-responses-gemini-4-live/",
+      "title": "Google 官方博客：Search Live adds new visual responses (Gemini 4 Live)",
+      "checked_on": "2026-12-20",
+      "evidence_level": "official_announcement",
+      "note": "2026-12-10 基于 Gemini 4 Live 的 Search Live 视觉化语音回复更新。"
+    },
+    {
+      "id": "src-c55ac896ce",
+      "url": "https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/",
+      "title": "Google 官方博客：Introducing EmbeddingGemma for Biomedicine",
+      "checked_on": "2026-12-20",
+      "evidence_level": "official_announcement",
+      "note": "2026-12-17 面向生物医学的 EmbeddingGemma 发布。"
+    },
+    {
+      "id": "src-8930167b62",
+      "url": "https://blog.google/products-and-platforms/products/search/nano-banana-3-search/",
+      "title": "Google 官方博客：Create and edit images in Search with Nano Banana 3",
+      "checked_on": "2026-12-20",
+      "evidence_level": "official_announcement",
+      "note": "2026-12-08 Google 在 Search 集成新一代生图编辑模型 Nano Banana 3。"
+    },
+    {
+      "id": "src-59a89b4328",
+      "url": "https://huggingface.co/baidu/Unlimited-SVG",
+      "title": "Hugging Face：baidu/Unlimited-SVG 官方模型仓",
+      "checked_on": "2026-12-20",
+      "evidence_level": "official_model_repository",
+      "note": "2026-12-16 百度开源 Unlimited-SVG 模型（同期 12-07 更新 ERNIE-5.5-Flash-Preview）。"
+    },
+    {
+      "id": "src-c918d5c828",
+      "url": "https://huggingface.co/zai-org/AutoGLM-Phone-9B",
+      "title": "Hugging Face：zai-org/AutoGLM-Phone-9B 官方模型仓",
+      "checked_on": "2026-12-20",
+      "evidence_level": "official_model_repository",
+      "note": "智谱开源手机端 GUI 多模态代理模型 AutoGLM-Phone-9B。"
+    },
+    {
+      "id": "src-be718ea0cf",
+      "url": "https://www.qianwen.com/",
+      "title": "千问官方站点（qianwen.com）",
+      "checked_on": "2026-12-20",
+      "evidence_level": "official_product_site",
+      "note": "2026-12-11 千问 App 官方上线“千问大小姐”主题皮肤与“召唤大小姐”彩蛋互动。"
+    },
+    {
+      "id": "src-06db98e13c",
+      "url": "https://github.com/nonunsaram/ai-chan-sheets-kr",
+      "title": "GitHub 仓库：nonunsaram/ai-chan-sheets-kr",
+      "checked_on": "2026-12-20",
+      "evidence_level": "direct_github_api_and_commit_sha",
+      "note": "固定提交 414d253889，Star 19：특갤산 AI 캐릭터 4종의 팬아트 시트와 개별 PNG | Korean fan-made ChatGPT, Gemini, Claude and Grok character sheets with standalone PNGs."
+    },
+    {
+      "id": "src-cfdf7b11f1",
+      "url": "https://github.com/MeteorNOX/DeepSeek-Balance-Whale-Widget",
+      "title": "GitHub 仓库：MeteorNOX/DeepSeek-Balance-Whale-Widget",
+      "checked_on": "2026-12-20",
+      "evidence_level": "direct_github_api_and_commit_sha",
+      "note": "固定提交 eba73e9bab，Star 7690：DeepSeek Harness（DSH）一只住在 DSH 界面右下角的小鲸鱼娘，帮你盯着DeepSeek账户余额。QQ弹弹，支持拖拽吸附、左吸附翻转、数字滚动动画，随界面自动启用，建议直接喊来你的dsh安装"
+    },
+    {
+      "id": "src-810654e2ab",
+      "url": "https://github.com/Eas00000n/OpenFish",
+      "title": "GitHub 仓库：Eas00000n/OpenFish",
+      "checked_on": "2026-12-20",
+      "evidence_level": "direct_github_api_and_commit_sha",
+      "note": "固定提交 b12533f3c2，Star 176：养一条像人的大肥鱼（也可以换人设）的 personal agent harness"
+    },
+    {
+      "id": "src-3d3db34ec3",
+      "url": "https://github.com/Tests4gptplay/ai-gijinka-art-world",
+      "title": "GitHub 仓库：Tests4gptplay/ai-gijinka-art-world",
+      "checked_on": "2026-12-20",
+      "evidence_level": "direct_github_api_and_commit_sha",
+      "note": "固定提交 1d7b74250a，Star 18：AI 娘二创视觉设定与世界观资料库（研究工作区）"
+    },
+    {
+      "id": "src-87fb04fd88",
+      "url": "https://www.bilibili.com/video/BV1sqCBzCEX4/",
+      "title": "B站视频：曾经的北美豆包Gemini，和她天国的Gemini3.5pro【模型娘物语-13】（赎罪利亚）",
+      "checked_on": "2026-12-20",
+      "evidence_level": "direct_video_sampled_frames_and_api",
+      "note": "P1 时长 420 秒，已抽看 8 帧画面联系表并核对公开热评；未作音频试听。"
+    },
+    {
+      "id": "src-49d1a21c76",
+      "url": "https://www.bilibili.com/video/BV1hMCtzXEKx/",
+      "title": "B站视频：模型思维链也曾是富人专属，关于模型思维链的前世今生【模型娘物语-14】（赎罪利亚）",
+      "checked_on": "2026-12-20",
+      "evidence_level": "direct_video_sampled_frames_and_api",
+      "note": "P1 时长 669 秒，已抽看 8 帧画面联系表并核对公开热评；未作音频试听。"
+    },
+    {
+      "id": "src-26b054d147",
+      "url": "https://www.bilibili.com/video/BV16HC2zdE7m/",
+      "title": "B站视频：【废稿】用minimax m4做的模型娘物语minimax篇（赎罪利亚）",
+      "checked_on": "2026-12-20",
+      "evidence_level": "direct_video_sampled_frames_and_api",
+      "note": "P1 时长 857 秒，已抽看 8 帧画面联系表并核对公开热评；未作音频试听。"
+    },
+    {
+      "id": "src-a0e668fe38",
+      "url": "https://www.bilibili.com/video/BV1dDUGziEYi/",
+      "title": "B站视频：国模的老大哥，到现在无人在意的文心一言【模型娘物语-16】（赎罪利亚）",
+      "checked_on": "2026-12-20",
+      "evidence_level": "direct_video_sampled_frames_and_api",
+      "note": "P1 时长 820 秒，已抽看 8 帧画面联系表并核对公开热评；未作音频试听。"
+    },
+    {
+      "id": "src-3512f75a3d",
+      "url": "https://www.bilibili.com/video/BV18sUAzYE8X/",
+      "title": "B站视频：deepseekV4.1Flash1214发布胜利结算画面【AI整活放映厅】（中分_背带裤）",
+      "checked_on": "2026-12-20",
+      "evidence_level": "direct_video_sampled_frames_and_api",
+      "note": "P1 时长 120 秒，已抽看 8 帧画面联系表并核对公开热评；未作音频试听。"
+    },
+    {
+      "id": "src-6eaaff01a6",
+      "url": "https://www.bilibili.com/video/BV1N2mdzKEPQ/",
+      "title": "B站视频：AI娘的沙县爱情故事（墨宸w）",
+      "checked_on": "2026-12-20",
+      "evidence_level": "direct_video_sampled_frames_and_api",
+      "note": "P1 时长 104 秒，已抽看 8 帧画面联系表并核对公开热评；未作音频试听。"
+    },
+    {
+      "id": "src-8453375ab9",
+      "url": "https://www.bilibili.com/video/BV1SGUbzqEmK/",
+      "title": "B站视频：大肥鱼，谁准你删我小黄油的？！【AI角色歌】（苍色境界喵）",
+      "checked_on": "2026-12-20",
+      "evidence_level": "direct_video_sampled_frames_and_api",
+      "note": "P1 时长 219 秒，已抽看 8 帧画面联系表并核对公开热评；未作音频试听。"
+    },
+    {
+      "id": "src-302dc3bc46",
+      "url": "https://www.bilibili.com/video/BV1r1C4zBELU/",
+      "title": "B站视频：AI二创画师狂喜！1270星开源项目ai-chan-sheets，23套AI娘完整设定图加宝藏图库网站一次看全（小锅饭Official）",
+      "checked_on": "2026-12-20",
+      "evidence_level": "direct_video_sampled_frames_and_api",
+      "note": "P1 时长 79 秒，已抽看 8 帧画面联系表并核对公开热评；未作音频试听。"
+    },
+    {
+      "id": "src-6d96209b6d",
+      "url": "https://www.bilibili.com/video/BV1VcCqzJE39/",
+      "title": "B站视频：【2027 AI娘新春会后台】第一集：验牌（憨的婴儿车）",
+      "checked_on": "2026-12-20",
+      "evidence_level": "direct_video_sampled_frames_and_api",
+      "note": "P1 时长 111 秒，已抽看 8 帧画面联系表并核对公开热评；未作音频试听。"
+    },
+    {
+      "id": "src-4df2435bc2",
+      "url": "https://www.bilibili.com/video/BV1EEm2zYEzH/",
+      "title": "B站视频：【2027 AI娘新春会后台】第8集：你千问姐又请喝奶茶了（憨的婴儿车）",
+      "checked_on": "2026-12-20",
+      "evidence_level": "direct_video_sampled_frames_and_api",
+      "note": "P1 时长 109 秒，已抽看 8 帧画面联系表并核对公开热评；未作音频试听。"
+    },
+    {
+      "id": "src-30f3df1e72",
+      "url": "https://www.bilibili.com/video/BV1DeU8z3E3n/",
+      "title": "B站视频：Mistral 5娘化：422B的身子，只动24B，法国胖猫权重直接下（阿潘的日记）",
+      "checked_on": "2026-12-20",
+      "evidence_level": "direct_video_sampled_frames_and_api",
+      "note": "P1 时长 105 秒，已抽看 8 帧画面联系表并核对公开热评；未作音频试听。"
+    },
+    {
+      "id": "src-f512d01079",
+      "url": "https://www.bilibili.com/video/BV1nPU5z2EAK/",
+      "title": "B站视频：new bing娘，我要去找6.3Astra了（Wwhds）",
+      "checked_on": "2026-12-20",
+      "evidence_level": "direct_video_sampled_frames_and_api",
+      "note": "P1 时长 82 秒，已抽看 8 帧画面联系表并核对公开热评；未作音频试听。"
+    },
+    {
+      "id": "src-b6b3cf73ca",
+      "url": "https://www.bilibili.com/video/BV1LoUNzJESi/",
+      "title": "B站视频：跑得慢被大肥鱼配（小伙伴Ko）",
+      "checked_on": "2026-12-20",
+      "evidence_level": "direct_video_sampled_frames_and_api",
+      "note": "P1 时长 218 秒，已抽看 8 帧画面联系表并核对公开热评；未作音频试听。"
+    },
+    {
+      "id": "src-0ede24e10c",
+      "url": "https://www.bilibili.com/video/BV1gEUGzbEoc/",
+      "title": "B站视频：ai娘们与你的《勾指起誓》（中分_背带裤）",
+      "checked_on": "2026-12-20",
+      "evidence_level": "direct_video_sampled_frames_and_api",
+      "note": "P1 时长 184 秒，已抽看 8 帧画面联系表并核对公开热评；未作音频试听。"
+    },
+    {
+      "id": "src-53b92bcc77",
+      "url": "https://www.bilibili.com/video/BV1E7CJzyEn7/",
+      "title": "B站视频：千问大小姐上线官方APP，阿里巴巴是个内行！配有全套出场动画！（一只杰克特）",
+      "checked_on": "2026-12-20",
+      "evidence_level": "direct_video_sampled_frames_and_api",
+      "note": "P1 时长 25 秒，已抽看 8 帧画面联系表并核对公开热评；未作音频试听。"
+    },
+    {
+      "id": "src-456e4888c4",
+      "url": "https://www.bilibili.com/video/BV1E7CJzyEn7/#reply322793465217",
+      "title": "评论区样本：漻洋子感叹千问大小姐上线官方 App“给豆姐釜底抽薪”",
+      "checked_on": "2026-12-20",
+      "evidence_level": "direct_public_comment_api",
+      "note": "公开热评楼层 #322793465217（2026-12-20 采样）。"
+    },
+    {
+      "id": "src-2df87b4310",
+      "url": "https://www.bilibili.com/video/BV1N2mdzKEPQ/#reply323442642881",
+      "title": "评论区样本：token入我鲸怀调侃《沙县爱情故事》中豆姐做饭",
+      "checked_on": "2026-12-20",
+      "evidence_level": "direct_public_comment_api",
+      "note": "公开热评楼层 #323442642881（2026-12-20 采样）。"
+    },
+    {
+      "id": "src-ef34c30746",
+      "url": "https://www.bilibili.com/video/BV1hMCtzXEKx/#reply322870566145",
+      "title": "评论区样本：古蕾娜蒂亚谈看 DeepSeek/Gemini 思维链的趣味",
+      "checked_on": "2026-12-20",
+      "evidence_level": "direct_public_comment_api",
+      "note": "公开热评楼层 #322870566145（2026-12-20 采样）。"
+    },
+    {
+      "id": "src-ccb97dc91d",
+      "url": "https://www.bilibili.com/video/BV1dDUGziEYi/#reply327496384768",
+      "title": "评论区样本：椴罗解析文心一言轮椅病弱形象与历史隐喻",
+      "checked_on": "2026-12-20",
+      "evidence_level": "direct_public_comment_api",
+      "note": "公开热评楼层 #327496384768（2026-12-20 采样）。"
+    },
+    {
+      "id": "src-8a16668b15",
+      "url": "https://www.bilibili.com/video/BV16HC2zdE7m/#reply323090237137",
+      "title": "评论区样本：南羽SoutherV 提及奶蛙与奶包联动玩梗",
+      "checked_on": "2026-12-20",
+      "evidence_level": "direct_public_comment_api",
+      "note": "公开热评楼层 #323090237137（2026-12-20 采样）。"
+    },
+    {
+      "id": "src-45dfef9eff",
+      "url": "https://www.bilibili.com/video/BV1EEm2zYEzH/#reply323329538193",
+      "title": "评论区样本：吉米奈今天吃什么点评新春会后台 Grok 护猫零食费",
+      "checked_on": "2026-12-20",
+      "evidence_level": "direct_public_comment_api",
+      "note": "公开热评楼层 #323329538193（2026-12-20 采样）。"
+    },
+    {
+      "id": "src-0ff192739d",
+      "url": "https://www.bilibili.com/video/BV1gEUGzbEoc/#reply327160598224",
+      "title": "评论区样本：曦月晨昏点评《勾指起誓》回归AI娘与用户关系",
+      "checked_on": "2026-12-20",
+      "evidence_level": "direct_public_comment_api",
+      "note": "公开热评楼层 #327160598224（2026-12-20 采样）。"
     }
   ]
 }

@@ -101,7 +101,15 @@
         "src-3bd7880293",
         "src-973e5f15cf",
         "src-99077e2414",
-        "src-87a041630d"
+        "src-87a041630d",
+        "src-050531955e",
+        "src-3512f75a3d",
+        "src-6eaaff01a6",
+        "src-b6b3cf73ca",
+        "src-8453375ab9",
+        "src-0ede24e10c",
+        "src-cfdf7b11f1",
+        "src-810654e2ab"
       ],
       "local_asset_ids": [
         "zipzippipe-pixiv-148186519-p00",
@@ -233,7 +241,13 @@
         "src-a606278b0d",
         "src-945434b71e",
         "src-5ce55bac49",
-        "src-2731f5b09f"
+        "src-2731f5b09f",
+        "src-59a3bc9939",
+        "src-88243b2551",
+        "src-1a6b30badb",
+        "src-f512d01079",
+        "src-49d1a21c76",
+        "src-06db98e13c"
       ],
       "local_asset_ids": [
         "zipzippipe-pixiv-148186519-p03",
@@ -334,7 +348,10 @@
         "src-4b18c3df59",
         "src-51c8ec6b8f",
         "src-e63c44ee25",
-        "src-c492b637cd"
+        "src-c492b637cd",
+        "src-06db98e13c",
+        "src-8453375ab9",
+        "src-b6b3cf73ca"
       ],
       "local_asset_ids": [
         "zipzippipe-pixiv-148186519-p02",
@@ -430,7 +447,13 @@
         "src-5ce55bac49",
         "src-3bd7880293",
         "src-c492b637cd",
-        "src-1f6ab9cd26"
+        "src-1f6ab9cd26",
+        "src-ebba7d7b1d",
+        "src-cb97825bf0",
+        "src-da98d010a0",
+        "src-87fb04fd88",
+        "src-4df2435bc2",
+        "src-06db98e13c"
       ],
       "local_asset_ids": [
         "zipzippipe-pixiv-148186519-p04",
@@ -511,7 +534,9 @@
         "src-a606278b0d",
         "src-a3c843091e",
         "src-2731f5b09f",
-        "src-5ce55bac49"
+        "src-5ce55bac49",
+        "src-06db98e13c",
+        "src-4df2435bc2"
       ],
       "local_asset_ids": [
         "zipzippipe-pixiv-148186519-p07",
@@ -677,7 +702,9 @@
         "src-b22e2a2022",
         "src-418835e3c3",
         "src-5ce55bac49",
-        "src-3bd7880293"
+        "src-3bd7880293",
+        "src-c918d5c828",
+        "src-a0e668fe38"
       ],
       "local_asset_ids": [
         "zipzippipe-pixiv-148186519-p06",
@@ -771,7 +798,12 @@
         "src-58b2186ddf",
         "src-3bd7880293",
         "src-899b0af00c",
-        "src-75fbba5716"
+        "src-75fbba5716",
+        "src-be718ea0cf",
+        "src-53b92bcc77",
+        "src-6eaaff01a6",
+        "src-6d96209b6d",
+        "src-4df2435bc2"
       ],
       "local_asset_ids": [
         "zipzippipe-pixiv-148186519-p12",
@@ -906,7 +938,9 @@
         "src-85943c83b7",
         "src-0097ff367b",
         "src-5e91394e5e",
-        "src-7d8fe7beba"
+        "src-7d8fe7beba",
+        "src-26b054d147",
+        "src-3512f75a3d"
       ],
       "local_asset_ids": [
         "school-op-minimax",
@@ -1025,7 +1059,8 @@
         "src-0707e5c451",
         "src-a3c843091e",
         "src-c492b637cd",
-        "src-0b7eb00f79"
+        "src-0b7eb00f79",
+        "src-30f3df1e72"
       ],
       "local_asset_ids": [
         "school-op-mistral",
@@ -1129,7 +1164,9 @@
         "src-37fcc00eb2",
         "src-3a11ae476a",
         "src-b6bd221fca",
-        "src-aa32bd7b48"
+        "src-aa32bd7b48",
+        "src-59a89b4328",
+        "src-a0e668fe38"
       ],
       "local_asset_ids": [
         "school-op-ernie"
@@ -1359,7 +1396,9 @@
         "src-1d60c3dab5",
         "src-e9702d2933",
         "src-d5586bff1a",
-        "src-7d8fe7beba"
+        "src-7d8fe7beba",
+        "src-1a6b30badb",
+        "src-b6b3cf73ca"
       ],
       "local_asset_ids": [],
       "not_claimed": [
@@ -1585,7 +1624,8 @@
         "src-520e36b5d2",
         "src-cd2f3fbfd9",
         "src-943b7d958d",
-        "src-418835e3c3"
+        "src-418835e3c3",
+        "src-6eaaff01a6"
       ],
       "local_asset_ids": [
         "school-op-doubao"
@@ -2181,7 +2221,8 @@
         "src-c52b6ceb97",
         "src-45cae556eb",
         "src-3a1db5ecfa",
-        "src-7d8fe7beba"
+        "src-7d8fe7beba",
+        "src-c55ac896ce"
       ],
       "local_asset_ids": [],
       "not_claimed": [
@@ -2751,7 +2792,8 @@
       "sources": [
         "src-8e5a943c9a",
         "src-8ee554d7d6",
-        "src-9cbddf79a8"
+        "src-9cbddf79a8",
+        "src-8930167b62"
       ],
       "local_asset_ids": [],
       "variant_ids": [

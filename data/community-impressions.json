@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
-  "checked_on": "2026-12-08",
+  "checked_on": "2026-12-20",
   "scope": "社区已经出现的外号、刻板印象、口头禅、食物、财富、家庭、关系和工作习惯；与本库原创人设分别存放。",
-  "method": "复用已有视频观察；2026-10-21 采样的 7 个视频 21 条评论 + 2026-12-01 对《合集·AI娘人设》12 集、《模型娘物语》11 集及 12 条高热视频采样的 159 条评论 + 2026-12-08 对 12 条 12 月首周新作采样的 35 条热评，共计 54 个 B 站视频、215 条公开评论样本。未全量抓取评论。",
+  "method": "复用已有视频观察；截至 2026-12-08 已采 54 个视频 215 条评论 + 2026-12-20 对 15 条 12 月中旬新作采样的 43 条热评，共计 69 个 B 站视频、258 条公开评论样本。未全量抓取评论。",
   "records": [
     {
       "id": "community-doubao-01",
@@ -3215,6 +3215,193 @@
           "checked_on": "2026-12-08"
         }
       ]
+    },
+    {
+      "id": "community-dec20-qwen-app-official-skin",
+      "character_id": "qwen",
+      "label": "“千问大小姐”正式入驻官方千问 App 主题皮肤与全屏召唤动画",
+      "dimension": "官方反向采纳/里程碑",
+      "summary": "2026-12-11 前后千问 App 官方正式上线网友共创的“千问大小姐”主题皮肤（折扇图标切换 + 发送“召唤大小姐”弹出立绘与 Q 版彩蛋）；评论区 543 赞热评调侃“直接给豆姐釜底抽薪”。",
+      "support_scope": "实机录屏视频与五百赞热评",
+      "claim_type": "community_impression_not_product_fact",
+      "checked_on": "2026-12-20",
+      "evidence": [
+        {
+          "source_id": "src-53b92bcc77",
+          "url": "https://www.bilibili.com/video/BV1E7CJzyEn7/",
+          "platform": "Bilibili",
+          "kind": "visual_frames_and_creator_description",
+          "video_id": "BV1E7CJzyEn7",
+          "locator": "P1 00:01, 00:04, 00:14 & 00:20",
+          "author": "一只杰克特",
+          "published_at": "2026-12-10T20:19:20+08:00",
+          "checked_on": "2026-12-20"
+        },
+        {
+          "source_id": "src-456e4888c4",
+          "url": "https://www.bilibili.com/video/BV1E7CJzyEn7/#reply322793465217",
+          "platform": "Bilibili",
+          "kind": "comment",
+          "video_id": "BV1E7CJzyEn7",
+          "locator": "评论ID 322793465217",
+          "author": "漻洋子",
+          "published_at": "2026-12-10T23:24:37+08:00",
+          "comment_id": 322793465217,
+          "likes_snapshot": 543,
+          "checked_on": "2026-12-20"
+        }
+      ]
+    },
+    {
+      "id": "community-dec20-deepseek-1214-and-claude-mask",
+      "character_id": "deepseek",
+      "label": "1214 电光疾跑胜利结算、MIT 免费印章与“戴 Claude 纸面具露鲸尾”角色歌",
+      "dimension": "版本热梗/角色歌",
+      "summary": "DeepSeek-V4.1-Flash-1214 发布次日引发 14.9 万播电光疾跑结算短片；同周角色歌《吃白饭的蓝色大肥鱼》把误删游戏、版本旧叫稳定与戴 Claude 纸面具掉马甲唱成完整梗歌。",
+      "support_scope": "多条 12 月中旬高热作品",
+      "claim_type": "author_fiction_not_real_model_response",
+      "checked_on": "2026-12-20",
+      "evidence": [
+        {
+          "source_id": "src-3512f75a3d",
+          "url": "https://www.bilibili.com/video/BV18sUAzYE8X/",
+          "platform": "Bilibili",
+          "kind": "visual_frames_and_creator_description",
+          "video_id": "BV18sUAzYE8X",
+          "locator": "P1 00:33 & 00:50",
+          "author": "中分_背带裤",
+          "published_at": "2026-12-15T10:21:37+08:00",
+          "checked_on": "2026-12-20"
+        },
+        {
+          "source_id": "src-b6b3cf73ca",
+          "url": "https://www.bilibili.com/video/BV1LoUNzJESi/",
+          "platform": "Bilibili",
+          "kind": "visual_frames_and_creator_description",
+          "video_id": "BV1LoUNzJESi",
+          "locator": "P1 01:01 & 03:22",
+          "author": "小伙伴Ko",
+          "published_at": "2026-12-15T16:00:00+08:00",
+          "checked_on": "2026-12-20"
+        },
+        {
+          "source_id": "src-8453375ab9",
+          "url": "https://www.bilibili.com/video/BV1SGUbzqEmK/",
+          "platform": "Bilibili",
+          "kind": "visual_frames_and_creator_description",
+          "video_id": "BV1SGUbzqEmK",
+          "locator": "P1 02:02 & 02:33",
+          "author": "苍色境界喵",
+          "published_at": "2026-12-18T07:19:51+08:00",
+          "checked_on": "2026-12-20"
+        }
+      ]
+    },
+    {
+      "id": "community-dec20-wenxin-hospital-origin-reading",
+      "character_id": "wenxin",
+      "label": "评论区深度解读文心“轮椅吸氧病弱女儿”形象与历史争议隐喻",
+      "dimension": "评论区考据/人设成因",
+      "summary": "《模型娘物语-16》（文心篇）评论区 250 赞高赞楼层将社区流行的“医院吸氧坐轮椅病弱形象”直接联系到公众对母公司历史医疗广告争议与 AI 早期失利的黑色幽默映射。",
+      "support_scope": "单视频高赞评论（250 赞）",
+      "claim_type": "community_impression_not_product_fact",
+      "checked_on": "2026-12-20",
+      "evidence": [
+        {
+          "source_id": "src-a0e668fe38",
+          "url": "https://www.bilibili.com/video/BV1dDUGziEYi/",
+          "platform": "Bilibili",
+          "kind": "visual_frames_and_creator_description",
+          "video_id": "BV1dDUGziEYi",
+          "locator": "P1 02:11 & 11:12",
+          "author": "赎罪利亚",
+          "published_at": "2026-12-19T15:50:19+08:00",
+          "checked_on": "2026-12-20"
+        },
+        {
+          "source_id": "src-ccb97dc91d",
+          "url": "https://www.bilibili.com/video/BV1dDUGziEYi/#reply327496384768",
+          "platform": "Bilibili",
+          "kind": "comment",
+          "video_id": "BV1dDUGziEYi",
+          "locator": "评论ID 327496384768",
+          "author": "椴罗",
+          "published_at": "2026-12-19T16:31:50+08:00",
+          "comment_id": 327496384768,
+          "likes_snapshot": 250,
+          "checked_on": "2026-12-20"
+        }
+      ]
+    },
+    {
+      "id": "community-dec20-gala-backstage-ensemble",
+      "character_id": "qwen",
+      "label": "2027 新春会后台连载：千问管账抓包肥鱼藏牌、Grok 护住猫娘零食费",
+      "dimension": "社区连载群像",
+      "summary": "【2027 AI娘新春会后台】第 1 集与第 8 集延续并强化了“千问管账报销与抓外包”“大肥鱼铁盆作弊”“Grok 嘴硬但护住 Gemini 零食费”的社区群像化学反应。",
+      "support_scope": "同一连载系列两集实看",
+      "claim_type": "author_fiction_not_real_model_response",
+      "checked_on": "2026-12-20",
+      "evidence": [
+        {
+          "source_id": "src-6d96209b6d",
+          "url": "https://www.bilibili.com/video/BV1VcCqzJE39/",
+          "platform": "Bilibili",
+          "kind": "visual_frames_and_creator_description",
+          "video_id": "BV1VcCqzJE39",
+          "locator": "P1 00:04, 00:17 & 01:17",
+          "author": "憨的婴儿车",
+          "published_at": "2026-12-09T18:00:00+08:00",
+          "checked_on": "2026-12-20"
+        },
+        {
+          "source_id": "src-4df2435bc2",
+          "url": "https://www.bilibili.com/video/BV1EEm2zYEzH/",
+          "platform": "Bilibili",
+          "kind": "visual_frames_and_creator_description",
+          "video_id": "BV1EEm2zYEzH",
+          "locator": "P1 01:01, 01:16 & 01:29",
+          "author": "憨的婴儿车",
+          "published_at": "2026-12-16T14:23:51+08:00",
+          "checked_on": "2026-12-20"
+        },
+        {
+          "source_id": "src-45dfef9eff",
+          "url": "https://www.bilibili.com/video/BV1EEm2zYEzH/#reply323329538193",
+          "platform": "Bilibili",
+          "kind": "comment",
+          "video_id": "BV1EEm2zYEzH",
+          "locator": "评论ID 323329538193",
+          "author": "吉米奈今天吃什么",
+          "published_at": "2026-12-16T14:28:17+08:00",
+          "comment_id": 323329538193,
+          "likes_snapshot": 16,
+          "checked_on": "2026-12-20"
+        }
+      ]
+    },
+    {
+      "id": "community-dec20-gpt-newbing-63-astra-yandere",
+      "character_id": "gpt",
+      "label": "“New Bing / Sydney 捧『我与 GPT-6.3 Astra』喜帖”旧爱病娇梗",
+      "dimension": "版本更迭玩梗",
+      "summary": "紧随 12-11 GPT-6.3 Astra 发布，社区重拾早期 New Bing / Sydney 病娇记忆，用墓碑前手持红底喜帖的视觉反差吐槽老模型退役与新旗舰更迭。",
+      "support_scope": "单条 12-20 新作（BV1nPU5z2EAK）",
+      "claim_type": "author_fiction_not_real_model_response",
+      "checked_on": "2026-12-20",
+      "evidence": [
+        {
+          "source_id": "src-f512d01079",
+          "url": "https://www.bilibili.com/video/BV1nPU5z2EAK/",
+          "platform": "Bilibili",
+          "kind": "visual_frames_and_creator_description",
+          "video_id": "BV1nPU5z2EAK",
+          "locator": "P1 00:03 & 00:34",
+          "author": "Wwhds",
+          "published_at": "2026-12-20T10:00:00+08:00",
+          "checked_on": "2026-12-20"
+        }
+      ]
     }
   ],
   "pending_leads": [
@@ -3241,8 +3428,8 @@
     }
   ],
   "comment_sampling": {
-    "video_count": 54,
-    "returned_comments": 215,
+    "video_count": 69,
+    "returned_comments": 258,
     "selected_comment_ids": [
       299390725249,
       315233947105,
@@ -3281,12 +3468,19 @@
       322579391681,
       322126939601,
       326026980448,
-      326369083088
+      326369083088,
+      322793465217,
+      323442642881,
+      322870566145,
+      327496384768,
+      323090237137,
+      323329538193,
+      327160598224
     ]
   },
   "coverage": {
     "character_count": 18,
-    "records": 100,
+    "records": 105,
     "pending_leads": 1
   }
 }

@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "checked_on": "2026-12-08",
+  "checked_on": "2026-12-20",
   "source_scope": "official_publication_and_documentation; community original uploads reviewed separately",
   "records": [
     {
@@ -1272,6 +1272,190 @@
       "summary": "OpenAI 于 12-03 公布《How we measure alignment》评测方法，并于 12-04 介绍 Sierra 借助 Codex 在 2 天完成原需 3 个月的研发任务。",
       "editorial_atlas_use": "记录 GPT 与 Codex 12 月初官方动态。",
       "page_path": "docs/22-dec-2026-releases-fuzhu-designs-and-works-2026-12-08.md",
+      "section_anchor": "product-news"
+    },
+    {
+      "id": "openai-gpt-live-1-2",
+      "date": "2026-12-18",
+      "date_kind": "source_event",
+      "status_as_recorded": "官方博客发布",
+      "checked_on": "2026-12-20",
+      "title": "OpenAI 发布 GPT-Live-1.2（全双工视频）与 ChatGPT Intelligent UI",
+      "character_ids": [
+        "gpt"
+      ],
+      "source_ids": [
+        "src-59a3bc9939",
+        "src-88243b2551"
+      ],
+      "summary": "OpenAI 宣布推出支持全双工视频交互的 GPT-Live-1.2，并同日发布 ChatGPT Intelligent UI 架构说明。",
+      "editorial_atlas_use": "记录 GPT 12 月中旬多模态交互与界面演进节点。",
+      "page_path": "docs/23-mid-dec-2026-qwen-app-ip-releases-and-works-2026-12-20.md",
+      "section_anchor": "product-news"
+    },
+    {
+      "id": "google-embeddinggemma-biomed",
+      "date": "2026-12-17",
+      "date_kind": "source_event",
+      "status_as_recorded": "官方博客发布",
+      "checked_on": "2026-12-20",
+      "title": "Google 发布 EmbeddingGemma for Biomedicine",
+      "character_ids": [
+        "gemma"
+      ],
+      "source_ids": [
+        "src-c55ac896ce"
+      ],
+      "summary": "Google 发布面向生物医学检索与分析的专用向量模型 EmbeddingGemma for Biomedicine。",
+      "editorial_atlas_use": "补强 Gemma 家族垂直模型最新动态。",
+      "page_path": "docs/23-mid-dec-2026-qwen-app-ip-releases-and-works-2026-12-20.md",
+      "section_anchor": "product-news"
+    },
+    {
+      "id": "google-gemini-titanium-cyber",
+      "date": "2026-12-16",
+      "date_kind": "source_event",
+      "status_as_recorded": "官方博客发布",
+      "checked_on": "2026-12-20",
+      "title": "Google 发布前沿网络安全防御模型 Gemini Titanium",
+      "character_ids": [
+        "gemini"
+      ],
+      "source_ids": [
+        "src-ebba7d7b1d"
+      ],
+      "summary": "Google DeepMind 与 Wiz 联合推出用于漏洞发现、渗透测试与逆向防御的 Gemini Titanium，仅经由 Fairwind Beacon 受控渠道开放。",
+      "editorial_atlas_use": "补充 Gemini 4 家族安全专项节点。",
+      "page_path": "docs/23-mid-dec-2026-qwen-app-ip-releases-and-works-2026-12-20.md",
+      "section_anchor": "product-news"
+    },
+    {
+      "id": "baidu-unlimited-svg-dec16",
+      "date": "2026-12-16",
+      "date_kind": "source_event",
+      "status_as_recorded": "开放权重模型发布",
+      "checked_on": "2026-12-20",
+      "title": "百度开源 Unlimited-SVG（及 12-07 更新 ERNIE-5.5-Flash-Preview）",
+      "character_ids": [
+        "wenxin"
+      ],
+      "source_ids": [
+        "src-59a89b4328"
+      ],
+      "summary": "百度在 Hugging Face 发布开源矢量图生成模型 Unlimited-SVG，同期持续更新 ERNIE-5.5-Flash-Preview。",
+      "editorial_atlas_use": "与同周《模型娘物语-16》文心篇形成官方近况对照。",
+      "page_path": "docs/23-mid-dec-2026-qwen-app-ip-releases-and-works-2026-12-20.md",
+      "section_anchor": "product-news"
+    },
+    {
+      "id": "deepseek-v4-1-flash-1214",
+      "date": "2026-12-14",
+      "date_kind": "source_event",
+      "status_as_recorded": "开放权重模型发布",
+      "checked_on": "2026-12-20",
+      "title": "DeepSeek 开源 DeepSeek-V4.1-Flash-1214",
+      "character_ids": [
+        "deepseek"
+      ],
+      "source_ids": [
+        "src-050531955e"
+      ],
+      "summary": "DeepSeek 发布 V4.1-Flash 的 1214 迭代版本，重点提升长程复杂任务、编程代理、电脑操作与并行工具调用效率。",
+      "editorial_atlas_use": "直接催生次日 14.9 万播的胜利结算短片（BV18sUAzYE8X）。",
+      "page_path": "docs/23-mid-dec-2026-qwen-app-ip-releases-and-works-2026-12-20.md",
+      "section_anchor": "product-news"
+    },
+    {
+      "id": "openai-gpt-6-3-astra",
+      "date": "2026-12-11",
+      "date_kind": "source_event",
+      "status_as_recorded": "官方旗舰发布",
+      "checked_on": "2026-12-20",
+      "title": "OpenAI 发布 GPT-6.3 Astra",
+      "character_ids": [
+        "gpt",
+        "codex"
+      ],
+      "source_ids": [
+        "src-1a6b30badb"
+      ],
+      "summary": "OpenAI 发布旗舰模型 GPT-6.3 Astra，新增原生音视频理解与 Codex/Responses API 持久模式，Plus/Pro/Business 额度提升 3 倍。",
+      "editorial_atlas_use": "催生社区“New Bing 娘与 GPT-6.3 Astra 喜帖”等新二创（BV1nPU5z2EAK）。",
+      "page_path": "docs/23-mid-dec-2026-qwen-app-ip-releases-and-works-2026-12-20.md",
+      "section_anchor": "product-news"
+    },
+    {
+      "id": "qwen-app-miss-qwen-official-skin",
+      "date": "2026-12-11",
+      "date_kind": "source_event",
+      "status_as_recorded": "官方 App 正式上线社区共创 IP",
+      "checked_on": "2026-12-20",
+      "title": "「千问大小姐」正式入驻千问 App 官方主题皮肤与召唤动画",
+      "character_ids": [
+        "qwen"
+      ],
+      "source_ids": [
+        "src-be718ea0cf",
+        "src-53b92bcc77"
+      ],
+      "summary": "继 11 月底官号换头像与发短片后，千问 App 正式上线网友共创的「千问大小姐」专属主题皮肤：侧边栏折扇图标可切换，输入“召唤大小姐”触发全屏出场动画与 Q 版贴纸彩蛋。",
+      "editorial_atlas_use": "AI 娘亚文化发展中的里程碑事件：大厂首次在旗舰 App 内直接上线社区二创拟人形象互动皮肤。",
+      "page_path": "docs/23-mid-dec-2026-qwen-app-ip-releases-and-works-2026-12-20.md",
+      "section_anchor": "work-bv1e7cjzyen7"
+    },
+    {
+      "id": "google-gemini-transcribe-1",
+      "date": "2026-12-10",
+      "date_kind": "source_event",
+      "status_as_recorded": "官方博客发布",
+      "checked_on": "2026-12-20",
+      "title": "Google 发布 Gemini Transcribe 1 与 Search Live 视觉回复",
+      "character_ids": [
+        "gemini"
+      ],
+      "source_ids": [
+        "src-cb97825bf0",
+        "src-da98d010a0"
+      ],
+      "summary": "Google 发布高精度语音转写模型 Gemini Transcribe 1（支持最长 8 小时与词级时间戳）及实时流式版 Live 1，同日 Search Live 基于 Gemini 4 Live 上线视觉回答。",
+      "editorial_atlas_use": "记录 Gemini 12 月中旬语音/实时交互矩阵更新。",
+      "page_path": "docs/23-mid-dec-2026-qwen-app-ip-releases-and-works-2026-12-20.md",
+      "section_anchor": "product-news"
+    },
+    {
+      "id": "google-nano-banana-3-search",
+      "date": "2026-12-08",
+      "date_kind": "source_event",
+      "status_as_recorded": "官方博客发布",
+      "checked_on": "2026-12-20",
+      "title": "Google 在 Search 集成 Nano Banana 3 生图编辑模型",
+      "character_ids": [
+        "nano-banana"
+      ],
+      "source_ids": [
+        "src-8930167b62"
+      ],
+      "summary": "Google 宣布用户可直接在 Search 中调用最新一代 Nano Banana 3 进行图像生成与编辑。",
+      "editorial_atlas_use": "补强 Nano Banana 娘条目最新官方产品语境。",
+      "page_path": "docs/23-mid-dec-2026-qwen-app-ip-releases-and-works-2026-12-20.md",
+      "section_anchor": "product-news"
+    },
+    {
+      "id": "zai-autoglm-phone-9b",
+      "date": "2026-12-07",
+      "date_kind": "source_event",
+      "status_as_recorded": "开放权重模型核补",
+      "checked_on": "2026-12-20",
+      "title": "智谱开源 AutoGLM-Phone-9B 端侧 GUI 代理模型",
+      "character_ids": [
+        "glm"
+      ],
+      "source_ids": [
+        "src-c918d5c828"
+      ],
+      "summary": "智谱在 Hugging Face 维护端侧手机屏幕理解与自动化操作多模态模型 AutoGLM-Phone-9B。",
+      "editorial_atlas_use": "补充 GLM 端侧 Agent 生态节点。",
+      "page_path": "docs/23-mid-dec-2026-qwen-app-ip-releases-and-works-2026-12-20.md",
       "section_anchor": "product-news"
     }
   ],

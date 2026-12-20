@@ -1,5 +1,5 @@
 {
-  "checked_on": "2026-12-08",
+  "checked_on": "2026-12-20",
   "relations": [
     {
       "id": "roommates-ds-gpt",
@@ -680,6 +680,61 @@
       "canon_status": "仅适用于该竖屏综艺动画短片，不外推为固定设定。",
       "source_ids": [
         "src-3bd7880293"
+      ]
+    },
+    {
+      "id": "gala2027-grok-gemini-qwen-milktea",
+      "character_ids": [
+        "grok",
+        "gemini",
+        "qwen"
+      ],
+      "other_participants": [
+        "deepseek",
+        "glm"
+      ],
+      "relation": "Grok 与 Gemini 偷偷拼单怕被管账千问抓包，千问送茶后 Grok 护住猫娘零食费",
+      "series": "憨的婴儿车·2027 AI娘新春会后台",
+      "video_id": "BV1EEm2zYEzH",
+      "url": "https://www.bilibili.com/video/BV1EEm2zYEzH/",
+      "seconds": [
+        4,
+        30,
+        76,
+        89
+      ],
+      "evidence": "00:30 二人盯着 380 元账单担心被千问发现；01:16 千问亮出“对不起我是管账的”；01:29 Grok 护猫“不准扣猫娘的零食费”。",
+      "scope": "observed_visual_and_subtitles",
+      "canon_status": "仅适用于《2027 AI娘新春会后台》连载短剧，不外推为全社区统一设定。",
+      "source_ids": [
+        "src-4df2435bc2",
+        "src-45dfef9eff"
+      ]
+    },
+    {
+      "id": "mochen-shaxian-ds-qwen-doubao",
+      "character_ids": [
+        "deepseek",
+        "qwen",
+        "doubao"
+      ],
+      "other_participants": [],
+      "relation": "沙县小店里围绕焦干鸡腿饭的 DeepSeek×千问互动与奶龙探头串场",
+      "series": "墨宸w·AI娘的沙县爱情故事",
+      "video_id": "BV1N2mdzKEPQ",
+      "url": "https://www.bilibili.com/video/BV1N2mdzKEPQ/",
+      "seconds": [
+        4,
+        43,
+        85,
+        96
+      ],
+      "evidence": "00:04/01:25 大肥鱼与千问在沙县对话，00:43 黄色奶龙推门串场，01:36 千问脸红“才 才不是呢”。",
+      "scope": "observed_visual_and_subtitles",
+      "canon_status": "仅适用于该单集二创喜剧，不外推为官方设定。",
+      "source_ids": [
+        "src-6eaaff01a6",
+        "src-2df87b4310"
       ]
     }
   ]

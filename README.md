@@ -36,6 +36,8 @@
 
 **[2026 年 12 月首周续更：模型发布、@甶丶官方角色库与新二创（12-01 至 12-08）](docs/22-dec-2026-releases-fuzhu-designs-and-works-2026-12-08.md)**收录 Qwen4-35B-A3B、MiniMax M4、FLUX 3.1 Image、DeepInfer/DeepJIT、蚂蚁百灵 Ling-3.2-flash 等 9 条官方动态，补录《AI娘人设》第 13 集 Mistral、《模型娘物语》第 11–12 集与 CC BY 4.0 专属曲合集、2027 AI 娘新春会征稿等 12 条抽帧视频，以及 `@甶丶` 官方角色库 `fuzhu-ai-chan/ai-chan-designs`（19 套满编原设包）。
 
+**[2026 年 12 月中旬续更：千问大小姐上线官方 App、新旗舰发布与新作（12-08 至 12-20）](docs/23-mid-dec-2026-qwen-app-ip-releases-and-works-2026-12-20.md)**记录「千问大小姐」正式入驻千问 App 主题皮肤与全屏召唤动画里程碑，补录 GPT-6.3 Astra、DeepSeek-V4.1-Flash-1214、GPT-Live-1.2、Gemini Titanium/Transcribe 1、Nano Banana 3 等 10 条官方动态，新增 15 条抽帧 B 站新作（含 2027 新春会后台连载、模型娘物语 13/14/15废/16 与 Mistral 5 娘化），并收录韩国 CC0 设定板库 `nonunsaram/ai-chan-sheets-kr` 与同步 `@甶丶` 2026 圣诞限定皮肤。
+
 ## 想找什么
 
 | 目标 | 入口 |
@@ -49,9 +51,9 @@
 ## 当前收录
 
 <!-- generated:stats:start -->
-**54 个角色及关联条目 · 85 份本地参考文件 · 227 条视频 · 801 个来源入口 · 14 组下载素材**
+**54 个角色及关联条目 · 85 份本地参考文件 · 242 条视频 · 839 个来源入口 · 14 组下载素材**
 
-社区印象：18 个角色、100 条记录；另有 117 句本库原创对白。数量口径见[收录统计](docs/collection-status.md)。
+社区印象：18 个角色、105 条记录；另有 117 句本库原创对白。数量口径见[收录统计](docs/collection-status.md)。
 <!-- generated:stats:end -->
 
 社区印象、单作者设定和本库原创创作建议分别标注。视频逐条注明完整观看、抽帧、元数据或评论采样范围；已有研究不等于所有视频均已完整观看或试听。
@@ -60,6 +62,6 @@
 
 原作、具体作者、供应方及文件摘要见[数据入口](data/README.md)和[逐文件署名](THIRD_PARTY_NOTICES.md)。素材沿用各自许可；官方品牌资料以原站入口提供。素材用途和条件见[使用说明](docs/06-rights-and-provenance.md)，声音与图像分别记录。
 
-资料采集日期保存在各条记录；本次目录维护于 **2026-12-08**。[仍待补的内容](docs/07-gaps-and-roadmap.md)保留具体缺口。
+资料采集日期保存在各条记录；本次目录维护于 **2026-12-20**。[仍待补的内容](docs/07-gaps-and-roadmap.md)保留具体缺口。
 
 维护者：修改 JSON 后运行 `python scripts/generate_catalog.py`。提交前检查方法见[维护说明](docs/maintenance.md)。
