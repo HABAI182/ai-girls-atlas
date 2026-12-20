@@ -76,3 +76,7 @@ awesome-codex-pet中，orient37的Codex居家版、legeling的GPT龙娘和tenghu
 ## SD、Copilot、Sora、StepFun与MiMo补缺
 
 [新增作者版本](../encyclopedia/gap-character-update.md)已分开记录；StepFun两张持物图不称三视图，Sora的三张编辑截图不称完整视频实看。另新增两套实际取得的鲸鱼娘Live2D模型分支。
+
+## 社区作者直接投稿的独立版本（2026-12）
+
+- **Gemini酱 / Gemini-chan（ReiYuki ver.）**（[Issue #1](https://github.com/HABAI182/ai-girls-atlas/issues/1)）：由原作者 **ReiYuki（`@YukiTojo`）** 直接提交并按 **CC BY-NC-SA 4.0** 授权入库。区别于 ZipZipPipe / school-op / ApprenTice 的生物猫耳猫尾造型，改用**发光猫耳虹彩耳机**、带翼双子座 `♊` 发卡、彩虹星空瞳、星空渐变百褶裙、Castor/Pollux 双星腿环挂坠与 Nano 香蕉全息投影；三张原图已收入 [`characters/gemini/README.md`](../characters/gemini/README.md)，8 图完整设定集见 [`YukiTojo/Gemini-artwork`](https://github.com/YukiTojo/Gemini-artwork)。

@@ -4,6 +4,7 @@
 
 | 日期 | 报告 | 核心增量摘要 |
 | --- | --- | --- |
+| **2026-12-20** | [Issue #1 · ReiYuki 独立原创 Gemini 版 & 结构升级](../characters/gemini/README.md) | 合并原作者 ReiYuki（`@YukiTojo`）CC BY-NC-SA 4.0 投稿与 3 张原图（含三视图与星空裙设定）；升级 `generate_catalog.py` 自动生成分组角色索引与 [44 个开源项目总表](projects.md)；新增原创作者投稿模板并重构 `README.md` / `data/README.md` / `encyclopedia/README.md` |
 | **2026-12-20** | [24 · 深度扩充与仓库整理](24-deep-collection-kling-and-classics-2026-12-20.md) | **可灵 / Kling 娘突破**（`@甶丶` 13 张 CC BY-NC-SA 4.0 原设包，`wanted` 降至仅剩 Runway 与 FLUX）；新增 WorkBuddy、Mercury、Amazon Ergo、HappyWan、MiniCPM 5 个角色；新增 15 条高播经典 MV/Live2D/桌宠抽帧核对与 6 个开源项目；重构导航与资源总汇 |
 | **2026-12-20** | [23 · 12 月中旬续更](23-mid-dec-2026-qwen-app-ip-releases-and-works-2026-12-20.md) | 记录「千问大小姐」正式入驻千问 App 主题皮肤与全屏召唤动画里程碑；补录 GPT-6.3 Astra、DeepSeek-V4.1-Flash-1214 等 10 条官方动态、15 条抽帧新作与韩国 CC0 设定板 `nonunsaram/ai-chan-sheets-kr`；同步 `@甶丶` 2026 圣诞限定皮肤 |
 | **2026-12-08** | [22 · 12 月首周续更](22-dec-2026-releases-fuzhu-designs-and-works-2026-12-08.md) | 收录 Qwen4-35B-A3B、MiniMax M4、FLUX 3.1 Image、DeepInfer/DeepJIT、Ling-3.2-flash 等 9 条官方动态；补录《AI娘人设》第 13 集 Mistral、《模型娘物语》11–12 集与 CC BY 4.0 专属曲合集等 12 条视频；首次建档 `@甶丶` 官方角色库 `fuzhu-ai-chan/ai-chan-designs` |

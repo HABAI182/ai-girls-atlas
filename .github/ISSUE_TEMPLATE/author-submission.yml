@@ -1,0 +1,58 @@
+name: 原创作者投稿 / 授权入库
+description: 原作者本人提交独立角色版本、设定集或授权公开展示的原图素材
+title: "[原创投稿] "
+labels: ["author-submission"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        感谢原创作者投稿！本库支持**同产品多作者独立版本并列展示**，绝不会将您的原创设计合并到他人设定中。
+        为便于核验与规范署名，请尽量附上**原始发布页**或 **GitHub 素材仓库链接**（如直接贴图，可拖拽原图至输入框，或提交 PR 到 `assets/<您的署名>/`）。
+
+  - type: input
+    id: target
+    attributes:
+      label: 对应产品 / 模型与版本名称
+      placeholder: "例如：Google Gemini — Gemini-chan（ReiYuki ver.）"
+    validations:
+      required: true
+
+  - type: input
+    id: credit
+    attributes:
+      label: 作者署名（及希望保留的主页链接）
+      placeholder: "例如：ReiYuki（Pixiv / X / B站 / GitHub）"
+    validations:
+      required: true
+
+  - type: textarea
+    id: traits
+    attributes:
+      label: 外观识别点与版本差异
+      description: 简述 3–5 个核心识别点，以及与现有版本（如有）的主要区别。欢迎附英文/日文简介。
+    validations:
+      required: true
+
+  - type: textarea
+    id: links
+    attributes:
+      label: 原帖链接与素材仓库
+      description: 请附上 Pixiv / B站 / X / GitHub 仓库等公开原帖链接。如包含图片，可直接在此上传或给出原图仓库路径。
+    validations:
+      required: true
+
+  - type: textarea
+    id: license
+    attributes:
+      label: 许可协议与第三方权利边界
+      description: 请写明协议（如 CC BY-NC-SA 4.0 / CC0-1.0 / 仅限外链登记）及是否允许本库在 `assets/` 保存并展示原图；如有第三方品牌元素排除说明也可一并附上。
+    validations:
+      required: true
+
+  - type: checkboxes
+    id: confirm
+    attributes:
+      label: 权利确认
+      options:
+        - label: 本人确认所提交内容为本人原创或本人有权授权的部分，且不代表品牌方官方立场。
+          required: true

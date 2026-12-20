@@ -9,6 +9,7 @@
 | 仓库 | 作者/维护者 | 协议 | 特点与收录范围 |
 | --- | --- | --- | --- |
 | [`fuzhu-ai-chan/ai-chan-designs`](https://github.com/fuzhu-ai-chan/ai-chan-designs) | `@甶丶` | CC BY-NC-SA 4.0 | 25 套满编原创 AI 娘设定包（含可灵、MOSS、点点、百灵、U2、WorkBuddy、Mercury、Amazon Ergo、HappyWan、MiniCPM 等），另有 9 族衍生差分与 2026 圣诞限定皮肤区 |
+| [`YukiTojo/Gemini-artwork`](https://github.com/YukiTojo/Gemini-artwork) | ReiYuki (`@YukiTojo`) | CC BY-NC-SA 4.0 | 独立原创 Gemini-chan（ReiYuki ver.）8 张高分辨率设定集（立绘、三视图、Q 版、表情与配件），附完整 SHA-256 清单与第三方元素排除声明（[Issue #1](https://github.com/HABAI182/ai-girls-atlas/issues/1) 直接授权） |
 | [`lmy414/ai-chan-sheets`](https://github.com/lmy414/ai-chan-sheets) | lmy414 | 见原仓库 | 19 套常见 AI 娘设定板汇总 |
 | [`lmy414/ai-girl-stickers`](https://github.com/lmy414/ai-girl-stickers) | lmy414 | 见原仓库 | 表情包与衍生贴纸合集（最初六大重点来源之一） |
 | [`nonunsaram/ai-chan-sheets-kr`](https://github.com/nonunsaram/ai-chan-sheets-kr) | nonunsaram | CC0-1.0 | 韩国社区四主角（Claude、Gemini、GPT、Grok）143 张设定图与 25 份设定板 |
@@ -55,6 +56,6 @@
 | [`CXP-2024/cxp-character-forge`](https://github.com/CXP-2024/cxp-character-forge) | NOASSERTION | 单图→MMD 3D 角色（Tripo + Blender MCP）工作流 Skill |
 | [`wytyKen/awesome-whale-girl`](https://github.com/wytyKen/awesome-whale-girl) | 见原仓库 | DeepSeek 鲸鱼娘开源生态 awesome 列表 |
 
-> 完整 43 个已登记仓库的固定提交与许可备注见 [`data/projects.json`](../data/projects.json)；可下载素材包核验清单见 [素材包](../encyclopedia/ready-packages.md) 与 [逐包许可范围](package-rights-audit.md)。
+> 全部已登记开源仓库的自动生成完整清单见 **[GitHub 开源项目全表（docs/projects.md）](projects.md)**（源自 [`data/projects.json`](../data/projects.json)）；可下载素材包核验清单见 [素材包](../encyclopedia/ready-packages.md) 与 [逐包许可范围](package-rights-audit.md)。
 
 返回[首页](../README.md) · [研究与专题导航](README.md) · [更新日志](updates.md) · [收录统计](collection-status.md)

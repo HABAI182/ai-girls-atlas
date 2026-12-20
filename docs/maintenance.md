@@ -12,7 +12,7 @@ python scripts/check_catalog.py
 python scripts/verify.py
 ```
 
-`generate_catalog.py`生成角色索引、首页/视频/缺口统计、完整统计页和CSV；`--check`只比较，不修改文件。尚未进行画面分类的视频仍导出到CSV，留空主品类并说明观察用途。
+`generate_catalog.py` 自动生成按领域分组的角色索引（`characters/README.md`）、外部 GitHub 开源项目全表（`docs/projects.md`）、首页/视频/缺口/人设统计块、完整统计页（`docs/collection-status.md`）和全部 CSV；`--check` 只比较，不修改文件。尚未进行画面分类的视频仍导出到 CSV，留空主品类并说明观察用途。
 
 `check_catalog.py`对角色、图片、来源、视频、下载包和逐包许可记录应用[JSON Schema](../schemas/catalog.schema.json)，并检查重复来源网址、图片路径与逐包许可覆盖。`verify.py`继续检查实际文件大小/SHA256、ID关系、内部Markdown链接和主数据统计。
 

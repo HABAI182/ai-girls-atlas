@@ -788,3 +788,30 @@ Release的14组素材按各自目录保留原许可、逐文件摘要和来源�
 人设栏目对larcgpt与Neko3000的独立文字企划仅作简短归纳并链接固定原文；不复制完整设定表，也不把其原创设定并入其他作者角色。39份工作人设的详细行为与117句示范对白是AI Girls Atlas本轮原创，按本库原创研究/模板条款使用；不改变所配第三方图像和角色的权利。
 
 逐包许可范围、上游声明层级与未确定项见[素材包许可范围复核](docs/package-rights-audit.md)。
+
+## `assets/reiyuki/gemini/reiyuki-gemini-starry-setting.jpg`
+
+- 署名：ReiYuki（Rei Yuki / @YukiTojo）。
+- [作品来源](https://x.com/geminichanai/status/2130980463695266257)；供应方 `ReiYuki（X 官方账号 @geminichanai 同步发布，Issue #1 授权）`。
+- 许可：`CC-BY-NC-SA-4.0`；[声明](https://github.com/HABAI182/ai-girls-atlas/issues/1)；上游许可归档 `licenses/upstream/reiyuki-gemini-artwork/`。
+- 原作者 ReiYuki（@YukiTojo）在 Issue #1 明确采用 CC BY-NC-SA 4.0 并授权本资料库保存与公开展示；不转授 Google / Gemini 品牌或第三方标识权利。
+- 处理：原文件字节保留；仅按仓库规范命名与归档。
+- SHA-256：`10f0bd2dd5d667ba2a616c9c4fa1090e745edfb6bc523a2af130f3ca7bc242e2`。
+
+## `assets/reiyuki/gemini/reiyuki-gemini-three-view-pixiv-153130259-p1.png`
+
+- 署名：ReiYuki（Rei Yuki / @YukiTojo）。
+- [作品来源](https://www.pixiv.net/artworks/153130259)；供应方 `ReiYuki（Pixiv 153130259 原始发布页，Issue #1 授权）`。
+- 许可：`CC-BY-NC-SA-4.0`；[声明](https://github.com/HABAI182/ai-girls-atlas/issues/1)；上游许可归档 `licenses/upstream/reiyuki-gemini-artwork/`。
+- 原作者 ReiYuki（@YukiTojo）在 Issue #1 明确采用 CC BY-NC-SA 4.0 并授权本资料库保存与公开展示；不转授 Google / Gemini 品牌或第三方标识权利。
+- 处理：原文件字节保留；仅按仓库规范命名与归档。
+- SHA-256：`d12f12eaa70afded1c1d73af2bf436ce97ae27a93ba7b7dcfab78af38d7624dc`。
+
+## `assets/reiyuki/gemini/reiyuki-gemini-classic-full-body.png`
+
+- 署名：ReiYuki（Rei Yuki / @YukiTojo）。
+- [作品来源](https://github.com/YukiTojo/Gemini-artwork/blob/ba2fef5cb86af1ce3b65a78da97a86bc03877669/artwork/01-full-body.png)；供应方 `YukiTojo/Gemini-artwork`，固定提交/树 `6493b9db03633d9d5d93102ed88154908d28b700`。
+- 许可：`CC-BY-NC-SA-4.0`；[声明](https://github.com/YukiTojo/Gemini-artwork/blob/ba2fef5cb86af1ce3b65a78da97a86bc03877669/ASSET-LICENSE.zh-CN.md)；上游许可归档 `licenses/upstream/reiyuki-gemini-artwork/`。
+- 原作者 Rei Yuki 在 ASSET-LICENSE.zh-CN.md 声明 CC BY-NC-SA 4.0（仅涵盖作者实际拥有或有权授予的权利，不含 Google/Gemini 或镜音铃等第三方权利，详见 licenses/upstream/reiyuki-gemini-artwork/）。
+- 处理：原文件字节保留（1,763,827 bytes，与上游 asset-manifest.json SHA-256 一致）；仅调整本仓库路径。
+- SHA-256：`03d43096f6f27c24f7faa5d44796f5e82c51213b78ba6f93f766f8ad79ceb989`。

@@ -1,0 +1,11 @@
+blank_issues_enabled: true
+contact_links:
+  - name: 贡献规范与核验方法（CONTRIBUTING.md）
+    url: https://github.com/HABAI182/ai-girls-atlas/blob/main/CONTRIBUTING.md
+    about: 提交前查看命名、SHA-256 校验、许可边界与运行 verify.py 的说明。
+  - name: 权利、署名与溯源说明
+    url: https://github.com/HABAI182/ai-girls-atlas/blob/main/docs/06-rights-and-provenance.md
+    about: 了解本库对原图、衍生图、外链登记与第三方品牌权利边界的处理方式。
+  - name: 外部资源与社区总导航
+    url: https://github.com/HABAI182/ai-girls-atlas/blob/main/docs/resource-hubs.md
+    about: 先确认目标角色库、设定板仓库或社区站点是否已收录，避免重复提交。

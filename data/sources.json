@@ -7008,6 +7008,54 @@
       "checked_on": "2026-12-20",
       "evidence_level": "direct_public_comment_api",
       "note": "公开热评楼层 #321579032288（2026-12-20 采样）。"
+    },
+    {
+      "id": "src-15ccf6ad35",
+      "url": "https://github.com/HABAI182/ai-girls-atlas/issues/1",
+      "title": "GitHub Issue #1：ReiYuki 提交 Gemini-chan（ReiYuki ver.）独立原创版本与 CC BY-NC-SA 4.0 授权",
+      "checked_on": "2026-12-20",
+      "evidence_level": "author_direct_submission",
+      "note": "原作者 @YukiTojo（Rei Yuki）于 2026-12-11 直接投稿并确认 CC BY-NC-SA 4.0 授权保存与公开展示。"
+    },
+    {
+      "id": "src-37fb4cc6ba",
+      "url": "https://www.pixiv.net/artworks/153130259",
+      "title": "Pixiv 153130259：ReiYuki《Google Gemini酱立绘》（含星空渐变裙立绘与三视图）",
+      "checked_on": "2026-12-20",
+      "evidence_level": "direct_image_and_creator_post",
+      "note": "原作者 ReiYuki（Pixiv UID 124881565）主发布页，含双马尾、发光猫耳耳机、双子座发卡、星空裙、双星腿环（Castor & Pollux）等设定说明。"
+    },
+    {
+      "id": "src-15945c6c96",
+      "url": "https://x.com/geminichanai/status/2130980463695266257",
+      "title": "X (@geminichanai)：Gemini-chan（ReiYuki ver.）同步发布与角色设计巧思",
+      "checked_on": "2026-12-20",
+      "evidence_level": "direct_image_and_creator_post",
+      "note": "原作者同步发布页，附常规白蓝裙与星空渐变裙 + Nano 香蕉全息投影两张立绘及中英日设定说明。"
+    },
+    {
+      "id": "src-8730314119",
+      "url": "https://tieba.baidu.com/p/11226789222",
+      "title": "百度贴吧：Gemini酱（ReiYuki ver.）同步发布页",
+      "checked_on": "2026-12-20",
+      "evidence_level": "author_reported_link",
+      "note": "由原作者在 Issue #1 提供的同步发布页链接（本轮自动化抓取返回空响应，仅保留作者上报入口）。"
+    },
+    {
+      "id": "src-85eb81c878",
+      "url": "https://github.com/YukiTojo/Gemini-artwork",
+      "title": "GitHub 仓库：YukiTojo/Gemini-artwork（Rei Yuki 非官方 Gemini 拟人设定集，CC BY-NC-SA 4.0）",
+      "checked_on": "2026-12-20",
+      "evidence_level": "pinned_repository_text",
+      "note": "固定提交 ba2fef5cb8，含 8 张高分辨率设定图、ASSET-LICENSE.zh-CN.md、THIRD-PARTY-NOTICE.zh-CN.md 与 asset-manifest.json。"
+    },
+    {
+      "id": "src-512cd5a9f1",
+      "url": "https://github.com/YukiTojo/Gemini-artwork/blob/ba2fef5cb86af1ce3b65a78da97a86bc03877669/ASSET-LICENSE.zh-CN.md",
+      "title": "YukiTojo/Gemini-artwork · ASSET-LICENSE.zh-CN.md（CC BY-NC-SA 4.0 授权声明）",
+      "checked_on": "2026-12-20",
+      "evidence_level": "pinned_repository_text",
+      "note": "逐文件明示 CC BY-NC-SA 4.0 许可与第三方权利排除说明。"
     }
   ]
 }

@@ -2983,6 +2983,36 @@
       "external_url": "https://www.bilibili.com/video/BV1Up1vzVEKS/?p=1&t=38",
       "review_scope": "timestamped_sampled_frames_and_creator_metadata",
       "checked_on": "2026-12-01"
+    },
+    {
+      "id": "reiyuki-gemini",
+      "character_id": "gemini",
+      "collection": "reiyuki-original",
+      "title": "Gemini酱 / Gemini-chan（ReiYuki ver. · 独立原创版）",
+      "creators": "ReiYuki（Rei Yuki / @YukiTojo）",
+      "observed_traits": [
+        "蓝紫渐变长双马尾 + 左侧带翼双子座（♊）发卡（经典版无发卡、蓝瞳；新版加发卡与彩虹星空瞳）",
+        "发光猫耳造型虹彩耳机（科技感装备，融合哈基米梗，无真实生物猫耳与猫尾）",
+        "白蓝配色现代科技风短外套 + 白蓝百褶裙（经典版）或星空渐变百褶裙（新版）",
+        "腿环一蓝一黄双星挂坠（对应北河二 Castor 与北河三 Pollux）、Google G / ♊ 徽标运动鞋与 Nano 香蕉全息投影"
+      ],
+      "difference_from_other_versions": "独立原创拟人版本，与 ZipZipPipe / school-op / ApprenTice 的生物猫耳猫尾设定并列区分：采用发光猫耳耳机替代真实猫耳，突出双子座双星与多模态彩虹星空瞳。",
+      "asset_ids": [
+        "reiyuki-gemini-starry-setting",
+        "reiyuki-gemini-three-view-pixiv-153130259-p1",
+        "reiyuki-gemini-classic-full-body"
+      ],
+      "source_ids": [
+        "src-15ccf6ad35",
+        "src-37fb4cc6ba",
+        "src-15945c6c96",
+        "src-8730314119",
+        "src-85eb81c878",
+        "src-512cd5a9f1"
+      ],
+      "external_url": "https://www.pixiv.net/artworks/153130259",
+      "review_scope": "author_direct_submission_and_direct_image_inspection",
+      "checked_on": "2026-12-20"
     }
   ]
 }

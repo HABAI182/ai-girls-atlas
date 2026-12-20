@@ -121,13 +121,117 @@ def outputs():
         (ROOT / 'encyclopedia/personas/README.md').read_text(encoding='utf-8'), 'persona-stats', persona_stats)
     status_names = {'local_assets': '本地图片', 'profile_and_references': '档案与外链',
                     'visual_lead': '作品线索', 'external_work_lead': '作品线索', 'wanted': '待补'}
-    index = ['# 角色与作者版本索引', '', '[看图与快速入口](../README.md) · [社区印象](../encyclopedia/personas/community-impressions.md) · [版本比较](../docs/10-variant-guide.md)', '',
-             '由 `data/characters.json` 生成；同产品的不同作者版本在各角色页分别列出。', '',
-             '| 角色 | 类型 | 当前状态 | 识别点/缺口 |', '| --- | --- | --- | --- |']
-    for char in chars:
-        traits = '；'.join(char['observed_traits'][:3]) or char['identity_rules']
-        index.append(f"| [{char['name']}]({char['id']}/README.md) | {char['entity_kind']} | {status_names[char['status']]} | {traits.replace('|', '／')} |")
-    result['characters/README.md'] = '\n'.join(index) + '\n'
+    status_order = {'local_assets': 0, 'profile_and_references': 1,
+                    'visual_lead': 2, 'external_work_lead': 2, 'wanted': 3}
+    char_groups = [
+        ('一、通用与多模态大模型 / 对话产品', {
+            'model-family', 'product-and-model-family', 'product',
+            'model-family-reference', 'model-version-reference',
+        }),
+        ('二、图像、视频、音乐与音频生成', {
+            'image-model-family', 'image-model-reference', 'image-product',
+            'image-model-version-reference', 'image-model-family-reference',
+            'video-product', 'video-model-family-reference',
+            'music-product', 'audio-product', 'creative-product',
+        }),
+        ('三、编程助手、桌面智能体与工作流工具', {
+            'coding-tool', 'workflow-tool', 'ai-product',
+        }),
+    ]
+    buckets = [[] for _ in range(len(char_groups) + 1)]
+    for idx, char in enumerate(chars):
+        placed = False
+        for g_idx, (_, kinds) in enumerate(char_groups):
+            if char['entity_kind'] in kinds:
+                buckets[g_idx].append((idx, char))
+                placed = True
+                break
+        if not placed:
+            buckets[-1].append((idx, char))
+    count_local = sum(c['status'] == 'local_assets' for c in chars)
+    count_profile = sum(c['status'] == 'profile_and_references' for c in chars)
+    count_lead = sum(c['status'] in ('visual_lead', 'external_work_lead') for c in chars)
+    wanted_names = '、'.join(c['name'] for c in chars if c['status'] == 'wanted') or '无'
+    index = [
+        '# 角色与作者版本索引', '',
+        '[看图与快速入口](../README.md) · [社区印象](../encyclopedia/personas/community-impressions.md) · '
+        '[版本比较](../docs/10-variant-guide.md) · [外部项目目录](../docs/projects.md)', '',
+        f'由 `data/characters.json` 自动生成并按领域分组（组内按资料完整度排序）；同产品的不同作者版本在各角色页分别列出。', '',
+        f'> **当前状态速览（共 {len(chars)} 条）**：本地图片 **{count_local}** · 档案与外链 **{count_profile}** · '
+        f'作品线索 **{count_lead}** · 待补 **{coverage["wanted_entities"]}**（{wanted_names}）', '',
+    ]
+    group_titles = [t for t, _ in char_groups] + ['四、平台、社区企划与历史条目']
+    for title, items in zip(group_titles, buckets):
+        if not items:
+            continue
+        items.sort(key=lambda pair: (status_order.get(pair[1]['status'], 9), pair[0]))
+        index.extend([
+            f'## {title}（{len(items)}）', '',
+            '| 角色 | 类型 | 当前状态 | 识别点/缺口 |',
+            '| --- | --- | --- | --- |',
+        ])
+        for _, char in items:
+            traits = '；'.join(char['observed_traits'][:3]) or char['identity_rules']
+            index.append(
+                f"| [{char['name']}]({char['id']}/README.md) | `{char['entity_kind']}` | "
+                f"{status_names[char['status']]} | {traits.replace('|', '／')} |"
+            )
+        index.append('')
+    result['characters/README.md'] = '\n'.join(index).rstrip() + '\n'
+
+    projects = read('projects', 'projects')
+    proj_groups = [
+        ('三、插件、监控、3D 与创作工具', ('3d', 'mmd', 'skill', '插件', '监控', 'balance-whale', 'damage-pulse', 'cleaner', '过滤', '屏蔽', 'pose-image', 'director', 'ai-model-world', 'gemineko-hive')),
+        ('二、桌宠、Live2D、游戏与语音交互', ('桌宠', '宠物', '伴侣', 'pet', 'live2d', 'galgame', '游戏', 'my-neuro', 'coopanion', 'openfish', 'astrbot', 'dsh-dafeiyu', 'persona')),
+        ('一、角色原设、设定板与图集仓库', ('设定', '立绘', '图鉴', '校园', '投稿', '皮肤', '一致性', '细节拆解', 'prompt', 'sheet', 'design', 'artwork', 'model-muses', 'ai-model-musume', 'pose-gallery', 'art-world')),
+    ]
+    p_buckets = {title: [] for title, _ in proj_groups}
+    p_buckets['四、社区导航、表情包与专题研究'] = []
+    for proj in projects:
+        repo_l = proj.get('repository', '').lower()
+        haystack = f"{repo_l} {proj.get('kind', '')} {proj.get('value_for_atlas', '')}".lower()
+        if any(k in repo_l for k in ('awesome-whale-girl', 'treapgogo/deepseek-whale-girl', 'blue-fish-archive', 'meme-pack', 'bluedafeiyu')):
+            p_buckets['四、社区导航、表情包与专题研究'].append(proj)
+            continue
+        placed = False
+        for title, kws in proj_groups:
+            if any(kw in haystack for kw in kws):
+                p_buckets[title].append(proj)
+                placed = True
+                break
+        if not placed:
+            p_buckets['四、社区导航、表情包与专题研究'].append(proj)
+    p_titles = [
+        '一、角色原设、设定板与图集仓库',
+        '二、桌宠、Live2D、游戏与语音交互',
+        '三、插件、监控、3D 与创作工具',
+        '四、社区导航、表情包与专题研究',
+    ]
+    p_lines = [
+        '# 外部 GitHub 项目与开源生态目录', '',
+        '[首页](../README.md) · [外部资源总导航](resource-hubs.md) · [角色索引](../characters/README.md) · [数据入口](../data/README.md)', '',
+        f'由 `data/projects.json` 自动生成，汇总本库已核对固定提交的 **{len(projects)} 个公开 GitHub 仓库**。'
+        '除少数明确声明可再分发许可并登记在 `data/assets.json` 的精选图片外，其余项目仅登记外链与提交哈希，不复制其代码或素材。', '',
+    ]
+    for title in p_titles:
+        items = p_buckets[title]
+        if not items:
+            continue
+        p_lines.extend([
+            f'## {title}（{len(items)}）', '',
+            '| 仓库 | 类型与价值 | 固定提交 | 许可与边界 |',
+            '| --- | --- | --- | --- |',
+        ])
+        for proj in items:
+            repo_link = f"[`{proj['repository']}`]({proj['url']})"
+            if proj.get('homepage'):
+                repo_link += f" · [站点]({proj['homepage']})"
+            sha = (proj.get('commit_sha') or '')[:10] or '—'
+            kind_val = f"**{proj.get('kind', '')}**：{proj.get('value_for_atlas', '')}".replace('|', '／')
+            rights = (proj.get('rights_note') or '').replace('|', '／')
+            p_lines.append(f"| {repo_link} | {kind_val} | `{sha}` | {rights} |")
+        p_lines.append('')
+    result['docs/projects.md'] = '\n'.join(p_lines).rstrip() + '\n'
     labels = {
         'entity_records': '角色及关联条目', 'entities_with_visual_evidence_or_leads': '有形象资料或线索',
         'wanted_entities': '仍待补形象的条目', 'entities_with_local_assets': '有本地图片的条目',

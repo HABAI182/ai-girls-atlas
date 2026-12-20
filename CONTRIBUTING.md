@@ -18,7 +18,9 @@ python scripts/verify.py
 
 ## 不会写代码也可以贡献
 
-打开[素材/来源投稿表单](https://github.com/HABAI182/ai-girls-atlas/issues/new?template=source.yml)或[更正表单](https://github.com/HABAI182/ai-girls-atlas/issues/new?template=correction.yml)，用网页填写即可。视频请附BV号、分P和时间点；声音另写是否有干音、配乐和具体分发入口。提交后由维护者整理入库。
+- **原创作者本人投稿 / 授权入库**：使用 [原创作者投稿表单](https://github.com/HABAI182/ai-girls-atlas/issues/new?template=author-submission.yml)，可直接附上 GitHub 素材仓库、Pixiv/X/B 站原帖与 CC 协议说明。
+- **补充社区来源、视频或线索**：使用 [素材/来源投稿表单](https://github.com/HABAI182/ai-girls-atlas/issues/new?template=source.yml)（视频请附 BV 号、分 P 和时间点；声音请另写是否有干音、配乐和分发入口）。
+- **勘误、署名更正或下架请求**：使用 [更正表单](https://github.com/HABAI182/ai-girls-atlas/issues/new?template=correction.yml)。提交后由维护者核验整理入库。
 
 ## 可以提交具体模型与分支形象
 

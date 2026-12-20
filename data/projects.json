@@ -1155,6 +1155,31 @@
       "review_scope": "public_github_metadata_and_commit_sha",
       "runtime_tested": false,
       "checked_on": "2026-12-20"
+    },
+    {
+      "id": "project-yukitojo-gemini-artwork",
+      "repository": "YukiTojo/Gemini-artwork",
+      "url": "https://github.com/YukiTojo/Gemini-artwork",
+      "homepage": "https://www.pixiv.net/artworks/153130259",
+      "commit_sha": "ba2fef5cb86af1ce3b65a78da97a86bc03877669",
+      "git_tree_sha": "6493b9db03633d9d5d93102ed88154908d28b700",
+      "kind": "独立原创 Gemini 娘角色设定集（立绘、三视图、表情与 Q 版，CC BY-NC-SA 4.0）",
+      "value_for_atlas": "原作者 Rei Yuki（@YukiTojo）维护的规范化独立原创 Gemini 拟人设定集，含 8 张高分辨率设定图、SHA-256 清单与详尽第三方权利排除声明（对应 Issue #1）。",
+      "rights_note": "作者在 ASSET-LICENSE.zh-CN.md 与 Issue #1 明确声明 CC BY-NC-SA 4.0（不含 Google/Gemini 或镜音铃等第三方权利），已留存许可与排除声明于 licenses/upstream/reiyuki-gemini-artwork/。",
+      "character_ids": [
+        "gemini"
+      ],
+      "local_asset_ids": [
+        "reiyuki-gemini-classic-full-body"
+      ],
+      "source_ids": [
+        "src-85eb81c878",
+        "src-512cd5a9f1",
+        "src-15ccf6ad35"
+      ],
+      "review_scope": "pinned_repository_manifest_and_direct_image_inspection",
+      "runtime_tested": false,
+      "checked_on": "2026-12-20"
     }
   ]
 }

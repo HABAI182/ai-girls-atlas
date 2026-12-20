@@ -2647,6 +2647,77 @@
       },
       "modifications": "保留原PNG字节，仅安排归档路径。",
       "collected_on": "2026-10-21"
+    },
+    {
+      "id": "reiyuki-gemini-starry-setting",
+      "character_id": "gemini",
+      "collection": "reiyuki",
+      "title": "Gemini-chan（ReiYuki ver.）星空渐变裙立绘、虹膜细节参考与 Nano 香蕉全息投影",
+      "kind": "character-sheet-setting",
+      "path": "assets/reiyuki/gemini/reiyuki-gemini-starry-setting.jpg",
+      "bytes": 392765,
+      "sha256": "10f0bd2dd5d667ba2a616c9c4fa1090e745edfb6bc523a2af130f3ca7bc242e2",
+      "creators": [
+        "ReiYuki（Rei Yuki / @YukiTojo）"
+      ],
+      "source_url": "https://x.com/geminichanai/status/2130980463695266257",
+      "retrieved_url": "https://pbs.twimg.com/media/HZLDbijaUAA-SHJ.jpg?name=orig",
+      "supplier": "ReiYuki（X 官方账号 @geminichanai 同步发布，Issue #1 授权）",
+      "license": {
+        "status": "author_declared",
+        "identifier": "CC-BY-NC-SA-4.0",
+        "evidence_url": "https://github.com/HABAI182/ai-girls-atlas/issues/1",
+        "note": "原作者 ReiYuki（@YukiTojo）在 Issue #1 明确采用 CC BY-NC-SA 4.0 并授权本资料库保存与公开展示；不转授 Google / Gemini 品牌或第三方标识权利。"
+      },
+      "modifications": "原文件字节保留；仅按仓库规范命名与归档。"
+    },
+    {
+      "id": "reiyuki-gemini-three-view-pixiv-153130259-p1",
+      "character_id": "gemini",
+      "collection": "reiyuki",
+      "title": "Gemini-chan（ReiYuki ver.）星空渐变裙正/侧/背三视图（Pixiv 153130259 p1）",
+      "kind": "three-view",
+      "path": "assets/reiyuki/gemini/reiyuki-gemini-three-view-pixiv-153130259-p1.png",
+      "bytes": 2352475,
+      "sha256": "d12f12eaa70afded1c1d73af2bf436ce97ae27a93ba7b7dcfab78af38d7624dc",
+      "creators": [
+        "ReiYuki（Rei Yuki / @YukiTojo）"
+      ],
+      "source_url": "https://www.pixiv.net/artworks/153130259",
+      "retrieved_url": "https://i.pximg.net/img-original/img/2026/12/12/07/21/26/153130259_p1.png",
+      "supplier": "ReiYuki（Pixiv 153130259 原始发布页，Issue #1 授权）",
+      "license": {
+        "status": "author_declared",
+        "identifier": "CC-BY-NC-SA-4.0",
+        "evidence_url": "https://github.com/HABAI182/ai-girls-atlas/issues/1",
+        "note": "原作者 ReiYuki（@YukiTojo）在 Issue #1 明确采用 CC BY-NC-SA 4.0 并授权本资料库保存与公开展示；不转授 Google / Gemini 品牌或第三方标识权利。"
+      },
+      "modifications": "原文件字节保留；仅按仓库规范命名与归档。"
+    },
+    {
+      "id": "reiyuki-gemini-classic-full-body",
+      "character_id": "gemini",
+      "collection": "reiyuki",
+      "title": "Gemini-chan（ReiYuki ver.）白蓝科技风透明底全身立绘（YukiTojo/Gemini-artwork 01）",
+      "kind": "normal-alternate",
+      "path": "assets/reiyuki/gemini/reiyuki-gemini-classic-full-body.png",
+      "bytes": 1763827,
+      "sha256": "03d43096f6f27c24f7faa5d44796f5e82c51213b78ba6f93f766f8ad79ceb989",
+      "creators": [
+        "ReiYuki（Rei Yuki / @YukiTojo）"
+      ],
+      "source_url": "https://github.com/YukiTojo/Gemini-artwork/blob/ba2fef5cb86af1ce3b65a78da97a86bc03877669/artwork/01-full-body.png",
+      "retrieved_url": "https://raw.githubusercontent.com/YukiTojo/Gemini-artwork/ba2fef5cb86af1ce3b65a78da97a86bc03877669/artwork/01-full-body.png",
+      "supplier": "YukiTojo/Gemini-artwork",
+      "license": {
+        "status": "author_declared",
+        "identifier": "CC-BY-NC-SA-4.0",
+        "evidence_url": "https://github.com/YukiTojo/Gemini-artwork/blob/ba2fef5cb86af1ce3b65a78da97a86bc03877669/ASSET-LICENSE.zh-CN.md",
+        "note": "原作者 Rei Yuki 在 ASSET-LICENSE.zh-CN.md 声明 CC BY-NC-SA 4.0（仅涵盖作者实际拥有或有权授予的权利，不含 Google/Gemini 或镜音铃等第三方权利，详见 licenses/upstream/reiyuki-gemini-artwork/）。"
+      },
+      "modifications": "原文件字节保留（1,763,827 bytes，与上游 asset-manifest.json SHA-256 一致）；仅调整本仓库路径。",
+      "supplier_tree_sha": "6493b9db03633d9d5d93102ed88154908d28b700",
+      "upstream_path": "artwork/01-full-body.png"
     }
   ]
 }

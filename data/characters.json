@@ -403,7 +403,10 @@
       "aliases": [
         "Gemini娘",
         "双子娘",
-        "猫娘"
+        "猫娘",
+        "Gemini酱",
+        "Gemini-chan",
+        "Geminiちゃん"
       ],
       "observed_traits": [
         "蓝紫渐变长发",
@@ -453,7 +456,13 @@
         "src-da98d010a0",
         "src-87fb04fd88",
         "src-4df2435bc2",
-        "src-06db98e13c"
+        "src-06db98e13c",
+        "src-15ccf6ad35",
+        "src-37fb4cc6ba",
+        "src-15945c6c96",
+        "src-8730314119",
+        "src-85eb81c878",
+        "src-512cd5a9f1"
       ],
       "local_asset_ids": [
         "zipzippipe-pixiv-148186519-p04",
@@ -461,7 +470,10 @@
         "jadpp-gemini-dual-prism-translator-v4",
         "school-op-gemini",
         "apprentice-gemini-chibi",
-        "apprentice-gemini-girl"
+        "apprentice-gemini-girl",
+        "reiyuki-gemini-starry-setting",
+        "reiyuki-gemini-three-view-pixiv-153130259-p1",
+        "reiyuki-gemini-classic-full-body"
       ],
       "not_claimed": [
         "官方统一形象",
@@ -473,7 +485,8 @@
         "apprentice-gemini",
         "lmy-sheets-10",
         "zipzippipe-gemini-hydrogen",
-        "zipzippipe-gemini-carbon"
+        "zipzippipe-gemini-carbon",
+        "reiyuki-gemini"
       ],
       "persona_profile_id": "persona-atlas-gemini",
       "persona_profile_path": "encyclopedia/personas/gemini.md",

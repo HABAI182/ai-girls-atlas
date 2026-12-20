@@ -32,6 +32,9 @@
 | [校园系列正面全身人设](../../assets/school-op/gemini/school-op-gemini.png) | school-portrait / school-op | CC-BY-NC-4.0 |
 | [ApprenTice Q版](../../assets/apprentice/gemini/apprentice-gemini-chibi.png) | chibi-derivative / apprentice | CC-BY-NC-SA-4.0 |
 | [ApprenTice 常规比例](../../assets/apprentice/gemini/apprentice-gemini-girl.png) | portrait-derivative / apprentice | CC-BY-NC-SA-4.0 |
+| [ReiYuki 星空渐变裙设定立绘与虹膜/Nano香蕉参考](../../assets/reiyuki/gemini/reiyuki-gemini-starry-setting.jpg) | character-sheet-setting / reiyuki | CC-BY-NC-SA-4.0（作者投稿授权） |
+| [ReiYuki 星空渐变裙正/侧/背三视图](../../assets/reiyuki/gemini/reiyuki-gemini-three-view-pixiv-153130259-p1.png) | three-view / reiyuki | CC-BY-NC-SA-4.0（作者投稿授权） |
+| [ReiYuki 白蓝科技风透明底全身立绘（经典版）](../../assets/reiyuki/gemini/reiyuki-gemini-classic-full-body.png) | normal-alternate / reiyuki | CC-BY-NC-SA-4.0（上游清单同步） |
 
 文件保持原字节；完整作者、原帖、下载供应方和SHA-256见[assets.json](../../data/assets.json)。
 
@@ -52,6 +55,17 @@
 识别点：蓝紫渐变长发；猫耳猫尾；异色瞳与星形元素。
 
 [作者发布的提示词文件](https://github.com/Apprentice-Geo/AI-Fanworks/blob/ee1f5176710f3bcfd60ee5cb0af00f77ed96748e/ApprenTice/AI-Girls-and-Chibis/Prompts.md)。这是该派生系列的提示词，不冒充早期原角色提示词。
+
+### ReiYuki 独立原创版 · `Gemini-chan（ReiYuki ver.）`（Issue #1 作者直接投稿）
+
+- **作者署名**：**ReiYuki（Rei Yuki / `@YukiTojo`）**；独立原创非官方拟人形象，非其他作者版本的衍生设计。
+- **与生物猫耳版本的差异**：不采用真实猫耳与猫尾，改用融合中文社区“哈基米”梗的**发光猫耳造型虹彩耳机**；突出双子座意象与多模态视觉。
+- **核心识别点**：蓝紫渐变长双马尾 + 左侧带翼双子座（`♊`）发卡；发光猫耳虹彩耳机；彩虹星空瞳（经典版为蓝瞳）；白蓝科技风短外套 + 白蓝百褶裙（经典版）或星空渐变百褶裙（新版）；腿环一蓝一黄双星挂坠（北河二 Castor & 北河三 Pollux）；Google `G` / `♊` 徽标运动鞋与 **Nano 香蕉全息投影**。
+- **授权与权利边界**：**CC BY-NC-SA 4.0**（原作者在 [Issue #1](https://github.com/HABAI182/ai-girls-atlas/issues/1) 与 [`YukiTojo/Gemini-artwork`](https://github.com/YukiTojo/Gemini-artwork) 明确声明，仅涵盖作者持有权利部分，不含 Google/Gemini 品牌标识或镜音铃等第三方权利；完整声明已归档于 [`licenses/upstream/reiyuki-gemini-artwork/`](../../licenses/upstream/reiyuki-gemini-artwork/ASSET-LICENSE.zh-CN.md)）。
+- **原帖与完整素材仓库**：[Pixiv 153130259](https://www.pixiv.net/artworks/153130259) · [X `@geminichanai`](https://x.com/geminichanai/status/2130980463695266257) · [百度贴吧](https://tieba.baidu.com/p/11226789222) · [GitHub 8 图完整设定集 `YukiTojo/Gemini-artwork`](https://github.com/YukiTojo/Gemini-artwork)
+- **多语种简介**：
+  - **English**: *Gemini-chan (ReiYuki ver.)* — Independent original anthropomorphized design for Google Gemini by ReiYuki, featuring blue-purple gradient twin-tails with a Gemini hairpin, white-and-blue techwear, glowing cat-ear headphones (tech gear, not biological ears), rainbow starry eyes, Castor & Pollux star charms on leg rings, and a Nano Banana hologram (CC BY-NC-SA 4.0).
+  - **日本語**：*Geminiちゃん（ReiYuki ver.）* — ReiYuki による Google Gemini のオリジナル擬人化デザイン。青紫グラデーションのツインテールと双子座ヘアピン、白青のテック系衣装、光る猫耳ヘッドホン（本物の猫耳ではない）、虹色の星空の瞳、カストルとポルックスの双星チャーム付きレッグリングが特徴（CC BY-NC-SA 4.0）。
 
 ## 外部设定、三视图与作品
 

@@ -762,6 +762,31 @@
       ],
       "contribution": "角色改编图的作者说明与标签，未逐图核验。",
       "date_note": "本轮收录日期不是创作首发日期。"
+    },
+    {
+      "id": "author-reiyuki",
+      "name": "ReiYuki（Rei Yuki / @YukiTojo）",
+      "roles": [
+        "character_original",
+        "original_art_publisher",
+        "reference_sheet_author"
+      ],
+      "character_ids": [
+        "gemini"
+      ],
+      "source_ids": [
+        "src-15ccf6ad35",
+        "src-37fb4cc6ba",
+        "src-15945c6c96",
+        "src-85eb81c878"
+      ],
+      "source_urls": [
+        "https://www.pixiv.net/artworks/153130259",
+        "https://x.com/geminichanai/status/2130980463695266257",
+        "https://github.com/YukiTojo/Gemini-artwork",
+        "https://github.com/HABAI182/ai-girls-atlas/issues/1"
+      ],
+      "contribution": "独立原创 Gemini-chan（ReiYuki ver.）角色设计与设定集（CC BY-NC-SA 4.0），以发光猫耳耳机、双子座双星挂坠与彩虹星空瞳区别于生物猫耳版本。"
     }
   ]
 }

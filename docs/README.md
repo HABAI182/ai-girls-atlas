@@ -1,10 +1,10 @@
 # 研究与专题导航
 
-[返回首页](../README.md) · [完整角色索引](../characters/README.md) · [收录统计](collection-status.md) · [更新日志](updates.md) · [外部资源总导航](resource-hubs.md)
+[返回首页](../README.md) · [分组角色索引](../characters/README.md) · [收录统计](collection-status.md) · [更新日志](updates.md) · [外部资源总导航](resource-hubs.md) · [开源项目全表](projects.md)
 
 ## ① 常用总入口
 
-- **资源与更新**：[外部资源、仓库与社区总导航](resource-hubs.md) · [更新日志与历次续更归档（13–24 期）](updates.md)
+- **资源与更新**：[外部资源、仓库与社区总导航](resource-hubs.md) · [GitHub 开源项目全表（自动生成）](projects.md) · [更新日志与历次续更归档（13–24 期）](updates.md)
 - **创作与视频**：[创作百科总入口](../encyclopedia/README.md) · [梗百科](../encyclopedia/memes/README.md) · [角色演出](../encyclopedia/performances/README.md) · [视频品类与案例库](../videos/README.md) · [视觉风格比较](../videos/styles.md) · [素材与工作流入口](../videos/materials.md)
 
 ## ② 最新专题与历次续更
