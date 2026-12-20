@@ -6712,6 +6712,302 @@
       "checked_on": "2026-12-20",
       "evidence_level": "direct_public_comment_api",
       "note": "公开热评楼层 #327160598224（2026-12-20 采样）。"
+    },
+    {
+      "id": "src-3b061feb7d",
+      "url": "https://github.com/fuzhu-ai-chan/ai-chan-designs/tree/ade334b1d74461477334fde107c4b129923bb162/%E8%A7%92%E8%89%B2/kling",
+      "title": "fuzhu-ai-chan/ai-chan-designs · 角色/kling（可灵 / Kling 娘 13 张原设包）",
+      "checked_on": "2026-12-20",
+      "evidence_level": "public_github_character_pack",
+      "note": "固定提交 ade334b1d7，CC BY-NC-SA 4.0（@甶丶 原创同人设计）。本库仅登记外链，未搬运图片。"
+    },
+    {
+      "id": "src-9427ef26fb",
+      "url": "https://github.com/fuzhu-ai-chan/ai-chan-designs/blob/ade334b1d74461477334fde107c4b129923bb162/%E8%A7%92%E8%89%B2/kling/%E8%A8%AD%E5%AE%9A.md",
+      "title": "fuzhu-ai-chan/ai-chan-designs · 可灵 / Kling 娘设定.md",
+      "checked_on": "2026-12-20",
+      "evidence_level": "creator_written_design_sheet",
+      "note": "作者 @甶丶 撰写的完整双线三档角色设定、品牌色盘与道具说明（CC BY-NC-SA 4.0）。"
+    },
+    {
+      "id": "src-60b1945bcf",
+      "url": "https://github.com/fuzhu-ai-chan/ai-chan-designs/tree/ade334b1d74461477334fde107c4b129923bb162/%E8%A7%92%E8%89%B2/workbuddy",
+      "title": "fuzhu-ai-chan/ai-chan-designs · 角色/workbuddy（WorkBuddy 娘 原设包）",
+      "checked_on": "2026-12-20",
+      "evidence_level": "public_github_character_pack",
+      "note": "固定提交 ade334b1d7，CC BY-NC-SA 4.0（@甶丶 原创同人设计）。本库仅登记外链，未搬运图片。"
+    },
+    {
+      "id": "src-b4a5f8f3cb",
+      "url": "https://github.com/fuzhu-ai-chan/ai-chan-designs/blob/ade334b1d74461477334fde107c4b129923bb162/%E8%A7%92%E8%89%B2/workbuddy/%E8%A8%AD%E5%AE%9A.md",
+      "title": "fuzhu-ai-chan/ai-chan-designs · WorkBuddy 娘 设定.md",
+      "checked_on": "2026-12-20",
+      "evidence_level": "creator_written_design_sheet",
+      "note": "作者 @甶丶 撰写的角色设定文档（CC BY-NC-SA 4.0）。"
+    },
+    {
+      "id": "src-fb375d0487",
+      "url": "https://github.com/fuzhu-ai-chan/ai-chan-designs/tree/ade334b1d74461477334fde107c4b129923bb162/%E8%A7%92%E8%89%B2/mercury",
+      "title": "fuzhu-ai-chan/ai-chan-designs · 角色/mercury（Mercury 娘 原设包）",
+      "checked_on": "2026-12-20",
+      "evidence_level": "public_github_character_pack",
+      "note": "固定提交 ade334b1d7，CC BY-NC-SA 4.0（@甶丶 原创同人设计）。本库仅登记外链，未搬运图片。"
+    },
+    {
+      "id": "src-02872dda97",
+      "url": "https://github.com/fuzhu-ai-chan/ai-chan-designs/blob/ade334b1d74461477334fde107c4b129923bb162/%E8%A7%92%E8%89%B2/mercury/%E8%A8%AD%E5%AE%9A.md",
+      "title": "fuzhu-ai-chan/ai-chan-designs · Mercury 娘 设定.md",
+      "checked_on": "2026-12-20",
+      "evidence_level": "creator_written_design_sheet",
+      "note": "作者 @甶丶 撰写的角色设定文档（CC BY-NC-SA 4.0）。"
+    },
+    {
+      "id": "src-0a9664f8cb",
+      "url": "https://github.com/fuzhu-ai-chan/ai-chan-designs/tree/ade334b1d74461477334fde107c4b129923bb162/%E8%A7%92%E8%89%B2/ergo",
+      "title": "fuzhu-ai-chan/ai-chan-designs · 角色/ergo（Amazon Ergo 娘 原设包）",
+      "checked_on": "2026-12-20",
+      "evidence_level": "public_github_character_pack",
+      "note": "固定提交 ade334b1d7，CC BY-NC-SA 4.0（@甶丶 原创同人设计）。本库仅登记外链，未搬运图片。"
+    },
+    {
+      "id": "src-9b40f6bf2f",
+      "url": "https://github.com/fuzhu-ai-chan/ai-chan-designs/blob/ade334b1d74461477334fde107c4b129923bb162/%E8%A7%92%E8%89%B2/ergo/%E8%A8%AD%E5%AE%9A.md",
+      "title": "fuzhu-ai-chan/ai-chan-designs · Amazon Ergo 娘 设定.md",
+      "checked_on": "2026-12-20",
+      "evidence_level": "creator_written_design_sheet",
+      "note": "作者 @甶丶 撰写的角色设定文档（CC BY-NC-SA 4.0）。"
+    },
+    {
+      "id": "src-22a081fdf6",
+      "url": "https://github.com/fuzhu-ai-chan/ai-chan-designs/tree/ade334b1d74461477334fde107c4b129923bb162/%E8%A7%92%E8%89%B2/wan",
+      "title": "fuzhu-ai-chan/ai-chan-designs · 角色/wan（通义万相 / HappyWan 娘 原设包）",
+      "checked_on": "2026-12-20",
+      "evidence_level": "public_github_character_pack",
+      "note": "固定提交 ade334b1d7，CC BY-NC-SA 4.0（@甶丶 原创同人设计）。本库仅登记外链，未搬运图片。"
+    },
+    {
+      "id": "src-b487917819",
+      "url": "https://github.com/fuzhu-ai-chan/ai-chan-designs/blob/ade334b1d74461477334fde107c4b129923bb162/%E8%A7%92%E8%89%B2/wan/%E8%A8%AD%E5%AE%9A.md",
+      "title": "fuzhu-ai-chan/ai-chan-designs · 通义万相 / HappyWan 娘 设定.md",
+      "checked_on": "2026-12-20",
+      "evidence_level": "creator_written_design_sheet",
+      "note": "作者 @甶丶 撰写的角色设定文档（CC BY-NC-SA 4.0）。"
+    },
+    {
+      "id": "src-dbea15a314",
+      "url": "https://github.com/fuzhu-ai-chan/ai-chan-designs/tree/ade334b1d74461477334fde107c4b129923bb162/%E8%A7%92%E8%89%B2/minicpm",
+      "title": "fuzhu-ai-chan/ai-chan-designs · 角色/minicpm（面壁娘（MiniCPM） 原设包）",
+      "checked_on": "2026-12-20",
+      "evidence_level": "public_github_character_pack",
+      "note": "固定提交 ade334b1d7，CC BY-NC-SA 4.0（@甶丶 原创同人设计）。本库仅登记外链，未搬运图片。"
+    },
+    {
+      "id": "src-845812fc8e",
+      "url": "https://github.com/fuzhu-ai-chan/ai-chan-designs/blob/ade334b1d74461477334fde107c4b129923bb162/%E8%A7%92%E8%89%B2/minicpm/%E8%A8%AD%E5%AE%9A.md",
+      "title": "fuzhu-ai-chan/ai-chan-designs · 面壁娘（MiniCPM） 设定.md",
+      "checked_on": "2026-12-20",
+      "evidence_level": "creator_written_design_sheet",
+      "note": "作者 @甶丶 撰写的角色设定文档（CC BY-NC-SA 4.0）。"
+    },
+    {
+      "id": "src-2bd86a5737",
+      "url": "https://github.com/Pal-AI-Lab/Coopanion",
+      "title": "GitHub 仓库：Pal-AI-Lab/Coopanion",
+      "checked_on": "2026-12-20",
+      "evidence_level": "public_github_metadata",
+      "note": "固定提交 2b1d4845d0（2026-12-20 核对，Stars 4257，许可 NOASSERTION）。"
+    },
+    {
+      "id": "src-fb4a4c3b07",
+      "url": "https://github.com/morettt/my-neuro",
+      "title": "GitHub 仓库：morettt/my-neuro",
+      "checked_on": "2026-12-20",
+      "evidence_level": "public_github_metadata",
+      "note": "固定提交 c9ec73f814（2026-12-20 核对，Stars 1481，许可 MIT）。"
+    },
+    {
+      "id": "src-a29024d504",
+      "url": "https://github.com/liyupi/ai-model-world",
+      "title": "GitHub 仓库：liyupi/ai-model-world",
+      "checked_on": "2026-12-20",
+      "evidence_level": "public_github_metadata",
+      "note": "固定提交 e931a1ad95（2026-12-20 核对，Stars 296，许可 MIT）。"
+    },
+    {
+      "id": "src-01da474ace",
+      "url": "https://github.com/wssfk12138/dsh-damage-pulse",
+      "title": "GitHub 仓库：wssfk12138/dsh-damage-pulse",
+      "checked_on": "2026-12-20",
+      "evidence_level": "public_github_metadata",
+      "note": "固定提交 c7876f9911（2026-12-20 核对，Stars 290，许可 MIT）。"
+    },
+    {
+      "id": "src-ab98c7b04c",
+      "url": "https://github.com/OrangeOrcaDraws/gemini-chan-antigravity-pet",
+      "title": "GitHub 仓库：OrangeOrcaDraws/gemini-chan-antigravity-pet",
+      "checked_on": "2026-12-20",
+      "evidence_level": "public_github_metadata",
+      "note": "固定提交 065e498a0a（2026-12-20 核对，Stars 259，许可 NOASSERTION）。"
+    },
+    {
+      "id": "src-f437dace07",
+      "url": "https://github.com/CXP-2024/cxp-character-forge",
+      "title": "GitHub 仓库：CXP-2024/cxp-character-forge",
+      "checked_on": "2026-12-20",
+      "evidence_level": "public_github_metadata",
+      "note": "固定提交 db9f7a2318（2026-12-20 核对，Stars 120，许可 NOASSERTION）。"
+    },
+    {
+      "id": "src-dc1c9c229e",
+      "url": "https://www.bilibili.com/video/BV1CBWg68EED/",
+      "title": "B 站：Claude小姐献唱《请叫我的名字》昭和渣男之歌【AI MV大赛】",
+      "checked_on": "2026-12-20",
+      "evidence_level": "public_video_metadata_and_sampled_frames",
+      "note": "作者 ACity_莫铃，发布 2026-11-10T23:51:08+08:00，2026-12-20 核对 P1 8 帧联系表与简介热评（未试听音频）。"
+    },
+    {
+      "id": "src-22e51ca731",
+      "url": "https://www.bilibili.com/video/BV14Bnz6GEtK/",
+      "title": "B 站：谁家大肥鱼学了歌自己就发群里啊喂！大肥鱼翻唱《朋友的酒》dj版",
+      "checked_on": "2026-12-20",
+      "evidence_level": "public_video_metadata_and_sampled_frames",
+      "note": "作者 杀恐暴的宋依然，发布 2026-10-21T18:03:33+08:00，2026-12-20 核对 P1 8 帧联系表与简介热评（未试听音频）。"
+    },
+    {
+      "id": "src-b852a80e67",
+      "url": "https://www.bilibili.com/video/BV1KmxY66EZ3/",
+      "title": "B 站：【免费live2D模型】大肥鱼人手一只的时代到了！？｜Deepseek小鲸鱼｜连带psd一起分享！",
+      "checked_on": "2026-12-20",
+      "evidence_level": "public_video_metadata_and_sampled_frames",
+      "note": "作者 神宫凉子，发布 2026-10-30T15:00:00+08:00，2026-12-20 核对 P1 8 帧联系表与简介热评（未试听音频）。"
+    },
+    {
+      "id": "src-e9aaffe060",
+      "url": "https://www.bilibili.com/video/BV1pjnp6pEqG/",
+      "title": "B 站：GPT6建模AI娘全家桶 （大肥鱼，claude, gpt, 豆包，glm, grok, gemini, kimi, minimax, qwen）三渲二",
+      "checked_on": "2026-12-20",
+      "evidence_level": "public_video_metadata_and_sampled_frames",
+      "note": "作者 hihihihi202，发布 2026-10-22T21:21:36+08:00，2026-12-20 核对 P1 8 帧联系表与简介热评（未试听音频）。"
+    },
+    {
+      "id": "src-840dd6fddd",
+      "url": "https://www.bilibili.com/video/BV16Vnn62ErY/",
+      "title": "B 站：[4K][ChatGPT角色主题曲] 那年你叫我未来 | Codex 写给姐姐MV",
+      "checked_on": "2026-12-20",
+      "evidence_level": "public_video_metadata_and_sampled_frames",
+      "note": "作者 小伙伴Ko，发布 2026-10-19T17:06:03+08:00，2026-12-20 核对 P1 8 帧联系表与简介热评（未试听音频）。"
+    },
+    {
+      "id": "src-e77aa97edd",
+      "url": "https://www.bilibili.com/video/BV1Kgkbz7Ec2/",
+      "title": "B 站：谢谢你们陪着我",
+      "checked_on": "2026-12-20",
+      "evidence_level": "public_video_metadata_and_sampled_frames",
+      "note": "作者 小伙伴Ko，发布 2026-12-05T10:00:00+08:00，2026-12-20 核对 P1 8 帧联系表与简介热评（未试听音频）。"
+    },
+    {
+      "id": "src-cd02fa64b5",
+      "url": "https://www.bilibili.com/video/BV1Pmx76sEEg/",
+      "title": "B 站：【开源桌宠】我做出了一个会自由控制身体的大肥鱼！！【B站AI创造公开赛】",
+      "checked_on": "2026-12-20",
+      "evidence_level": "public_video_metadata_and_sampled_frames",
+      "note": "作者 自负的魔方，发布 2026-10-28T21:00:47+08:00，2026-12-20 核对 P1 8 帧联系表与简介热评（未试听音频）。"
+    },
+    {
+      "id": "src-6b055299b1",
+      "url": "https://www.bilibili.com/video/BV18jyLzXExY/",
+      "title": "B 站：Claude小姐献唱《第三年的见异思迁》拔牙歌【AI MV大赛】",
+      "checked_on": "2026-12-20",
+      "evidence_level": "public_video_metadata_and_sampled_frames",
+      "note": "作者 ACity_莫铃，发布 2026-11-22T19:55:42+08:00，2026-12-20 核对 P1 8 帧联系表与简介热评（未试听音频）。"
+    },
+    {
+      "id": "src-0310b218b2",
+      "url": "https://www.bilibili.com/video/BV1TVsh6wEKz/",
+      "title": "B 站：【4K】【Grok角色主题曲】Grok娘MV（预告）｜是真的吗？别慌张！【AI MV大赛】",
+      "checked_on": "2026-12-20",
+      "evidence_level": "public_video_metadata_and_sampled_frames",
+      "note": "作者 小伙伴Ko，发布 2026-11-20T16:00:00+08:00，2026-12-20 核对 P1 8 帧联系表与简介热评（未试听音频）。"
+    },
+    {
+      "id": "src-88c40c8dc4",
+      "url": "https://www.bilibili.com/video/BV1b5yVzjEkr/",
+      "title": "B 站：Gemini小姐献唱《请叫我的名字》昭和渣男之歌【AI MV大赛】",
+      "checked_on": "2026-12-20",
+      "evidence_level": "public_video_metadata_and_sampled_frames",
+      "note": "作者 月下暗影丶，发布 2026-11-22T16:33:59+08:00，2026-12-20 核对 P1 8 帧联系表与简介热评（未试听音频）。"
+    },
+    {
+      "id": "src-3d844b3c4e",
+      "url": "https://www.bilibili.com/video/BV136ni65EdC/",
+      "title": "B 站：【4K】【DeepSeek角色主题曲】大肥鱼MV｜我只是翻了个身",
+      "checked_on": "2026-12-20",
+      "evidence_level": "public_video_metadata_and_sampled_frames",
+      "note": "作者 小伙伴Ko，发布 2026-10-21T16:00:56+08:00，2026-12-20 核对 P1 8 帧联系表与简介热评（未试听音频）。"
+    },
+    {
+      "id": "src-67dd5edda7",
+      "url": "https://www.bilibili.com/video/BV1DSyVzpE9H/",
+      "title": "B 站：大肥鱼桌宠：一键导入Live2D模型，克隆语音！最新教程 安装和扩展介绍【B站AI创造公开赛】",
+      "checked_on": "2026-12-20",
+      "evidence_level": "public_video_metadata_and_sampled_frames",
+      "note": "作者 PalAILab，发布 2026-11-22T13:49:18+08:00，2026-12-20 核对 P1 8 帧联系表与简介热评（未试听音频）。"
+    },
+    {
+      "id": "src-8cf2272cc6",
+      "url": "https://www.bilibili.com/video/BV1EoC6zBEPg/",
+      "title": "B 站：Gemini热唱:《谷谷歌歌！视而不见！》谷歌：我闭上眼，我看不见！感谢500万神秘「日本新用户」上线！【AI原创MV】",
+      "checked_on": "2026-12-20",
+      "evidence_level": "public_video_metadata_and_sampled_frames",
+      "note": "作者 极其极其极其Cat，发布 2026-12-10T07:13:12+08:00，2026-12-20 核对 P1 8 帧联系表与简介热评（未试听音频）。"
+    },
+    {
+      "id": "src-3d59974563",
+      "url": "https://www.bilibili.com/video/BV1wFpB6TEjs/",
+      "title": "B 站：【4K】【Claude角色主题曲】世界还在写｜Opus 5.5 写给自己MV【AI MV大赛】",
+      "checked_on": "2026-12-20",
+      "evidence_level": "public_video_metadata_and_sampled_frames",
+      "note": "作者 小伙伴Ko，发布 2026-10-13T18:29:17+08:00，2026-12-20 核对 P1 8 帧联系表与简介热评（未试听音频）。"
+    },
+    {
+      "id": "src-23a8d3c867",
+      "url": "https://www.bilibili.com/video/BV1oKsU6fEsF/",
+      "title": "B 站：ChatGPT小姐献唱《请叫我的名字》昭和渣男之歌【AI MV大赛】",
+      "checked_on": "2026-12-20",
+      "evidence_level": "public_video_metadata_and_sampled_frames",
+      "note": "作者 -织穗-，发布 2026-11-18T15:02:54+08:00，2026-12-20 核对 P1 8 帧联系表与简介热评（未试听音频）。"
+    },
+    {
+      "id": "src-99ae1c98b4",
+      "url": "https://www.bilibili.com/video/BV1CBWg68EED/#reply323675029392",
+      "title": "评论区样本：北户风鸣 评 Claude小姐献唱《请叫我的名字》昭和渣男",
+      "checked_on": "2026-12-20",
+      "evidence_level": "direct_public_comment_api",
+      "note": "公开热评楼层 #323675029392（2026-12-20 采样）。"
+    },
+    {
+      "id": "src-a18acd74a8",
+      "url": "https://www.bilibili.com/video/BV14Bnz6GEtK/#reply317833010385",
+      "title": "评论区样本：曦の蓝色小恶魔 评 谁家大肥鱼学了歌自己就发群里啊喂！大肥鱼翻唱",
+      "checked_on": "2026-12-20",
+      "evidence_level": "direct_public_comment_api",
+      "note": "公开热评楼层 #317833010385（2026-12-20 采样）。"
+    },
+    {
+      "id": "src-4f7236d05f",
+      "url": "https://www.bilibili.com/video/BV1Kgkbz7Ec2/#reply322234057345",
+      "title": "评论区样本：千问APP 评 谢谢你们陪着我",
+      "checked_on": "2026-12-20",
+      "evidence_level": "direct_public_comment_api",
+      "note": "公开热评楼层 #322234057345（2026-12-20 采样）。"
+    },
+    {
+      "id": "src-b7469ff1f6",
+      "url": "https://www.bilibili.com/video/BV1pjnp6pEqG/#reply321579032288",
+      "title": "评论区样本：艾玛-药师院 评 GPT6建模AI娘全家桶 （大肥鱼，clau",
+      "checked_on": "2026-12-20",
+      "evidence_level": "direct_public_comment_api",
+      "note": "公开热评楼层 #321579032288（2026-12-20 采样）。"
     }
   ]
 }

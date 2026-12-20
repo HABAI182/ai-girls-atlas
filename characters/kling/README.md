@@ -2,19 +2,28 @@
 
 [人设、说话与做事风格](../../encyclopedia/personas/kling.md)：含证据范围和本库创作版对白。
 
-资料日期：2026-10-21。类型：`video-product`；状态：`wanted`。
+资料日期：2026-12-20。类型：`video-product`；状态：`profile_and_references`（已确认 `@甶丶` 满编原设包，非官方授权同人）。
 
 ## 形象与版本
 
-署名：None。
+署名：**@甶丶**（pixiv `72492206`，CC BY-NC-SA 4.0，仅登记外链与文字设定要点，未搬运图片文件）。
 
-检索别称：可灵。
+检索别称：可灵、可灵娘。
 
-尚未确认可采用的完整角色方案；保留待补。
+### 核心识别点（据 `@甶丶` `角色/kling/设定.md` 摘要）
 
-已核对 [快手的 Kling 4.0 公告](https://ir.kuaishou.com/news-releases/news-release-details/kling-ai-officially-launches-next-generation-kling-40-raising)，其中列出三视图、分镜和参考视频等输入。拟人作品仍待确认。
+- 纯人类少女（无兽耳），宋明飞仙双环高髻 + 翠玉绿→冰青→电光蓝渐变长卷发 + 双颊亮柠檬黄 `#E8FF3B` 挑染。
+- 快手烈焰橙 `#FF4906` 双眸，左鬓统一佩戴官方快手双圆摄影机发卡。
+- 极光翠 `#00F275` × 电光蓝 `#0052FF` × 烈焰橙 `#FF4906` 色盘与立体双翼可灵传送环。
+- 双平行世界线：`a` = 东方玄幻点灵画仙（宋明平滑交领右衽）× `b` = 科幻 45s 全息影视总导演；标准 13 张满编（分 `小/中/大` 三档独立服设）。
+
+已核对 [快手的 Kling 4.0 公告](https://ir.kuaishou.com/news-releases/news-release-details/kling-ai-officially-launches-next-generation-kling-40-raising)，其中列出三视图、分镜和参考视频等输入。
 
 ## 外部设定、三视图与作品
+
+- [`fuzhu-ai-chan/ai-chan-designs` → `角色/kling/`（13 张原设包）](https://github.com/fuzhu-ai-chan/ai-chan-designs/tree/ade334b1d74461477334fde107c4b129923bb162/%E8%A7%92%E8%89%B2/kling)
+- [`设定.md` 原文](https://github.com/fuzhu-ai-chan/ai-chan-designs/blob/ade334b1d74461477334fde107c4b129923bb162/%E8%A7%92%E8%89%B2/kling/%E8%A8%AD%E5%AE%9A.md)
+- 详细记录见 [2026-12-20 深度扩充报告](../../docs/24-deep-collection-kling-and-classics-2026-12-20.md)。
 
 
 ## 创作参考
@@ -49,6 +58,6 @@
 
 广告门的快手《灵蛇奇遇》有明确的角色设计，但文中指向生肖联名限定形象，采用可灵作为制作工具。本次另查了微博品牌主页和品牌用词，仍缺作者明确写为快手可灵本体的娘化作品。 [快手可灵微博](https://weibo.com/u/7929423749) · [《灵蛇奇遇》案例原页](https://www.adquan.com/article/355617)
 
-## 2026-12-01 复查
+## 2026-12-20 突破更新
 
-本轮继续检索 B 站（`可灵娘`、`可灵 拟人`、`Kling 拟人`）及上游仓库最新提交，未确认代表快手可灵本体的具名拟人原作，继续维持 `wanted`。见 [12 月 1 日追查记录](../../docs/19-official-adoption-works-voices-and-news-2026-12-01.md#character-gaps)。
+在 `@甶丶` 官方角色库 `fuzhu-ai-chan/ai-chan-designs`（固定提交 `ade334b1d7`，CC BY-NC-SA 4.0）中确认 **可灵 / Kling 娘** 完整 13 张原设包与 `设定.md`，正式由 `wanted` 升级为 `profile_and_references`。见 [本期报告](../../docs/24-deep-collection-kling-and-classics-2026-12-20.md)。

@@ -1,28 +1,8 @@
 # AI娘视频：品类、风格与案例库
 
-[11 月 19 日代表作的人设演出分析](persona-performance.md)已为 13 条作品补齐抽看案例，其中助眠、角色配音、翻唱、造桥解说及双人短剧附原音轨片段分析。
-
-[11 月 19 日新增 13 条视频分类导览](../docs/14-update-2026-11-19.md#videos)，包括赛事、连续剧、角色配音、翻唱和群聊演示。
-
-[2026-11-16新增25条作品发现与原作入口](../docs/13-update-2026-11-16.md)：元数据/简介已核对，尚未加入画面品类分析。
-
-[11 月新增的其他角色作品](../docs/15-ai-news-2026-11-19.md#community-works)涵盖 MiniMax、千问、Kimi、MiMo、文心、Llama 与 Copilot。
-
-[12 月 20 日续更：千问大小姐上线官方 App 皮肤实录、V4.1-Flash-1214 结算、沙县爱情故事与新春会后台](../docs/23-mid-dec-2026-qwen-app-ip-releases-and-works-2026-12-20.md)新增 15 条抽帧核对视频，涵盖《模型娘物语》13/14/15废/16、《勾指起誓》群像 PV 与 Mistral 5 娘化。
-
-[12 月 8 日周更：Mistral 人设讨论、模型娘物语 11–12 集、CC BY 4.0 专属曲与 2027 新春会征稿](../docs/22-dec-2026-releases-fuzhu-designs-and-works-2026-12-08.md)新增 12 条抽帧核对视频，涵盖 Qwen4-35B 手机端流式推理、千问转正胜利结算与 AnimaVN 攻略演示。
-
-[12 月 1 日扩展：《模型娘物语》全 11 集、12 条高热人设/科普/官号联动二创与社区合集索引](../docs/21-persona-series-lore-and-community-hubs-2026-12-01.md)覆盖赎罪利亚、千问APP 官方《非凡之爱》、ScientificNNChan、PCKCOOL、小伙伴Ko、梗的知识、新世界需要卡密等 23 条抽帧核对作品。
-
-[12 月 1 日续更：《AI娘人设》合集 12 集整理与评论区考据](../docs/20-persona-series-and-community-discussions-2026-12-01.md)补齐一只摸鱼的可莉 10 条未收录分集抽帧与全 12 集置顶开源文案及评论区纠偏。
-
-[12 月 1 日续更：千问官方《千问GO》与 12 条跨角色二创](../docs/19-official-adoption-works-voices-and-news-2026-12-01.md#community-works)含官方联动 MV、改词翻唱、相声配音、AI 肉鸽解说、开源 Kimi 桌宠与 Clipstral 娘化。
-
-[跨平台作品与配音续录](../docs/18-cross-platform-works-voices-and-news-2026-11-19.md#community-works)含 MOSS 娘 PV、MiMo 访谈、角色出道曲和紫璃桌宠。
-
-[9 条新增二创与抽帧分析](../docs/17-original-design-sheets-and-news-2026-11-19.md#community-works)含 Codex 桌宠实录、千问与文心皮影、Suno 女 DJ、两条元宝造型及龙娘新闻台。
-
-[11 月新增 10 条二创与抽帧分析](../docs/16-news-and-character-search-2026-11-19.md#community-works)含冷门设定卡、狐月四格、写实写真、相声及角色命名。
+> **最新补录**：[24 · 可灵娘突破与 15 条经典 MV/Live2D/桌宠抽帧核对（2026-12-20）](../docs/24-deep-collection-kling-and-classics-2026-12-20.md)（涵盖《请叫我的名字》三角色联唱、《谷谷歌歌！视而不见！》、小伙伴Ko 角色主题曲、免费 Live2D 大肥鱼与开源桌宠 `my-neuro` / `Coopanion`）。
+>
+> **全部历次更新**：[更新日志（13–24 期）](../docs/updates.md) · **代表作人设演出**：[13 部作品的人设演出分析](persona-performance.md) · **B 站合集导航**：[外部资源总导航](../docs/resource-hubs.md)
 
 ## 新增社区印象入口
 
@@ -37,7 +17,7 @@
 
 
 <!-- generated:video-stats:start -->
-当前 **242 条视频记录**：92 条进入现有主品类索引，另 150 条为社区印象或近期作品发现入口，尚未归入画面品类；**36 篇抽帧案例**覆盖 20 个内容品类。其中 34 篇是 AI 娘作品、2 篇是关联制作方法参考。观察范围以每条记录为准。
+当前 **257 条视频记录**：92 条进入现有主品类索引，另 165 条为社区印象或近期作品发现入口，尚未归入画面品类；**36 篇抽帧案例**覆盖 20 个内容品类。其中 34 篇是 AI 娘作品、2 篇是关联制作方法参考。观察范围以每条记录为准。
 <!-- generated:video-stats:end -->
 
 [按视觉风格比较](styles.md) · [素材与工作流入口](materials.md) · [作者与系列](authors.md) · [全部视频CSV](all-videos.csv) · [结构化案例JSON](../data/video-studies.json)

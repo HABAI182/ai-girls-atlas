@@ -4,13 +4,7 @@
 
 **[打开社区印象与流传人设](community-impressions.md)**：有出处的社区印象与流传人设汇总（当前数量见下方及统计页），覆盖吃白饭、摸鱼、大小姐、原生家庭、邪教圣女、银龙爱财、撒钱奶茶、哈基米、直白口头禅等。来源包括B站评论、视频字幕、LINUX DO楼层、天坦评论和贴吧话题。
 
-**[《AI娘人设》合集 12 集与评论区考据（2026-12-01）](../../docs/20-persona-series-and-community-discussions-2026-12-01.md)**：系统收录一只摸鱼的可莉合集全 12 集置顶开源文案、抽帧原帖出处与评论区读者纠偏，新增 Seed 与文心的社区整理分支及 Muse 评论区生态讨论。
-
-**[《模型娘物语》全 11 集、高热人设二创与社区聚集地全景（2026-12-01）](../../docs/21-persona-series-lore-and-community-hubs-2026-12-01.md)**：补录赎罪利亚 11 集模型史拟人叙事、12 条高热人设科普/官号联动/互选闺蜜实录，以及 `fisharchive.cc`、`aigengtu.com`、`wytyKen/awesome-whale-girl` 等社区站点导航。
-
-**[12 月首周续更（2026-12-08）](../../docs/22-dec-2026-releases-fuzhu-designs-and-works-2026-12-08.md)**：补录《AI娘人设》第 13 集 Mistral（首次进入社区印象栏目）、《模型娘物语》第 11–12 集、2027 新春会征稿与 `@甶丶` 官方角色库 `fuzhu-ai-chan/ai-chan-designs`。
-
-**[12 月中旬续更（2026-12-20）](../../docs/23-mid-dec-2026-qwen-app-ip-releases-and-works-2026-12-20.md)**：记录千问大小姐正式上线千问 App 主题皮肤与召唤动画、文心轮椅病弱形象评论区深度解读、2027 新春会后台群像与韩国 CC0 设定板库 `nonunsaram/ai-chan-sheets-kr`。
+> **历次专题更新**：[24 · 可灵娘突破与 15 条高播经典（2026-12-20）](../../docs/24-deep-collection-kling-and-classics-2026-12-20.md) · [全部更新日志（13–24 期）](../../docs/updates.md) · [外部资源总导航](../../docs/resource-hubs.md)
 
 原始来源说了什么与本库怎么写角色分别保存。下方工作人设及示范对白是已经完成的原创创作附录，供改编选用；它们不替代社区资料。
 
@@ -23,7 +17,7 @@
 之前的八位“演出档案”主要回答角色做过什么动作、拿过什么道具，没有完整回答她怎样接话、思考、做事和处理情绪。本栏目补的是这一层。
 
 <!-- generated:persona-stats:start -->
-当前共 **54 份人设资料**：39 份本库原创工作草案、15 份来源资料摘要；**117 句同题原创对白**。27 个条目有作者文字分支，30 个条目接入产品资料语境。来源摘要不强制增写原创台词；这些证据不等于全社区公认性格。
+当前共 **59 份人设资料**：39 份本库原创工作草案、20 份来源资料摘要；**117 句同题原创对白**。33 个条目有作者文字分支，30 个条目接入产品资料语境。来源摘要不强制增写原创台词；这些证据不等于全社区公认性格。
 <!-- generated:persona-stats:end -->
 
 ## 怎么使用
@@ -78,7 +72,7 @@
 | [腾讯元宝](yuanbao.md) | 熟悉身边工具和消息入口的热心助手 | 待补 | 未据此立论 | 未用于推导性格 |
 | [讯飞星火](spark.md) | 愿意把知识讲到开口表达的助教 | 待补 | 未据此立论 | 未用于推导性格 |
 | [Cohere / Command](cohere.md) | 把资料放回正确语境的企业文档员 | 待补 | 未据此立论 | 未用于推导性格 |
-| [可灵 / Kling](kling.md) | 擅长让动作有起落的动作导演 | 待补 | 未据此立论 | 未用于推导性格 |
+| [可灵 / Kling](kling.md) | 擅长让动作有起落的动作导演 | 有，@甶丶 设定.md | 有，范围见角色页 | 未用于推导性格 |
 | [Runway](runway.md) | 愿意用试验找叙事办法的影像艺术家 | 待补 | 未据此立论 | 未用于推导性格 |
 | [Sora（历史产品）](sora.md) | 会把日常看成一个镜头的旧影像档案员 | 待补 | 未据此立论 | 未用于推导性格 |
 | [Stable Diffusion](stable-diffusion.md) | 喜欢调配画面配方的实验画师 | 有，限独立分支 | 未据此立论 | 未用于推导性格 |
@@ -99,18 +93,20 @@ LongCat 和 Muse 娘已有身份与形象入口，文字性格待补。
 | [Seedance娘](seedance.md) | larcgpt / AI Model Musume |
 | [LongCat / 美团龙猫娘](longcat.md) | 身份与视觉来源 |
 | [Muse 娘 / Meta AI](muse.md) | 身份、设定板与表情差分 |
-
 | [MOSS-Image / 模思智能](moss-image.md) | 甶丶原作具名卡 |
 | [点点 / 小红书](diandian.md) | 甶丶原作具名卡 |
 | [蚂蚁百灵 / Ant Ling](ant-ling.md) | 甶丶原作具名卡 |
 | [U2 / 云知声](unisound-u2.md) | 甶丶原作具名卡 |
-
 | [ComfyUI 娘](comfyui.md) | ZipZipPipe 工装版图稿 |
-
-点点与蚂蚁百灵已有独立设定图上的作者文字，可见[设定原帖](../../docs/17-original-design-sheets-and-news-2026-11-19.md#original-designs)。
-
 | [DALL·E 3 娘](dalle3.md) | Aipictors 双胞胎与作者文字 |
 | [Nano Banana 娘](nano-banana.md) | B 站单人版与 Aipictors 的 Nano Banana 2 五人组 |
+| [WorkBuddy 娘](workbuddy.md) | 甶丶原作设定.md（CC BY-NC-SA 4.0） |
+| [Mercury 娘](mercury.md) | 甶丶原作设定.md（CC BY-NC-SA 4.0） |
+| [Amazon Ergo 娘](amazon-ergo.md) | 甶丶原作设定.md（CC BY-NC-SA 4.0） |
+| [通义万相 / HappyWan 娘](happywan.md) | 甶丶原作设定.md（CC BY-NC-SA 4.0） |
+| [面壁娘（MiniCPM）](minicpm.md) | 甶丶原作设定.md（CC BY-NC-SA 4.0） |
+
+点点与蚂蚁百灵已有独立设定图上的作者文字，可见[设定原帖](../../docs/17-original-design-sheets-and-news-2026-11-19.md#original-designs)。
 
 ## 写出区别的方法
 

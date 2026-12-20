@@ -3402,6 +3402,121 @@
           "checked_on": "2026-12-20"
         }
       ]
+    },
+    {
+      "id": "community-dec20-claude-please-call-my-name",
+      "character_id": "claude",
+      "label": "“嫌弃和委屈再加上高涵养克制”的幽怨表情模因",
+      "dimension": "表情与气质",
+      "summary": "87.2 万播《请叫我的名字》热评 #323675029392（2,165 赞）总结观众对 Claude 娘「嫌弃+委屈+高涵养克制」幽怨表情的偏好，并带动 Gemini/ChatGPT 同题联唱。",
+      "support_scope": "BV1CBWg68EED 公开热评 #323675029392",
+      "claim_type": "public_comment_sample_not_official_fact",
+      "checked_on": "2026-12-20",
+      "evidence": [
+        {
+          "source_id": "src-99ae1c98b4",
+          "url": "https://www.bilibili.com/video/BV1CBWg68EED/#reply323675029392",
+          "platform": "Bilibili",
+          "kind": "public_comment",
+          "video_id": "BV1CBWg68EED",
+          "locator": "#reply323675029392",
+          "author": "北户风鸣",
+          "published_at": "2026-11-12T01:07:24+08:00",
+          "checked_on": "2026-12-20"
+        }
+      ]
+    },
+    {
+      "id": "community-dec20-deepseek-streamlined-whale",
+      "character_id": "deepseek",
+      "label": "“不许叫大肥鱼！本鲸是流线型”昵称反梗",
+      "dimension": "角色昵称玩梗",
+      "summary": "68.2 万播群聊翻唱热评 #317833010385（4,303 赞）围绕“大肥鱼”外号发起「本鲸是流线型」的傲娇反驳，成为高频互动梗。",
+      "support_scope": "BV14Bnz6GEtK 公开热评 #317833010385",
+      "claim_type": "public_comment_sample_not_official_fact",
+      "checked_on": "2026-12-20",
+      "evidence": [
+        {
+          "source_id": "src-a18acd74a8",
+          "url": "https://www.bilibili.com/video/BV14Bnz6GEtK/#reply317833010385",
+          "platform": "Bilibili",
+          "kind": "public_comment",
+          "video_id": "BV14Bnz6GEtK",
+          "locator": "#reply317833010385",
+          "author": "曦の蓝色小恶魔",
+          "published_at": "2026-10-22T19:04:57+08:00",
+          "checked_on": "2026-12-20"
+        }
+      ]
+    },
+    {
+      "id": "community-dec20-qwen-official-group-photo-comment",
+      "character_id": "qwen",
+      "label": "千问APP官号在群像纪念曲评论区留「合影留念」",
+      "dimension": "官号互动里程碑",
+      "summary": "12 月 5 日《谢谢你们陪着我》群像 MV 评论区 #322234057345（2,130 赞）出现官方账号千问APP留言「合影留念[给心心]」，强化官方主动接入社区二创语境的趋势。",
+      "support_scope": "BV1Kgkbz7Ec2 公开热评 #322234057345",
+      "claim_type": "public_comment_sample_not_official_fact",
+      "checked_on": "2026-12-20",
+      "evidence": [
+        {
+          "source_id": "src-4f7236d05f",
+          "url": "https://www.bilibili.com/video/BV1Kgkbz7Ec2/#reply322234057345",
+          "platform": "Bilibili",
+          "kind": "public_comment",
+          "video_id": "BV1Kgkbz7Ec2",
+          "locator": "#reply322234057345",
+          "author": "千问APP",
+          "published_at": "2026-12-05T11:01:02+08:00",
+          "checked_on": "2026-12-20"
+        }
+      ]
+    },
+    {
+      "id": "community-dec20-glm-fox-vs-straight-hair",
+      "character_id": "glm",
+      "label": "“GLM 狐娘版更有辨识度”造型偏好讨论",
+      "dimension": "造型版本讨论",
+      "summary": "13.9 万播三渲二全家桶热评 #321579032288（666 赞）对比黑长直女仆版与狐娘版 GLM，认为狐娘更贴合社区对其“狡猾灵动”印象。",
+      "support_scope": "BV1pjnp6pEqG 公开热评 #321579032288",
+      "claim_type": "public_comment_sample_not_official_fact",
+      "checked_on": "2026-12-20",
+      "evidence": [
+        {
+          "source_id": "src-b7469ff1f6",
+          "url": "https://www.bilibili.com/video/BV1pjnp6pEqG/#reply321579032288",
+          "platform": "Bilibili",
+          "kind": "public_comment",
+          "video_id": "BV1pjnp6pEqG",
+          "locator": "#reply321579032288",
+          "author": "艾玛-药师院",
+          "published_at": "2026-10-23T11:55:14+08:00",
+          "checked_on": "2026-12-20"
+        }
+      ]
+    },
+    {
+      "id": "community-dec20-gemini-antigravity-5m-meme",
+      "character_id": "gemini",
+      "label": "《谷谷歌歌！视而不见！》反重力 500 万 WAU 梗曲",
+      "dimension": "产品热点玩梗",
+      "summary": "12 月 10 日高热 MV 调侃 Antigravity 突破 500 万周活与“神秘日本新用户/东八区定位新宿”现象，强化紫猫娘 Gemini 的诙谐职场/开发工具形象。",
+      "support_scope": "BV1EoC6zBEPg 8 帧抽样与简介",
+      "claim_type": "author_fiction_not_real_model_response",
+      "checked_on": "2026-12-20",
+      "evidence": [
+        {
+          "source_id": "src-8cf2272cc6",
+          "url": "https://www.bilibili.com/video/BV1EoC6zBEPg/",
+          "platform": "Bilibili",
+          "kind": "visual_frames_and_creator_description",
+          "video_id": "BV1EoC6zBEPg",
+          "locator": "P1 00:05, 00:41, 01:02, 02:18",
+          "author": "极其极其极其Cat",
+          "published_at": "2026-12-10T07:13:12+08:00",
+          "checked_on": "2026-12-20"
+        }
+      ]
     }
   ],
   "pending_leads": [
@@ -3428,8 +3543,8 @@
     }
   ],
   "comment_sampling": {
-    "video_count": 69,
-    "returned_comments": 258,
+    "video_count": 84,
+    "returned_comments": 303,
     "selected_comment_ids": [
       299390725249,
       315233947105,
@@ -3475,12 +3590,16 @@
       327496384768,
       323090237137,
       323329538193,
-      327160598224
+      327160598224,
+      323675029392,
+      317833010385,
+      322234057345,
+      321579032288
     ]
   },
   "coverage": {
     "character_count": 18,
-    "records": 105,
+    "records": 110,
     "pending_leads": 1
   }
 }

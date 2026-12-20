@@ -1,7 +1,7 @@
 # 当前完成情况与待补
 
 <!-- generated:gap-stats:start -->
-以[data/coverage.json](../data/coverage.json)为准。当前 54 个条目，21 个有本地图片，85 份原图/派生/参考文件，另有 11 张预览；3 个条目仍待补。现有 16 组素材关联包；实际下载目录为 14 组，二者口径不同。
+以[data/coverage.json](../data/coverage.json)为准。当前 59 个条目，21 个有本地图片，85 份原图/派生/参考文件，另有 11 张预览；2 个条目仍待补。现有 16 组素材关联包；实际下载目录为 14 组，二者口径不同。
 <!-- generated:gap-stats:end -->
 
 ## 本轮已经补到
@@ -22,7 +22,8 @@
 | 多视图 | MiMo已有同作者三视图；Seed、MiniMax、Llama等仍缺同一作者完整正侧背 |
 | StepFun | 已取得两张立绘和专武原PNG，后续可补同作者三视图 |
 | Microsoft Copilot | HKR明确产品分支已补；校园项目仍单列，不猜归属 |
-| 可灵、Runway、FLUX | 12 月 1 日复查 B 站与上游仓库后仍待具名角色原作，[最新追查记录](../docs/19-official-adoption-works-voices-and-news-2026-12-01.md#character-gaps) |
+| 可灵 / Kling | **已于 2026-12-20 升级为 `profile_and_references`**（确认 `@甶丶` 13 张 CC BY-NC-SA 4.0 原设包），见 [角色页](../characters/kling/README.md) 与 [本期报告](../docs/24-deep-collection-kling-and-classics-2026-12-20.md) |
+| Runway、FLUX | 仍待确认具名拟人原作与明确出处（当前全库唯二 `wanted` 条目） |
 | Sora历史档案 | raikajones制作截图分支已补，完整原视频/多视图仍可继续找 |
 | 声音 | 目前以原作品索引为主；继续找作者明确提供的干音、伴奏、音色模型与预设 |
 
@@ -44,4 +45,4 @@
 
 ## 继续补齐结果
 
-新增[14组实际可下载素材](../encyclopedia/ready-packages.md)、[模型加载/渲染证据](../encyclopedia/runtime-materials.md)和[直接音轨分析](../encyclopedia/audio-performances.md)。SD、Copilot、Sora已有明确作者分支，StepFun已有本地原PNG；当前只保留可灵、Runway、FLUX三个待补角色。
+新增[14组实际可下载素材](../encyclopedia/ready-packages.md)、[模型加载/渲染证据](../encyclopedia/runtime-materials.md)和[直接音轨分析](../encyclopedia/audio-performances.md)。SD、Copilot、Sora 已有明确作者分支，StepFun 已有本地原 PNG，**可灵 / Kling 已于 2026-12-20 确认 `@甶丶` 满编原设包**；当前仅保留 **Runway、FLUX** 两个 `wanted` 待补角色。

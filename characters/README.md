@@ -39,7 +39,7 @@
 | [腾讯元宝](yuanbao/README.md) | product | 作品线索 | 银白或紫银头发与绿色眼睛；绿白配色与助手界面意象；短发卫衣、长发长裙、长发运动装三个分支 |
 | [讯飞星火](spark/README.md) | model-family | 本地图片 | 酒红低侧马尾；眼镜与蓝眼；蓝色火焰发夹 |
 | [Cohere / Command](cohere/README.md) | model-family | 本地图片 | 森林绿及肩卷发；浅色挑染；桃绿奶油色领结 |
-| [可灵 / Kling](kling/README.md) | video-product | 待补 | 已核对快手发布的 Kling 4.0 产品资料。拟人形象、角色作者与作品出处仍待确认。 |
+| [可灵 / Kling](kling/README.md) | video-product | 档案与外链 | 纯人类少女（无兽耳），宋明飞仙双环高髻 + 翠玉绿→冰青→电光蓝渐变长卷发 + 双颊亮柠檬黄挑染；快手烈焰橙双眸，左鬓统一佩戴官方快手双圆摄影机发卡；极光翠（#00F275）× 电光蓝（#0052FF）× 烈焰橙（#FF4906）色盘与立体双翼可灵传送环 |
 | [Runway](runway/README.md) | video-product | 待补 | 产品有官方入口，未指定成熟社区形象。 |
 | [Sora（历史产品）](sora/README.md) | historical-video-product | 作品线索 | 灰蓝色卷发在头顶部分盘起，头部有圆形齿轮状装饰。；穿白色宽松外套，抬手握细长工具，背景偏暖色工作室。；截图是编辑字幕界面，预览显示00:01/00:10；仅确认这一张公开暂停画面。 |
 | [Stable Diffusion](stable-diffusion/README.md) | image-model-family | 作品线索 | 紫黑色盘发、紫色眼睛、细框眼镜及紫金色发饰。；紫黑长裙与半透明披挂，手持细长画笔。；星云画布、画具、雕像与英伦建筑背景，周围有紫色和虹彩光带。 |
@@ -60,3 +60,8 @@
 | [ComfyUI 娘](comfyui/README.md) | workflow-tool | 作品线索 | 紫发黄绿挑染、紫色角翼与尾巴；安全帽和工装印 ComfyUI；手里抱黄色线圈，工具挂在腰侧 |
 | [DALL·E 3 娘](dalle3/README.md) | image-model-version-reference | 作品线索 | 短棕发的 Lucia 与 Phoebe 双胞胎；同款服装用酒红与蓝两色对应；已看双人并排的运动场插画 |
 | [Nano Banana 娘](nano-banana/README.md) | image-model-family-reference | 作品线索 | 日文分支由 Nana、Rene、Mia、Tina 和 Lilia 组成；Rene 是深紫长发、白领与白色高靴；本图以紫色长裙、花店布景为主 |
+| [WorkBuddy 娘](workbuddy/README.md) | ai-product | 档案与外链 | 奶白齐下巴短发（发尾淡薄荷绿渐变）+ 呆毛 + 左额两枚绿色发夹；翡翠绿双眸，高明度翡翠绿至嫩薄荷绿渐变色盘与纯白圆润猫耳元素；共通品牌符号 ／／（双白竖点）与 ↑↑（双上箭头） |
+| [Mercury 娘](mercury/README.md) | model-family | 档案与外链 | 银白外翘齐肩液银短发，内层深玄墨青与水银碧青挑染，发梢凝悬浮银珠；头顶斜悬浮液态水银水星轨道环，中央嵌官方 12 格黑白曲面棋盘格球；水银碧青透亮眼瞳，靴跟外踝缀极简扁平液银小尾翼扣 |
+| [Amazon Ergo 娘](amazon-ergo/README.md) | model-family | 档案与外链 | 深烟熏炭棕长发，单侧粗长麻花辫织入炽橙绳结，辫尾纯黑四弧环扣；炽橙琥珀瞳（瞳孔藏四弧负空间四角星高光），全套零短裙黑丝；军工橄榄绿 × AWS 炽橙微笑箭头（A->Z）× 四黑弧负空间星与双弧挂包 |
+| [通义万相 / HappyWan 娘](happywan/README.md) | video-product | 档案与外链 | 乌墨黑长直齐腮姬发切，内层电光蓝紫渐变长发与琥珀灯火金瞳心高光；双代传承：头顶走马奔马轮环/35mm 声波胶片环，新六瓣对撞星芒标与旧万相六角星发饰并存；不硬插马耳马尾，以破纸/破片而出的流光剪纸奔马或 3D 暖金线框奔马呼应 HappyWan |
+| [面壁娘（MiniCPM）](minicpm/README.md) | model-family | 档案与外链 | 深蓝黑长发不对称左侧高盘发髻，斜插冷银「执剑」星簪与极细双星轨光环；雪白羊绒围巾/领巾织有 OpenBMB 蓝青十砖标，搭配小钢炮蓝紫炮弹星芒标；电青双眸与摇篮心率波形手环，袖珍瓷白磁轨手铳/青花霹雳手铳 |

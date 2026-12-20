@@ -1,6 +1,8 @@
 # 数据入口
 
-保留2026-10起的资料采集快照；目录维护于2026-11-19，具体来源日期保留在各条记录。`characters`的单位混合产品、模型家族、工具和平台，用`entity_kind`明确区分。`status=wanted`没有已确认形象；`visual_lead`或`external_work_lead`只有作品线索；`profile_and_references`有文字档案和外链；`local_assets`有本地图片。
+> **当前精确计数**请直接查看自动生成的 [收录统计](../docs/collection-status.md) 与 [coverage.json](coverage.json)；历次更新见 [更新日志](../docs/updates.md)。
+
+目录维护于 **2026-12-20**，具体来源日期保留在各条记录。`characters` 的单位混合产品、模型家族、工具和平台，用 `entity_kind` 明确区分。`status=wanted` 没有已确认形象；`visual_lead` 或 `external_work_lead` 只有作品线索；`profile_and_references` 有文字档案和外链；`local_assets` 有本地图片。
 
 | 文件 | 用途 |
 | --- | --- |

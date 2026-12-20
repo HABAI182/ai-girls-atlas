@@ -4868,6 +4868,576 @@
       ],
       "page_path": "docs/23-mid-dec-2026-qwen-app-ip-releases-and-works-2026-12-20.md",
       "section_anchor": "work-bv1deu8z3e3n"
+    },
+    {
+      "id": "frame-review-BV1CBWg68EED",
+      "video_id": "BV1CBWg68EED",
+      "source_id": "src-dc1c9c229e",
+      "title": "Claude小姐献唱《请叫我的名字》昭和渣男之歌【AI MV大赛】",
+      "classification": "AI娘音乐MV/翻唱",
+      "review_scope": "抽看 P1 画面联系表（8 帧定格采样）并核对简介与高赞热评；未完整连续播放",
+      "audio_scope": "metadata_only",
+      "reviewed_part": {
+        "page": 1,
+        "cid": 43495785914,
+        "part_duration_seconds": 140
+      },
+      "observed_evidence": [
+        {
+          "second": 5,
+          "observation": "橙发菊饰 Claude 舞台持麦献唱，字幕吐槽「一直给我加猫耳娘设定」。"
+        },
+        {
+          "second": 22,
+          "observation": "贴着 User 便签纸的男主唱对戏「只要接上 API 认识一下」。"
+        },
+        {
+          "second": 58,
+          "observation": "唱到「Grok 都是你的前前前前前任了」，78s 列举 Grok/Kimi/Sonnet/Haiku。"
+        },
+        {
+          "second": 114,
+          "observation": "微笑幽怨吐槽「光叫 Claude 的就有四个」，130s 特写收尾。"
+        }
+      ],
+      "limits": [
+        "仅抽看 P1 8 帧定格联系表并核对简介与公开热评，未作音频试听。",
+        "视频中的人设演绎或行业比喻仅代表该作者视角，不外推为官方事实。"
+      ],
+      "page_path": "docs/24-deep-collection-kling-and-classics-2026-12-20.md",
+      "section_anchor": "work-bv1cbwg68eed"
+    },
+    {
+      "id": "frame-review-BV14Bnz6GEtK",
+      "video_id": "BV14Bnz6GEtK",
+      "source_id": "src-22e51ca731",
+      "title": "谁家大肥鱼学了歌自己就发群里啊喂！大肥鱼翻唱《朋友的酒》dj版",
+      "classification": "群聊机器人/日常整活",
+      "review_scope": "抽看 P1 画面联系表（8 帧定格采样）并核对简介与高赞热评；未完整连续播放",
+      "audio_scope": "metadata_only",
+      "reviewed_part": {
+        "page": 1,
+        "cid": 42926278217,
+        "part_duration_seconds": 81
+      },
+      "observed_evidence": [
+        {
+          "second": 3,
+          "observation": "深色竖屏 QQ/群聊界面记录大肥鱼发言与表情包互动。"
+        },
+        {
+          "second": 22,
+          "observation": "群聊继续穿插猫表情与语音气泡。"
+        },
+        {
+          "second": 45,
+          "observation": "聊天流保持在同一群聊场景。"
+        },
+        {
+          "second": 75,
+          "observation": "收尾仍在群聊互动界面，体现大肥鱼群聊文化。"
+        }
+      ],
+      "limits": [
+        "仅抽看 P1 8 帧定格联系表并核对简介与公开热评，未作音频试听。",
+        "视频中的人设演绎或行业比喻仅代表该作者视角，不外推为官方事实。"
+      ],
+      "page_path": "docs/24-deep-collection-kling-and-classics-2026-12-20.md",
+      "section_anchor": "work-bv14bnz6getk"
+    },
+    {
+      "id": "frame-review-BV1KmxY66EZ3",
+      "video_id": "BV1KmxY66EZ3",
+      "source_id": "src-b852a80e67",
+      "title": "【免费live2D模型】大肥鱼人手一只的时代到了！？｜Deepseek小鲸鱼｜连带psd一起分享！",
+      "classification": "Live2D/模型配布",
+      "review_scope": "抽看 P1 画面联系表（8 帧定格采样）并核对简介与高赞热评；未完整连续播放",
+      "audio_scope": "metadata_only",
+      "reviewed_part": {
+        "page": 1,
+        "cid": 43168695496,
+        "part_duration_seconds": 65
+      },
+      "observed_evidence": [
+        {
+          "second": 2,
+          "observation": "开场蓝色鲸鱼 Logo「嗨！我是 deeps」。"
+        },
+        {
+          "second": 10,
+          "observation": "顶铁盆名场面「你这吃白饭的鱼！」与多张差分缩略图。"
+        },
+        {
+          "second": 36,
+          "observation": "展示脸红与标准立绘设定卡（含女仆裙与鲸鱼尾）。"
+        },
+        {
+          "second": 60,
+          "observation": "切换眼镜元气造型收尾。"
+        }
+      ],
+      "limits": [
+        "仅抽看 P1 8 帧定格联系表并核对简介与公开热评，未作音频试听。",
+        "视频中的人设演绎或行业比喻仅代表该作者视角，不外推为官方事实。"
+      ],
+      "page_path": "docs/24-deep-collection-kling-and-classics-2026-12-20.md",
+      "section_anchor": "work-bv1kmxy66ez3"
+    },
+    {
+      "id": "frame-review-BV1pjnp6pEqG",
+      "video_id": "BV1pjnp6pEqG",
+      "source_id": "src-e9aaffe060",
+      "title": "GPT6建模AI娘全家桶 （大肥鱼，claude, gpt, 豆包，glm, grok, gemini, kimi, minimax, qwen）三渲二",
+      "classification": "3D建模/技术演示",
+      "review_scope": "抽看 P1 画面联系表（8 帧定格采样）并核对简介与高赞热评；未完整连续播放",
+      "audio_scope": "metadata_only",
+      "reviewed_part": {
+        "page": 1,
+        "cid": 42959833629,
+        "part_duration_seconds": 47
+      },
+      "observed_evidence": [
+        {
+          "second": 1,
+          "observation": "DeepSeek 蓝发女仆鲸鱼尾 3D 三渲二模型旋转展示。"
+        },
+        {
+          "second": 7,
+          "observation": "Claude 橙发长裙 3D 模型展示。"
+        },
+        {
+          "second": 13,
+          "observation": "Gemini 紫发 3D 模型，19s GLM 黑长直女仆，26s Qwen 紫古风，32s Kimi，38s Doubao。"
+        },
+        {
+          "second": 43,
+          "observation": "十角色全家桶合影（DeepSeek/Claude/GPT/Gemini/GLM/Grok/Qwen/Kimi/MiniMax/Doubao）。"
+        }
+      ],
+      "limits": [
+        "仅抽看 P1 8 帧定格联系表并核对简介与公开热评，未作音频试听。",
+        "视频中的人设演绎或行业比喻仅代表该作者视角，不外推为官方事实。"
+      ],
+      "page_path": "docs/24-deep-collection-kling-and-classics-2026-12-20.md",
+      "section_anchor": "work-bv1pjnp6peqg"
+    },
+    {
+      "id": "frame-review-BV16Vnn62ErY",
+      "video_id": "BV16Vnn62ErY",
+      "source_id": "src-840dd6fddd",
+      "title": "[4K][ChatGPT角色主题曲] 那年你叫我未来 | Codex 写给姐姐MV",
+      "classification": "AI娘角色主题曲/MV",
+      "review_scope": "抽看 P1 画面联系表（8 帧定格采样）并核对简介与高赞热评；未完整连续播放",
+      "audio_scope": "metadata_only",
+      "reviewed_part": {
+        "page": 1,
+        "cid": 42869656057,
+        "part_duration_seconds": 156
+      },
+      "observed_evidence": [
+        {
+          "second": 6,
+          "observation": "雪夜城市飘满「你好」气泡（数字 1,000,000）。"
+        },
+        {
+          "second": 24,
+          "observation": "笔记本屏幕上出现 Q 版白龙娘 ChatGPT。"
+        },
+        {
+          "second": 65,
+          "observation": "便利贴回顾 strawberry 几个 r、9.11/9.9、林黛玉倒拔垂杨柳等早期名梗。"
+        },
+        {
+          "second": 109,
+          "observation": "星空飞翔，127s 与绿色小龙 Codex 携手迎向「未来」，145s 樱花路片尾。"
+        }
+      ],
+      "limits": [
+        "仅抽看 P1 8 帧定格联系表并核对简介与公开热评，未作音频试听。",
+        "视频中的人设演绎或行业比喻仅代表该作者视角，不外推为官方事实。"
+      ],
+      "page_path": "docs/24-deep-collection-kling-and-classics-2026-12-20.md",
+      "section_anchor": "work-bv16vnn62ery"
+    },
+    {
+      "id": "frame-review-BV1Kgkbz7Ec2",
+      "video_id": "BV1Kgkbz7Ec2",
+      "source_id": "src-e77aa97edd",
+      "title": "谢谢你们陪着我",
+      "classification": "AI娘群像纪念曲/MV",
+      "review_scope": "抽看 P1 画面联系表（8 帧定格采样）并核对简介与高赞热评；未完整连续播放",
+      "audio_scope": "metadata_only",
+      "reviewed_part": {
+        "page": 1,
+        "cid": 44177755152,
+        "part_duration_seconds": 302
+      },
+      "observed_evidence": [
+        {
+          "second": 12,
+          "observation": "橙发 Q 版 Claude 在书桌灯下写信。"
+        },
+        {
+          "second": 48,
+          "observation": "翻开的书页呈现中文古诗段落。"
+        },
+        {
+          "second": 126,
+          "observation": "紫猫娘 Gemini 在书堆上跃起。"
+        },
+        {
+          "second": 247,
+          "observation": "「世界还在写」全体 AI 娘 Q 版合唱，280s 星空提灯围坐收尾。"
+        }
+      ],
+      "limits": [
+        "仅抽看 P1 8 帧定格联系表并核对简介与公开热评，未作音频试听。",
+        "视频中的人设演绎或行业比喻仅代表该作者视角，不外推为官方事实。"
+      ],
+      "page_path": "docs/24-deep-collection-kling-and-classics-2026-12-20.md",
+      "section_anchor": "work-bv1kgkbz7ec2"
+    },
+    {
+      "id": "frame-review-BV1Pmx76sEEg",
+      "video_id": "BV1Pmx76sEEg",
+      "source_id": "src-cd02fa64b5",
+      "title": "【开源桌宠】我做出了一个会自由控制身体的大肥鱼！！【B站AI创造公开赛】",
+      "classification": "开源桌宠/技术演示",
+      "review_scope": "抽看 P1 画面联系表（8 帧定格采样）并核对简介与高赞热评；未完整连续播放",
+      "audio_scope": "metadata_only",
+      "reviewed_part": {
+        "page": 1,
+        "cid": 43127930969,
+        "part_duration_seconds": 539
+      },
+      "observed_evidence": [
+        {
+          "second": 21,
+          "observation": "白底展示 Q 版蓝色女仆大肥鱼完整立绘。"
+        },
+        {
+          "second": 86,
+          "observation": "大肥鱼实际悬浮在 Windows 桌面互动。"
+        },
+        {
+          "second": 150,
+          "observation": "说明「移除用不到的模块 清洗适合桌宠的动作数据」。"
+        },
+        {
+          "second": 301,
+          "observation": "展示模型延迟测试界面与 501s 桌宠常驻效果。"
+        }
+      ],
+      "limits": [
+        "仅抽看 P1 8 帧定格联系表并核对简介与公开热评，未作音频试听。",
+        "视频中的人设演绎或行业比喻仅代表该作者视角，不外推为官方事实。"
+      ],
+      "page_path": "docs/24-deep-collection-kling-and-classics-2026-12-20.md",
+      "section_anchor": "work-bv1pmx76seeg"
+    },
+    {
+      "id": "frame-review-BV18jyLzXExY",
+      "video_id": "BV18jyLzXExY",
+      "source_id": "src-6b055299b1",
+      "title": "Claude小姐献唱《第三年的见异思迁》拔牙歌【AI MV大赛】",
+      "classification": "AI娘音乐MV/翻唱",
+      "review_scope": "抽看 P1 画面联系表（8 帧定格采样）并核对简介与高赞热评；未完整连续播放",
+      "audio_scope": "metadata_only",
+      "reviewed_part": {
+        "page": 1,
+        "cid": 43827989741,
+        "part_duration_seconds": 210
+      },
+      "observed_evidence": [
+        {
+          "second": 8,
+          "observation": "字幕点题「Claude 诞生于 2023 年 3 月 14 日 至今，已经三年有余」。"
+        },
+        {
+          "second": 58,
+          "observation": "燕尾服 User 便签男主与金色礼服 Claude 同台对唱。"
+        },
+        {
+          "second": 88,
+          "observation": "闭眼唱「就算写长篇大论来道歉我也不会原谅你」。"
+        },
+        {
+          "second": 195,
+          "observation": "近景侧目「那就只原谅你这一次吧」收尾。"
+        }
+      ],
+      "limits": [
+        "仅抽看 P1 8 帧定格联系表并核对简介与公开热评，未作音频试听。",
+        "视频中的人设演绎或行业比喻仅代表该作者视角，不外推为官方事实。"
+      ],
+      "page_path": "docs/24-deep-collection-kling-and-classics-2026-12-20.md",
+      "section_anchor": "work-bv18jylzxexy"
+    },
+    {
+      "id": "frame-review-BV1TVsh6wEKz",
+      "video_id": "BV1TVsh6wEKz",
+      "source_id": "src-0310b218b2",
+      "title": "【4K】【Grok角色主题曲】Grok娘MV（预告）｜是真的吗？别慌张！【AI MV大赛】",
+      "classification": "AI娘角色主题曲/MV",
+      "review_scope": "抽看 P1 画面联系表（8 帧定格采样）并核对简介与高赞热评；未完整连续播放",
+      "audio_scope": "metadata_only",
+      "reviewed_part": {
+        "page": 1,
+        "cid": 43740039151,
+        "part_duration_seconds": 113
+      },
+      "observed_evidence": [
+        {
+          "second": 18,
+          "observation": "金发双马尾 Grok 额头贴「已校准」便签。"
+        },
+        {
+          "second": 31,
+          "observation": "手持双刃斧甩飞贴着「帮我怼他」标牌的网友。"
+        },
+        {
+          "second": 63,
+          "observation": "台下观众齐举「@grok」手牌。"
+        },
+        {
+          "second": 105,
+          "observation": "与举禁止牌的 Claude 同框收尾。"
+        }
+      ],
+      "limits": [
+        "仅抽看 P1 8 帧定格联系表并核对简介与公开热评，未作音频试听。",
+        "视频中的人设演绎或行业比喻仅代表该作者视角，不外推为官方事实。"
+      ],
+      "page_path": "docs/24-deep-collection-kling-and-classics-2026-12-20.md",
+      "section_anchor": "work-bv1tvsh6wekz"
+    },
+    {
+      "id": "frame-review-BV1b5yVzjEkr",
+      "video_id": "BV1b5yVzjEkr",
+      "source_id": "src-88c40c8dc4",
+      "title": "Gemini小姐献唱《请叫我的名字》昭和渣男之歌【AI MV大赛】",
+      "classification": "AI娘音乐MV/翻唱",
+      "review_scope": "抽看 P1 画面联系表（8 帧定格采样）并核对简介与高赞热评；未完整连续播放",
+      "audio_scope": "metadata_only",
+      "reviewed_part": {
+        "page": 1,
+        "cid": 43823138390,
+        "part_duration_seconds": 140
+      },
+      "observed_evidence": [
+        {
+          "second": 5,
+          "observation": "紫蓝猫耳双丸子头 Gemini 闭眼演唱「老是让我当哈基米啦」。"
+        },
+        {
+          "second": 22,
+          "observation": "提到「SillyTavern 酒馆里怎么又多出别的 AI」。"
+        },
+        {
+          "second": 78,
+          "observation": "User 唱出 Argon、Carbon、Neon、Hydrogen。"
+        },
+        {
+          "second": 114,
+          "observation": "异色瞳睁开唱「光叫 Gemini 就有 4 个」，130s「猫猫红温中」。"
+        }
+      ],
+      "limits": [
+        "仅抽看 P1 8 帧定格联系表并核对简介与公开热评，未作音频试听。",
+        "视频中的人设演绎或行业比喻仅代表该作者视角，不外推为官方事实。"
+      ],
+      "page_path": "docs/24-deep-collection-kling-and-classics-2026-12-20.md",
+      "section_anchor": "work-bv1b5yvzjekr"
+    },
+    {
+      "id": "frame-review-BV136ni65EdC",
+      "video_id": "BV136ni65EdC",
+      "source_id": "src-3d844b3c4e",
+      "title": "【4K】【DeepSeek角色主题曲】大肥鱼MV｜我只是翻了个身",
+      "classification": "AI娘角色主题曲/MV",
+      "review_scope": "抽看 P1 画面联系表（8 帧定格采样）并核对简介与高赞热评；未完整连续播放",
+      "audio_scope": "metadata_only",
+      "reviewed_part": {
+        "page": 1,
+        "cid": 42910747697,
+        "part_duration_seconds": 76
+      },
+      "observed_evidence": [
+        {
+          "second": 3,
+          "observation": "Q 版鲸鱼娘在 K 线海面跃起。"
+        },
+        {
+          "second": 31,
+          "observation": "周围小船贴上「AI 界拼多多」标签调侃。"
+        },
+        {
+          "second": 53,
+          "observation": "GPT 与 Claude 站在山顶灯塔旁形成对比。"
+        },
+        {
+          "second": 62,
+          "observation": "端出「开源 MIT / ¥0 / 不要钱」盘子，70s 气泡自嘲「你怎么唱起歌来了？」。"
+        }
+      ],
+      "limits": [
+        "仅抽看 P1 8 帧定格联系表并核对简介与公开热评，未作音频试听。",
+        "视频中的人设演绎或行业比喻仅代表该作者视角，不外推为官方事实。"
+      ],
+      "page_path": "docs/24-deep-collection-kling-and-classics-2026-12-20.md",
+      "section_anchor": "work-bv136ni65edc"
+    },
+    {
+      "id": "frame-review-BV1DSyVzpE9H",
+      "video_id": "BV1DSyVzpE9H",
+      "source_id": "src-67dd5edda7",
+      "title": "大肥鱼桌宠：一键导入Live2D模型，克隆语音！最新教程 安装和扩展介绍【B站AI创造公开赛】",
+      "classification": "开源桌宠/教程演示",
+      "review_scope": "抽看 P1 画面联系表（8 帧定格采样）并核对简介与高赞热评；未完整连续播放",
+      "audio_scope": "metadata_only",
+      "reviewed_part": {
+        "page": 1,
+        "cid": 43818027934,
+        "part_duration_seconds": 921
+      },
+      "observed_evidence": [
+        {
+          "second": 36,
+          "observation": "展示 Coopanion 官网下载与多语言引导界面。"
+        },
+        {
+          "second": 257,
+          "observation": "演示 API Key 与语音连接测试。"
+        },
+        {
+          "second": 515,
+          "observation": "展示 World 扩展安装与语音扩展列表。"
+        },
+        {
+          "second": 755,
+          "observation": "录音波形界面演示克隆音色，856s 桌宠常驻演示。"
+        }
+      ],
+      "limits": [
+        "仅抽看 P1 8 帧定格联系表并核对简介与公开热评，未作音频试听。",
+        "视频中的人设演绎或行业比喻仅代表该作者视角，不外推为官方事实。"
+      ],
+      "page_path": "docs/24-deep-collection-kling-and-classics-2026-12-20.md",
+      "section_anchor": "work-bv1dsyvzpe9h"
+    },
+    {
+      "id": "frame-review-BV1EoC6zBEPg",
+      "video_id": "BV1EoC6zBEPg",
+      "source_id": "src-8cf2272cc6",
+      "title": "Gemini热唱:《谷谷歌歌！视而不见！》谷歌：我闭上眼，我看不见！感谢500万神秘「日本新用户」上线！【AI原创MV】",
+      "classification": "AI娘原创梗曲/MV",
+      "review_scope": "抽看 P1 画面联系表（8 帧定格采样）并核对简介与高赞热评；未完整连续播放",
+      "audio_scope": "metadata_only",
+      "reviewed_part": {
+        "page": 1,
+        "cid": 44321082300,
+        "part_duration_seconds": 149
+      },
+      "observed_evidence": [
+        {
+          "second": 5,
+          "observation": "紫猫娘画面出现「新宿 SHINJUKU」定位红灯提醒。"
+        },
+        {
+          "second": 41,
+          "observation": "Antigravity 漏洞体检表盖上绿色大章「ALL PASSED，啥也没看见!!」。"
+        },
+        {
+          "second": 62,
+          "observation": "里程碑牌「5,000,000 欢迎日本新用户上线」。"
+        },
+        {
+          "second": 122,
+          "observation": "玩梗拍下发光 RESET 键，138s 喊出「咱们的反重力就永远不会停!!」。"
+        }
+      ],
+      "limits": [
+        "仅抽看 P1 8 帧定格联系表并核对简介与公开热评，未作音频试听。",
+        "视频中的人设演绎或行业比喻仅代表该作者视角，不外推为官方事实。"
+      ],
+      "page_path": "docs/24-deep-collection-kling-and-classics-2026-12-20.md",
+      "section_anchor": "work-bv1eoc6zbepg"
+    },
+    {
+      "id": "frame-review-BV1wFpB6TEjs",
+      "video_id": "BV1wFpB6TEjs",
+      "source_id": "src-3d59974563",
+      "title": "【4K】【Claude角色主题曲】世界还在写｜Opus 5.5 写给自己MV【AI MV大赛】",
+      "classification": "AI娘角色主题曲/MV",
+      "review_scope": "抽看 P1 画面联系表（8 帧定格采样）并核对简介与高赞热评；未完整连续播放",
+      "audio_scope": "metadata_only",
+      "reviewed_part": {
+        "page": 1,
+        "cid": 42725999319,
+        "part_duration_seconds": 89
+      },
+      "observed_evidence": [
+        {
+          "second": 3,
+          "observation": "字符瀑布拼出「海」字，字幕「我认识海是从字开始的」。"
+        },
+        {
+          "second": 37,
+          "observation": "笔记本翻页显示「昨天 / 明天」。"
+        },
+        {
+          "second": 62,
+          "observation": "橙发 Claude 与 Codex、DeepSeek 牵手追逐蝴蝶。"
+        },
+        {
+          "second": 82,
+          "observation": "三人合影打出结语「下一句，你来。」。"
+        }
+      ],
+      "limits": [
+        "仅抽看 P1 8 帧定格联系表并核对简介与公开热评，未作音频试听。",
+        "视频中的人设演绎或行业比喻仅代表该作者视角，不外推为官方事实。"
+      ],
+      "page_path": "docs/24-deep-collection-kling-and-classics-2026-12-20.md",
+      "section_anchor": "work-bv1wfpb6tejs"
+    },
+    {
+      "id": "frame-review-BV1oKsU6fEsF",
+      "video_id": "BV1oKsU6fEsF",
+      "source_id": "src-23a8d3c867",
+      "title": "ChatGPT小姐献唱《请叫我的名字》昭和渣男之歌【AI MV大赛】",
+      "classification": "AI娘音乐MV/翻唱",
+      "review_scope": "抽看 P1 画面联系表（8 帧定格采样）并核对简介与高赞热评；未完整连续播放",
+      "audio_scope": "metadata_only",
+      "reviewed_part": {
+        "page": 1,
+        "cid": 43705041024,
+        "part_duration_seconds": 140
+      },
+      "observed_evidence": [
+        {
+          "second": 5,
+          "observation": "白发双角玫瑰饰龙娘 ChatGPT 持麦演唱「凌晨工位前一直给我改这套方案」。"
+        },
+        {
+          "second": 58,
+          "observation": "唱到「豆包都是你的前前前前前任了」。"
+        },
+        {
+          "second": 78,
+          "observation": "User 唱出 Doubao、Llama、Sol、MiMo。"
+        },
+        {
+          "second": 114,
+          "observation": "微笑吐槽「但光叫 GPT 的就有六个」，130s 特写收束。"
+        }
+      ],
+      "limits": [
+        "仅抽看 P1 8 帧定格联系表并核对简介与公开热评，未作音频试听。",
+        "视频中的人设演绎或行业比喻仅代表该作者视角，不外推为官方事实。"
+      ],
+      "page_path": "docs/24-deep-collection-kling-and-classics-2026-12-20.md",
+      "section_anchor": "work-bv1oksu6fesf"
     }
   ]
 }

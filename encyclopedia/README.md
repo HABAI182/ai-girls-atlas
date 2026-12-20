@@ -4,7 +4,7 @@
 
 [《各个ai刻板印象》七角色补读](personas/video-stereotypes.md)
 
-[返回形象仓库](../README.md) · [视频品类与案例](../videos/README.md)
+[返回形象仓库](../README.md) · [视频品类与案例](../videos/README.md) · [外部资源总导航](../docs/resource-hubs.md) · [当前统计](../docs/collection-status.md)
 
 ## 新增人设与对白
 

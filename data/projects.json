@@ -806,8 +806,8 @@
       "homepage": "",
       "commit_sha": "ade334b1d74461477334fde107c4b129923bb162",
       "git_tree_sha": "0b0aeb557c3534c87e031ffe833525829fe2e2c9",
-      "kind": "原创 AI 娘角色设定与标准物料仓库（19 角色＋7 衍生族）",
-      "value_for_atlas": "@甶丶官方仓库，提供 MOSS/点点/蚂蚁百灵/云知声/MiniMax/Muse/混元/StepFun/Nemotron/Gemma 等 14 个已有角色及 WorkBuddy/Mercury/Amazon Ergo/HappyWan/MiniCPM 5 个新角色的 13–26 张满编标准物料包与设定文档。 2026-12-20 同步 v1.41–v1.44：全面翻新 Claude 五档与 Muse 娘立绘，并新建顶层限定皮肤区上线 2026 圣诞特辑（Muse 娘、MiMo 兔娘）。",
+      "kind": "原创 AI 娘角色设定与标准物料仓库（25 角色＋9 衍生族＋限定皮肤区）",
+      "value_for_atlas": "@甶丶官方仓库（25 套满编原设包），已将可灵 / Kling 娘从待补升级为 profile_and_references，并建档 WorkBuddy、Mercury、Amazon Ergo、HappyWan、MiniCPM 5 个新角色（另有 Qoder v2、南北阁、Hermes、ACE Music、Nano Banana 待扩）；同时含 9 族衍生差分与 2026 圣诞限定皮肤区。",
       "rights_note": "作者明示采用 CC BY-NC-SA 4.0（署名-非商业-相同方式共享），图片带右下角水印；本库仅登记仓库外链与固定提交，未搬运原图文件。",
       "character_ids": [
         "moss-image",
@@ -823,7 +823,13 @@
         "minimax",
         "muse",
         "nemotron",
-        "gemma"
+        "gemma",
+        "kling",
+        "workbuddy",
+        "mercury",
+        "amazon-ergo",
+        "happywan",
+        "minicpm"
       ],
       "local_asset_ids": [],
       "source_ids": [
@@ -1002,6 +1008,149 @@
       "local_asset_ids": [],
       "source_ids": [
         "src-3d3db34ec3"
+      ],
+      "review_scope": "public_github_metadata_and_commit_sha",
+      "runtime_tested": false,
+      "checked_on": "2026-12-20"
+    },
+    {
+      "id": "project-pal-ai-lab-coopanion",
+      "repository": "Pal-AI-Lab/Coopanion",
+      "url": "https://github.com/Pal-AI-Lab/Coopanion",
+      "homepage": "https://coo.palailab.org",
+      "commit_sha": "2b1d4845d0ae2a3af84ac9d94389fcbdef3eb5ca",
+      "git_tree_sha": "",
+      "kind": "AI 桌面伙伴应用（Live2D + 语音克隆扩展）",
+      "value_for_atlas": "支持一键导入 Live2D 模型与 3 秒语音克隆，社区高星桌面伙伴方案（配套教程 BV1DSyVzpE9H）。",
+      "rights_note": "仓库未声明标准 SPDX（NOASSERTION），仅登记公开外链与提交，不复制代码或素材。",
+      "character_ids": [
+        "deepseek"
+      ],
+      "local_asset_ids": [],
+      "source_ids": [
+        "src-2bd86a5737"
+      ],
+      "review_scope": "public_github_metadata_and_commit_sha",
+      "runtime_tested": false,
+      "checked_on": "2026-12-20"
+    },
+    {
+      "id": "project-morettt-my-neuro",
+      "repository": "morettt/my-neuro",
+      "url": "https://github.com/morettt/my-neuro",
+      "homepage": "",
+      "commit_sha": "c9ec73f814920965554558d2f4f9ab1b59ca7bc3",
+      "git_tree_sha": "",
+      "kind": "开源 AI 桌宠框架（1 秒级语音对话 + Live2D）",
+      "value_for_atlas": "支持长期记忆、视觉识别、语音克隆、LLM 训练与 Live2D 定制（配套演示 BV1Pmx76sEEg）。",
+      "rights_note": "MIT 许可；本库仅登记公开外链与固定提交，未复制代码或模型。",
+      "character_ids": [
+        "deepseek"
+      ],
+      "local_asset_ids": [],
+      "source_ids": [
+        "src-fb4a4c3b07"
+      ],
+      "review_scope": "public_github_metadata_and_commit_sha",
+      "runtime_tested": false,
+      "checked_on": "2026-12-20"
+    },
+    {
+      "id": "project-liyupi-ai-model-world",
+      "repository": "liyupi/ai-model-world",
+      "url": "https://github.com/liyupi/ai-model-world",
+      "homepage": "https://bilibili.com/toy/ai-model-world",
+      "commit_sha": "e931a1ad954c4a343dd76a32175f46754e3ad1f8",
+      "git_tree_sha": "87480774705c850711dabb6ce409a1756e9cf49d",
+      "kind": "大模型拟人像素广场（556 模型可视化站点）",
+      "value_for_atlas": "把 556 个大模型拟人化成像素小人，每小时同步 Epoch AI / models.dev / LiveBench / HF 数据（含 B 站 Toy 线上入口）。",
+      "rights_note": "MIT 许可；本库仅登记公开外链与固定提交，未复制前端构建或素材。",
+      "character_ids": [
+        "deepseek",
+        "gpt",
+        "claude",
+        "gemini",
+        "qwen",
+        "glm",
+        "kimi",
+        "grok"
+      ],
+      "local_asset_ids": [],
+      "source_ids": [
+        "src-a29024d504"
+      ],
+      "review_scope": "public_github_metadata_and_commit_sha",
+      "runtime_tested": false,
+      "checked_on": "2026-12-20"
+    },
+    {
+      "id": "project-wssfk12138-dsh-damage-pulse",
+      "repository": "wssfk12138/dsh-damage-pulse",
+      "url": "https://github.com/wssfk12138/dsh-damage-pulse",
+      "homepage": "",
+      "commit_sha": "c7876f99117177a49831e57c7eb0927d795b64c3",
+      "git_tree_sha": "4c90112981106324fe035b9e90b40b450b78db98",
+      "kind": "DSH Token 余额监控插件（鲸鱼娘动画）",
+      "value_for_atlas": "DeepSeek Harness Token 余额监控插件，带鲸鱼娘待机/扣费/复苏动画、峰谷计费与会话费用统计。",
+      "rights_note": "MIT 许可；本库仅登记公开外链与固定提交。",
+      "character_ids": [
+        "deepseek"
+      ],
+      "local_asset_ids": [],
+      "source_ids": [
+        "src-01da474ace"
+      ],
+      "review_scope": "public_github_metadata_and_commit_sha",
+      "runtime_tested": false,
+      "checked_on": "2026-12-20"
+    },
+    {
+      "id": "project-orangeorcadraws-antigravity-pet",
+      "repository": "OrangeOrcaDraws/gemini-chan-antigravity-pet",
+      "url": "https://github.com/OrangeOrcaDraws/gemini-chan-antigravity-pet",
+      "homepage": "",
+      "commit_sha": "065e498a0a6677976b0340530dc59962d8c4cca6",
+      "git_tree_sha": "6bebf12d2c31285dc03a289253c706262388445d",
+      "kind": "Google Antigravity 侧边栏与桌宠（Gemini 娘 / Claude 娘）",
+      "value_for_atlas": "面向 Antigravity 的模型感知侧边栏与桌宠，含实时配额环、API 估算与缓存节省展示。",
+      "rights_note": "仓库未声明标准 SPDX（NOASSERTION），仅登记公开外链与固定提交。",
+      "character_ids": [
+        "gemini",
+        "claude"
+      ],
+      "local_asset_ids": [],
+      "source_ids": [
+        "src-ab98c7b04c"
+      ],
+      "review_scope": "public_github_metadata_and_commit_sha",
+      "runtime_tested": false,
+      "checked_on": "2026-12-20"
+    },
+    {
+      "id": "project-cxp-character-forge",
+      "repository": "CXP-2024/cxp-character-forge",
+      "url": "https://github.com/CXP-2024/cxp-character-forge",
+      "homepage": "",
+      "commit_sha": "db9f7a2318a350a0c8542790fe3af7e338f72b93",
+      "git_tree_sha": "",
+      "kind": "单图转 MMD 3D 角色 Agent Skill（Tripo + Blender MCP）",
+      "value_for_atlas": "整理自单张立绘生成 MMD 就绪 3D 角色与绑骨/表情的工作流经验（配套演示 BV1pjnp6pEqG）。",
+      "rights_note": "仓库未声明标准 SPDX（NOASSERTION），仅登记公开外链与固定提交。",
+      "character_ids": [
+        "deepseek",
+        "claude",
+        "gpt",
+        "gemini",
+        "glm",
+        "grok",
+        "qwen",
+        "kimi",
+        "minimax",
+        "seed"
+      ],
+      "local_asset_ids": [],
+      "source_ids": [
+        "src-f437dace07"
       ],
       "review_scope": "public_github_metadata_and_commit_sha",
       "runtime_tested": false,

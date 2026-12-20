@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "checked_on": "2026-12-08",
+  "checked_on": "2026-12-20",
   "setting_id": "atlas-ensemble-v1",
   "scope": "人设资料索引：作者设定摘要与本库原创工作草案分别标记；作者造型、社区印象和真实产品采样分开。",
   "dialogue_origin": "全部117句均为本库原创示范，不是模型实测、视频逐字稿或社区通用原设。",
@@ -2078,8 +2078,16 @@
       "setting_id": "atlas-ensemble-v1",
       "page_path": "encyclopedia/personas/kling.md",
       "original_status": "editorial_draft",
-      "author_persona_status": "not_confirmed",
-      "author_basis": [],
+      "author_persona_status": "author_design_sheet",
+      "author_basis": [
+        {
+          "author": "@甶丶",
+          "source_id": "src-9427ef26fb",
+          "scope": "fuzhu-ai-chan/ai-chan-designs 角色/kling/设定.md（CC BY-NC-SA 4.0）",
+          "evidence_kind": "character_design_sheet",
+          "summary": "定位为「灵感成真」的东方玄幻点灵画仙（a 线）× 45s 全息影视总导演（b 线），致敬运动笔刷与草稿流成片工作流；纯人类女孩，小/中/大三档随体格呈俏皮灵动到从容优雅的过渡。"
+        }
+      ],
       "product_basis": [
         {
           "source_id": "src-2a0fefcc8c",
@@ -2102,7 +2110,7 @@
       ],
       "visual_observation": null,
       "real_model_dialogue_measurement": null,
-      "visual_binding": "选择角色页中的一个作者版本再使用；本库原创口吻不反向归给视觉原作者。",
+      "visual_binding": "视觉原设可引用 @甶丶 CC BY-NC-SA 4.0 满编 13 张包（仅外链）；本页下方工作人设与对白仍为本库原创草案，不反向归给视觉原作者。",
       "original": {
         "role": "擅长让动作有起落的动作导演",
         "motivation": "让一段画面真正发生变化",
@@ -2951,6 +2959,131 @@
       "original": null,
       "original_dialogues": [],
       "evidence_gap": "原帖可查看造型与设定。原创配音和可复用源文件待补。"
+    },
+    {
+      "id": "persona-atlas-workbuddy",
+      "character_id": "workbuddy",
+      "name": "WorkBuddy 娘",
+      "setting_id": "source-fuzhu-workbuddy",
+      "page_path": "encyclopedia/personas/workbuddy.md",
+      "original_status": "source_summary",
+      "author_persona_status": "author_design_sheet",
+      "author_basis": [
+        {
+          "author": "@甶丶",
+          "source_id": "src-b4a5f8f3cb",
+          "scope": "fuzhu-ai-chan/ai-chan-designs 角色/workbuddy/设定.md（CC BY-NC-SA 4.0）",
+          "evidence_kind": "character_design_sheet",
+          "summary": "腾讯桌面办公 AI 智能体 WorkBuddy 的非官方拟人设计（@甶丶，CC BY-NC-SA 4.0，13 张标准物料包齐）。"
+        }
+      ],
+      "product_basis": [],
+      "visual_observation": null,
+      "real_model_dialogue_measurement": null,
+      "visual_binding": "仅摘要 @甶丶 公开仓库 `角色/workbuddy/` 的文字设定与物料索引；未搬运原图，未新增本库原创对白。",
+      "original": null,
+      "original_dialogues": [],
+      "evidence_gap": "已有 @甶丶 满编设定与外链；社区二创视频、配音与本库原创对白待补。"
+    },
+    {
+      "id": "persona-atlas-mercury",
+      "character_id": "mercury",
+      "name": "Mercury 娘",
+      "setting_id": "source-fuzhu-mercury",
+      "page_path": "encyclopedia/personas/mercury.md",
+      "original_status": "source_summary",
+      "author_persona_status": "author_design_sheet",
+      "author_basis": [
+        {
+          "author": "@甶丶",
+          "source_id": "src-02872dda97",
+          "scope": "fuzhu-ai-chan/ai-chan-designs 角色/mercury/设定.md（CC BY-NC-SA 4.0）",
+          "evidence_kind": "character_design_sheet",
+          "summary": "Inception Labs 扩散大语言模型家族 Mercury 的非官方拟人设计（@甶丶，CC BY-NC-SA 4.0，13 张标准物料包齐）。"
+        }
+      ],
+      "product_basis": [],
+      "visual_observation": null,
+      "real_model_dialogue_measurement": null,
+      "visual_binding": "仅摘要 @甶丶 公开仓库 `角色/mercury/` 的文字设定与物料索引；未搬运原图，未新增本库原创对白。",
+      "original": null,
+      "original_dialogues": [],
+      "evidence_gap": "已有 @甶丶 满编设定与外链；社区二创视频、配音与本库原创对白待补。"
+    },
+    {
+      "id": "persona-atlas-amazon-ergo",
+      "character_id": "amazon-ergo",
+      "name": "Amazon Ergo 娘",
+      "setting_id": "source-fuzhu-ergo",
+      "page_path": "encyclopedia/personas/amazon-ergo.md",
+      "original_status": "source_summary",
+      "author_persona_status": "author_design_sheet",
+      "author_basis": [
+        {
+          "author": "@甶丶",
+          "source_id": "src-9b40f6bf2f",
+          "scope": "fuzhu-ai-chan/ai-chan-designs 角色/ergo/设定.md（CC BY-NC-SA 4.0）",
+          "evidence_kind": "character_design_sheet",
+          "summary": "AWS / Amazon Frontier Model Research 开源模型 Amazon Ergo（1.1T/55B MoE）的非官方拟人设计（@甶丶，CC BY-NC-SA 4.0，13 张满编）。"
+        }
+      ],
+      "product_basis": [],
+      "visual_observation": null,
+      "real_model_dialogue_measurement": null,
+      "visual_binding": "仅摘要 @甶丶 公开仓库 `角色/ergo/` 的文字设定与物料索引；未搬运原图，未新增本库原创对白。",
+      "original": null,
+      "original_dialogues": [],
+      "evidence_gap": "已有 @甶丶 满编设定与外链；社区二创视频、配音与本库原创对白待补。"
+    },
+    {
+      "id": "persona-atlas-happywan",
+      "character_id": "happywan",
+      "name": "通义万相 / HappyWan 娘",
+      "setting_id": "source-fuzhu-wan",
+      "page_path": "encyclopedia/personas/happywan.md",
+      "original_status": "source_summary",
+      "author_persona_status": "author_design_sheet",
+      "author_basis": [
+        {
+          "author": "@甶丶",
+          "source_id": "src-b487917819",
+          "scope": "fuzhu-ai-chan/ai-chan-designs 角色/wan/设定.md（CC BY-NC-SA 4.0）",
+          "evidence_kind": "character_design_sheet",
+          "summary": "阿里巴巴通义万相 Wan 与 HappyHorse 整合视频模型 HappyWan 的非官方拟人设计（@甶丶，CC BY-NC-SA 4.0，新版 13 张 + 初代 v1.18 归档 13 张）。"
+        }
+      ],
+      "product_basis": [],
+      "visual_observation": null,
+      "real_model_dialogue_measurement": null,
+      "visual_binding": "仅摘要 @甶丶 公开仓库 `角色/wan/` 的文字设定与物料索引；未搬运原图，未新增本库原创对白。",
+      "original": null,
+      "original_dialogues": [],
+      "evidence_gap": "已有 @甶丶 满编设定与外链；社区二创视频、配音与本库原创对白待补。"
+    },
+    {
+      "id": "persona-atlas-minicpm",
+      "character_id": "minicpm",
+      "name": "面壁娘（MiniCPM）",
+      "setting_id": "source-fuzhu-minicpm",
+      "page_path": "encyclopedia/personas/minicpm.md",
+      "original_status": "source_summary",
+      "author_persona_status": "author_design_sheet",
+      "author_basis": [
+        {
+          "author": "@甶丶",
+          "source_id": "src-845812fc8e",
+          "scope": "fuzhu-ai-chan/ai-chan-designs 角色/minicpm/设定.md（CC BY-NC-SA 4.0）",
+          "evidence_kind": "character_design_sheet",
+          "summary": "面壁智能 / OpenBMB 端侧大模型家族 MiniCPM 的非官方拟人设计（@甶丶，CC BY-NC-SA 4.0，13 张标准物料包齐）。"
+        }
+      ],
+      "product_basis": [],
+      "visual_observation": null,
+      "real_model_dialogue_measurement": null,
+      "visual_binding": "仅摘要 @甶丶 公开仓库 `角色/minicpm/` 的文字设定与物料索引；未搬运原图，未新增本库原创对白。",
+      "original": null,
+      "original_dialogues": [],
+      "evidence_gap": "已有 @甶丶 满编设定与外链；社区二创视频、配音与本库原创对白待补。"
     }
   ],
   "community_video_observations": [
