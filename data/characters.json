@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "checked_on": "2026-12-20",
+  "checked_on": "2026-12-25",
   "characters": [
     {
       "id": "deepseek",
@@ -247,7 +247,9 @@
         "src-1a6b30badb",
         "src-f512d01079",
         "src-49d1a21c76",
-        "src-06db98e13c"
+        "src-06db98e13c",
+        "src-3c9afade59",
+        "src-ff2257043a"
       ],
       "local_asset_ids": [
         "zipzippipe-pixiv-148186519-p03",
@@ -351,7 +353,8 @@
         "src-c492b637cd",
         "src-06db98e13c",
         "src-8453375ab9",
-        "src-b6b3cf73ca"
+        "src-b6b3cf73ca",
+        "src-5685e97eef"
       ],
       "local_asset_ids": [
         "zipzippipe-pixiv-148186519-p02",
@@ -462,7 +465,9 @@
         "src-15945c6c96",
         "src-8730314119",
         "src-85eb81c878",
-        "src-512cd5a9f1"
+        "src-512cd5a9f1",
+        "src-d5f66f5099",
+        "src-6aa7454073"
       ],
       "local_asset_ids": [
         "zipzippipe-pixiv-148186519-p04",
@@ -2114,14 +2119,20 @@
       "id": "flux",
       "name": "FLUX",
       "entity_kind": "image-model-family",
-      "status": "wanted",
-      "design_family": "unassigned",
-      "creators": null,
+      "status": "profile_and_references",
+      "design_family": "fuzhu-ai-chan-designs",
+      "creators": "@甶丶",
       "aliases": [
-        "FLUX"
+        "FLUX",
+        "Flux 娘",
+        "FLUX 娘"
       ],
-      "observed_traits": [],
-      "identity_rules": "模型家族与厂商分开登记；未找到本次可核验角色档案。",
+      "observed_traits": [
+        "全库首位德国黑森林欧洲红鹿角娘：三阶鹿角成长（小档 2-3 嫩尖 / 中档 4+4 八尖 / 大档 6+6 十二尖冠冕大角）配浅松棕鹿耳与短鹿尾",
+        "直采 bfl.ai 官方黑森林古树色盘（墨松黑 #07130E × 雾松苔藓绿 #4E745E × 暖苔象牙金 #C8B98E × 冷瓷白 #F6F7F5）与深松墨翠发",
+        "黑底白标 BFL 官方几何三角胸章；双线三阶全实体光学器材：a 西幻黑森林光学暗箱绘师 × b 科幻德系精密光学电影工程师（13 张满编 + 2 款 2026 圣诞皮肤）"
+      ],
+      "identity_rules": "已确认 @甶丶 官方角色库 CC BY-NC-SA 4.0 完整 13 张原设包（含双线三档立绘、三视图与 2 款圣诞限定皮肤）；保留 Black Forest Labs FLUX 官方产品资料作为独立原型参考，本库未复制原图。",
       "creative_options_original": "先补作者、原帖、形象识别点和具体许可；自行设计时标记为新提案。",
       "sources": [
         "src-e4937453ef",
@@ -2129,15 +2140,19 @@
         "src-d94e28d959",
         "src-a1d42800f0",
         "src-a8c48e6196",
-        "src-797f46c054"
+        "src-797f46c054",
+        "src-a77a149a93",
+        "src-5ce1de5de3"
       ],
       "local_asset_ids": [],
       "not_claimed": [
-        "已经找到成熟娘化",
-        "已有图片可下载",
-        "官方授权同人"
+        "官方授权同人",
+        "本库已镜像或可打包原图",
+        "社区唯一统一造型"
       ],
-      "variant_ids": [],
+      "variant_ids": [
+        "fuzhu-flux"
+      ],
       "persona_profile_id": "persona-atlas-flux",
       "persona_profile_path": "encyclopedia/personas/flux.md"
     },
@@ -2814,12 +2829,15 @@
         "src-8e5a943c9a",
         "src-8ee554d7d6",
         "src-9cbddf79a8",
-        "src-8930167b62"
+        "src-8930167b62",
+        "src-549c0bed42",
+        "src-599ed200df"
       ],
       "local_asset_ids": [],
       "variant_ids": [
         "yellow-friday-nano-banana",
-        "proj-evol-nano-banana"
+        "proj-evol-nano-banana",
+        "fuzhu-nano-banana"
       ],
       "reference_ids": [
         "ref-yellow-friday-nano-banana"
@@ -2995,6 +3013,138 @@
       "variant_ids": [],
       "persona_profile_id": "persona-atlas-minicpm",
       "persona_profile_path": "encyclopedia/personas/minicpm.md"
+    },
+    {
+      "id": "qoder",
+      "name": "Qoder 娘",
+      "entity_kind": "coding-tool",
+      "status": "profile_and_references",
+      "design_family": "fuzhu-ai-chan-designs",
+      "creators": "@甶丶",
+      "aliases": [
+        "阿里 Qoder",
+        "Qoder",
+        "Q达鸭"
+      ],
+      "observed_traits": [
+        "暖奶油蓬松羽感卷发（双耳炭灰羽尖外翘）+ 头顶三瓣蓬松云绒呆毛冠 + 琥珀金瞳",
+        "圆润雪白短鸭翅、大雪球圆鸭尾与仿生橘底鸭蹼短靴，微蹙眉认真打工神态",
+        "双世界线：a 西幻云绒魔法委托信使（尖顶连帽斗篷+古金折叠 Q 鹅毛笔杖）× b 科幻 Harness 架构师（悬浮磨砂 IDE 光卡），共 26 张含 v1.20.1 归档"
+      ],
+      "identity_rules": "阿里巴巴 Agentic Coding IDE Qoder 的非官方拟人设计（@甶丶 v2 焕新满编，CC BY-NC-SA 4.0，含 13 张新版与 13 张 v1.20.1 归档）。 仅登记外链与设定摘要，不冒充官方形象。",
+      "creative_options_original": "",
+      "sources": [
+        "src-3eb2e1d079",
+        "src-5671b56189"
+      ],
+      "local_asset_ids": [],
+      "not_claimed": [
+        "官方统一形象",
+        "本库已镜像原图",
+        "社区唯一统一性格"
+      ],
+      "variant_ids": [],
+      "persona_profile_id": "persona-atlas-qoder",
+      "persona_profile_path": "encyclopedia/personas/qoder.md"
+    },
+    {
+      "id": "nanbeige",
+      "name": "南北阁娘（Nanbeige）",
+      "entity_kind": "model-family",
+      "status": "profile_and_references",
+      "design_family": "fuzhu-ai-chan-designs",
+      "creators": "@甶丶",
+      "aliases": [
+        "南北阁",
+        "Nanbeige",
+        "BOSS直聘南北阁"
+      ],
+      "observed_traits": [
+        "反色差雪白长发（深墨青内染与红绳细麻花辫）+ 深墨玉青透光大弯牛角与横展牛耳",
+        "亮琥珀金瞳、颈间古金/薄荷玻璃牛铃、狼毫薄荷尖牛尾与官方重檐五立柱阁楼标",
+        "双世界线：a 玄幻「镇阁女老板」（宋明平滑交领右衽+大判官毛笔）× b 科幻悬挑透明薄荷玻璃双环架构师（13 张满编）"
+      ],
+      "identity_rules": "BOSS直聘南北阁大模型实验室的非官方拟人设计（@甶丶，CC BY-NC-SA 4.0，全库首位牛属性人外，13 张标准物料包齐）。 仅登记外链与设定摘要，不冒充官方形象。",
+      "creative_options_original": "",
+      "sources": [
+        "src-3890570a78",
+        "src-5b147113f4"
+      ],
+      "local_asset_ids": [],
+      "not_claimed": [
+        "官方统一形象",
+        "本库已镜像原图",
+        "社区唯一统一性格"
+      ],
+      "variant_ids": [],
+      "persona_profile_id": "persona-atlas-nanbeige",
+      "persona_profile_path": "encyclopedia/personas/nanbeige.md"
+    },
+    {
+      "id": "hermes",
+      "name": "Hermes 娘（赫尔墨斯）",
+      "entity_kind": "model-family",
+      "status": "profile_and_references",
+      "design_family": "fuzhu-ai-chan-designs",
+      "creators": "@甶丶",
+      "aliases": [
+        "Hermes",
+        "Hermes Agent",
+        "Nous Hermes"
+      ],
+      "observed_traits": [
+        "90s 复古齐刘海过肩大外翘墨黑直发 + 深邃克莱因宝石蓝瞳（#0018F2）与单线素唇",
+        "贴头白发箍配白羽小翼（a 线）或复古白宽带大耳机配克莱因蓝全息羽翼天线（b 线）",
+        "香槟金双蛇杖（☤）与掌心发光微缩蓝色地球，与 Mercury 娘组成古希腊×古罗马神使双姝（13 张满编）"
+      ],
+      "identity_rules": "Nous Research Hermes 模型家族与开源智能体 Hermes Agent 的非官方拟人设计（@甶丶，CC BY-NC-SA 4.0，13 张满编）。 仅登记外链与设定摘要，不冒充官方形象。",
+      "creative_options_original": "",
+      "sources": [
+        "src-5c6150a438",
+        "src-d953175716"
+      ],
+      "local_asset_ids": [],
+      "not_claimed": [
+        "官方统一形象",
+        "本库已镜像原图",
+        "社区唯一统一性格"
+      ],
+      "variant_ids": [],
+      "persona_profile_id": "persona-atlas-hermes",
+      "persona_profile_path": "encyclopedia/personas/hermes.md"
+    },
+    {
+      "id": "acemusic",
+      "name": "ACE Music 娘",
+      "entity_kind": "music-product",
+      "status": "profile_and_references",
+      "design_family": "fuzhu-ai-chan-designs",
+      "creators": "@甶丶",
+      "aliases": [
+        "ACE Music",
+        "ACE Studio",
+        "ACE 娘"
+      ],
+      "observed_traits": [
+        "暖焦糖栗棕主发色 + 左电光钴蓝（#1A5CFF）/右炽烈琥珀熔金（#F0A12E）双声道内挑染 + 冷银音叉发卡",
+        "黑白钢琴键折褶裙摆/琴键长裤（呼应 A-C-E 小调三和弦）与黑底白字圆润 ac/e 徽章",
+        "蓝金交叠回环音叉指挥棒/声波笔（呼应 Loop Is All You Need），全程零悬浮道具；西幻循环指挥 × 科幻 DAW 制作人（13 张满编）"
+      ],
+      "identity_rules": "时域科技 AI 音乐与歌声创作生态 ACE / ACE Music V1 Flash 的非官方拟人设计（@甶丶，CC BY-NC-SA 4.0，13 张满编）。 仅登记外链与设定摘要，不冒充官方形象。",
+      "creative_options_original": "",
+      "sources": [
+        "src-200b227521",
+        "src-3ad8e27755"
+      ],
+      "local_asset_ids": [],
+      "not_claimed": [
+        "官方统一形象",
+        "本库已镜像原图",
+        "社区唯一统一性格"
+      ],
+      "variant_ids": [],
+      "persona_profile_id": "persona-atlas-acemusic",
+      "persona_profile_path": "encyclopedia/personas/acemusic.md"
     }
   ]
 }

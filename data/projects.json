@@ -6,8 +6,8 @@
       "repository": "SelinLee/ai-moe-atlas",
       "url": "https://github.com/SelinLee/ai-moe-atlas",
       "homepage": "https://selinlee.github.io/ai-moe-atlas/",
-      "commit_sha": "c98baf766599eaabde381c57e8423149d72c58db",
-      "git_tree_sha": "b7c016e44b3b6118c7f132c9a06f1ea4be7bbb23",
+      "commit_sha": "849dab595b82f08737a2630da56e1ef91ceb17c5",
+      "git_tree_sha": "0d1f945d4675488ec7e302d0ad869e2d1f7efe1e",
       "kind": "多语图鉴与素材工坊",
       "value_for_atlas": "补全MiniMax/Llama原图，借鉴逐作品来源与文件处理记录。",
       "rights_note": "逐图条件；生成参考与作者原图分开。",
@@ -31,7 +31,7 @@
       ],
       "review_scope": "public_repository_docs_and_tree",
       "runtime_tested": false,
-      "checked_on": "2026-12-20",
+      "checked_on": "2026-12-25",
       "previous_snapshots": [
         {
           "commit_sha": "018bc3ca6c8d946006dacfc0bca7bf65a6dff4d6",
@@ -45,6 +45,10 @@
         {
           "checked_on": "2026-12-08",
           "commit_sha": "6bd43ae3a88742850fbb583dfdfd0cb7094dc4e8"
+        },
+        {
+          "checked_on": "2026-12-20",
+          "commit_sha": "c98baf766599eaabde381c57e8423149d72c58db"
         }
       ]
     },
@@ -500,7 +504,7 @@
       "repository": "lmy414/ai-chan-sheets",
       "url": "https://github.com/lmy414/ai-chan-sheets",
       "homepage": "",
-      "commit_sha": "13e1920873f3dfef588f8ccb59141814c097d340",
+      "commit_sha": "b5a17e4d5b07fe03dde2cc06afae6b44f8aa9f9d",
       "kind": "完整设定板与切片来源",
       "value_for_atlas": "19板；作者原图与推定补全分开，6张预览本轮实际查看。",
       "rights_note": "代码、提示词、角色原图与补全各按来源范围；本轮不加入Release。",
@@ -526,7 +530,7 @@
       ],
       "review_scope": "pinned_repository_text_only",
       "runtime_tested": false,
-      "checked_on": "2026-12-20",
+      "checked_on": "2026-12-25",
       "previous_snapshots": [
         {
           "checked_on": "2026-11-16",
@@ -535,9 +539,13 @@
         {
           "checked_on": "2026-12-08",
           "commit_sha": "b998430770222245039fe5eb95824527524290f9"
+        },
+        {
+          "checked_on": "2026-12-20",
+          "commit_sha": "13e1920873f3dfef588f8ccb59141814c097d340"
         }
       ],
-      "git_tree_sha": "4ba4d389a72fd229f58602d52f9edb25733dabfc"
+      "git_tree_sha": "4259d2a975f59d7284a81eb6a2d53830bc131c74"
     },
     {
       "id": "project-ferngherng-pose",
@@ -804,10 +812,10 @@
       "repository": "fuzhu-ai-chan/ai-chan-designs",
       "url": "https://github.com/fuzhu-ai-chan/ai-chan-designs",
       "homepage": "",
-      "commit_sha": "ade334b1d74461477334fde107c4b129923bb162",
-      "git_tree_sha": "0b0aeb557c3534c87e031ffe833525829fe2e2c9",
-      "kind": "原创 AI 娘角色设定与标准物料仓库（25 角色＋9 衍生族＋限定皮肤区）",
-      "value_for_atlas": "@甶丶官方仓库（25 套满编原设包），已将可灵 / Kling 娘从待补升级为 profile_and_references，并建档 WorkBuddy、Mercury、Amazon Ergo、HappyWan、MiniCPM 5 个新角色（另有 Qoder v2、南北阁、Hermes、ACE Music、Nano Banana 待扩）；同时含 9 族衍生差分与 2026 圣诞限定皮肤区。",
+      "commit_sha": "7615428236acfcd97d48d8b7c5c3f3ecb3f7198b",
+      "git_tree_sha": "91108609e77839aef9efccac524ee282d3deab69",
+      "kind": "原创 AI 娘角色设定与标准物料仓库（26 角色＋9 衍生族＋6 款圣诞限定皮肤）",
+      "value_for_atlas": "@甶丶官方仓库（v1.57，26 套满编原设包），已将可灵与 FLUX 均从待补升级为 profile_and_references，并建档全部原创主库新角色；同时含 9 族衍生差分（12-22/23 跟进 Claude 5.6、GPT-Ada、Kimi K3.2 Flash）与 6 款 2026 圣诞限定皮肤。",
       "rights_note": "作者明示采用 CC BY-NC-SA 4.0（署名-非商业-相同方式共享），图片带右下角水印；本库仅登记仓库外链与固定提交，未搬运原图文件。",
       "character_ids": [
         "moss-image",
@@ -829,7 +837,13 @@
         "mercury",
         "amazon-ergo",
         "happywan",
-        "minicpm"
+        "minicpm",
+        "flux",
+        "qoder",
+        "nanbeige",
+        "hermes",
+        "acemusic",
+        "nano-banana"
       ],
       "local_asset_ids": [],
       "source_ids": [
@@ -837,11 +851,15 @@
       ],
       "review_scope": "public_readme_and_commit_sha",
       "runtime_tested": false,
-      "checked_on": "2026-12-20",
+      "checked_on": "2026-12-25",
       "previous_snapshots": [
         {
           "checked_on": "2026-12-08",
           "commit_sha": "16b49c42735c7140c98a2c81cb42c6887bc2e7c1"
+        },
+        {
+          "checked_on": "2026-12-20",
+          "commit_sha": "ade334b1d74461477334fde107c4b129923bb162"
         }
       ]
     },
@@ -973,8 +991,8 @@
       "repository": "Eas00000n/OpenFish",
       "url": "https://github.com/Eas00000n/OpenFish",
       "homepage": "",
-      "commit_sha": "b12533f3c2e00a69d7ca699b7538143b6a7a069d",
-      "git_tree_sha": "a7eccc4c9ffeb1ee0d10b35d5c8184956720ff66",
+      "commit_sha": "e8fb9ad8f3c767ea2581781151b9de110c956991",
+      "git_tree_sha": "abc7a61655d88673096f5ce4e1bc269ceb0388fd",
       "kind": "个人拟人 Agent Harness（OpenFish）",
       "value_for_atlas": "2026-12-17 新建（★176），主打“养一条像人的大肥鱼（也可换人设）”的个人 Agent 运行框架。",
       "rights_note": "仓库声明 MIT 许可；本库仅登记公开外链与固定提交，未实测运行。",
@@ -987,7 +1005,13 @@
       ],
       "review_scope": "public_github_metadata_and_commit_sha",
       "runtime_tested": false,
-      "checked_on": "2026-12-20"
+      "checked_on": "2026-12-25",
+      "previous_snapshots": [
+        {
+          "checked_on": "2026-12-20",
+          "commit_sha": "b12533f3c2e00a69d7ca699b7538143b6a7a069d"
+        }
+      ]
     },
     {
       "id": "project-tests4gptplay-art-world",
@@ -1018,10 +1042,10 @@
       "repository": "Pal-AI-Lab/Coopanion",
       "url": "https://github.com/Pal-AI-Lab/Coopanion",
       "homepage": "https://coo.palailab.org",
-      "commit_sha": "2b1d4845d0ae2a3af84ac9d94389fcbdef3eb5ca",
-      "git_tree_sha": "",
+      "commit_sha": "d24a554b89ce1a5509cc1782e1e059a7ceadc67a",
+      "git_tree_sha": "75b9266c0acc0c7312c1332b97538bc532708841",
       "kind": "AI 桌面伙伴应用（Live2D + 语音克隆扩展）",
-      "value_for_atlas": "支持一键导入 Live2D 模型与 3 秒语音克隆，社区高星桌面伙伴方案（配套教程 BV1DSyVzpE9H）。",
+      "value_for_atlas": "支持一键导入 Live2D 模型与 3 秒语音克隆，社区高星桌面伙伴方案（12-22 v0.2.30 新增切表情摇尾恢复并支持哈基米；配套教程 BV1DSyVzpE9H）。",
       "rights_note": "仓库未声明标准 SPDX（NOASSERTION），仅登记公开外链与提交，不复制代码或素材。",
       "character_ids": [
         "deepseek"
@@ -1032,15 +1056,21 @@
       ],
       "review_scope": "public_github_metadata_and_commit_sha",
       "runtime_tested": false,
-      "checked_on": "2026-12-20"
+      "checked_on": "2026-12-25",
+      "previous_snapshots": [
+        {
+          "checked_on": "2026-12-20",
+          "commit_sha": "2b1d4845d0ae2a3af84ac9d94389fcbdef3eb5ca"
+        }
+      ]
     },
     {
       "id": "project-morettt-my-neuro",
       "repository": "morettt/my-neuro",
       "url": "https://github.com/morettt/my-neuro",
       "homepage": "",
-      "commit_sha": "c9ec73f814920965554558d2f4f9ab1b59ca7bc3",
-      "git_tree_sha": "",
+      "commit_sha": "00d0aa46a885e89025018b2b3b50bb0674b92754",
+      "git_tree_sha": "467b43a57f55f578eea48282bb3d4c29ea971c14",
       "kind": "开源 AI 桌宠框架（1 秒级语音对话 + Live2D）",
       "value_for_atlas": "支持长期记忆、视觉识别、语音克隆、LLM 训练与 Live2D 定制（配套演示 BV1Pmx76sEEg）。",
       "rights_note": "MIT 许可；本库仅登记公开外链与固定提交，未复制代码或模型。",
@@ -1053,17 +1083,23 @@
       ],
       "review_scope": "public_github_metadata_and_commit_sha",
       "runtime_tested": false,
-      "checked_on": "2026-12-20"
+      "checked_on": "2026-12-25",
+      "previous_snapshots": [
+        {
+          "checked_on": "2026-12-20",
+          "commit_sha": "c9ec73f814920965554558d2f4f9ab1b59ca7bc3"
+        }
+      ]
     },
     {
       "id": "project-liyupi-ai-model-world",
       "repository": "liyupi/ai-model-world",
       "url": "https://github.com/liyupi/ai-model-world",
       "homepage": "https://bilibili.com/toy/ai-model-world",
-      "commit_sha": "e931a1ad954c4a343dd76a32175f46754e3ad1f8",
-      "git_tree_sha": "87480774705c850711dabb6ce409a1756e9cf49d",
-      "kind": "大模型拟人像素广场（556 模型可视化站点）",
-      "value_for_atlas": "把 556 个大模型拟人化成像素小人，每小时同步 Epoch AI / models.dev / LiveBench / HF 数据（含 B 站 Toy 线上入口）。",
+      "commit_sha": "7b9d3e3ab1a8384ecbf5d65b7b4ff6f6c393915c",
+      "git_tree_sha": "5a2107f22656d96ebdfc8964b9890c0b58b8e80e",
+      "kind": "大模型拟人像素广场（870 模型 / 107 厂商可视化站点）",
+      "value_for_atlas": "已由 556 模型扩至 870 个大模型（存活 815）与 107 家厂商像素小人广场，每小时自动同步多榜数据（含 B 站 Toy 线上入口）。",
       "rights_note": "MIT 许可；本库仅登记公开外链与固定提交，未复制前端构建或素材。",
       "character_ids": [
         "deepseek",
@@ -1081,7 +1117,13 @@
       ],
       "review_scope": "public_github_metadata_and_commit_sha",
       "runtime_tested": false,
-      "checked_on": "2026-12-20"
+      "checked_on": "2026-12-25",
+      "previous_snapshots": [
+        {
+          "checked_on": "2026-12-20",
+          "commit_sha": "e931a1ad954c4a343dd76a32175f46754e3ad1f8"
+        }
+      ]
     },
     {
       "id": "project-wssfk12138-dsh-damage-pulse",
@@ -1109,10 +1151,10 @@
       "repository": "OrangeOrcaDraws/gemini-chan-antigravity-pet",
       "url": "https://github.com/OrangeOrcaDraws/gemini-chan-antigravity-pet",
       "homepage": "",
-      "commit_sha": "065e498a0a6677976b0340530dc59962d8c4cca6",
-      "git_tree_sha": "6bebf12d2c31285dc03a289253c706262388445d",
+      "commit_sha": "51df2037fbb2eed21cf03dc99d21b62ccb0d782c",
+      "git_tree_sha": "bba5557c89b36547dcb16711f5fe602855c3a090",
       "kind": "Google Antigravity 侧边栏与桌宠（Gemini 娘 / Claude 娘）",
-      "value_for_atlas": "面向 Antigravity 的模型感知侧边栏与桌宠，含实时配额环、API 估算与缓存节省展示。",
+      "value_for_atlas": "面向 Antigravity 的模型感知侧边栏与桌宠，含实时配额环、API 估算与缓存节省展示（12-24 新增韩语本地化与 README.ko.md）。",
       "rights_note": "仓库未声明标准 SPDX（NOASSERTION），仅登记公开外链与固定提交。",
       "character_ids": [
         "gemini",
@@ -1124,7 +1166,13 @@
       ],
       "review_scope": "public_github_metadata_and_commit_sha",
       "runtime_tested": false,
-      "checked_on": "2026-12-20"
+      "checked_on": "2026-12-25",
+      "previous_snapshots": [
+        {
+          "checked_on": "2026-12-20",
+          "commit_sha": "065e498a0a6677976b0340530dc59962d8c4cca6"
+        }
+      ]
     },
     {
       "id": "project-cxp-character-forge",

@@ -39,12 +39,14 @@
 | 11 | [表情、动作与素材用途](11-expression-and-materials.md) | 本地透明表情与常见动作分类 |
 | 12 | [声音来源与热门候选](12-audio-and-popular-videos.md) | 早期音频与翻唱候选清单 |
 
-## 四、历次专题更新报告（13–24）
+## 四、历次专题更新报告（13–25）
 
 > 推荐直接浏览带摘要的 [更新日志归档（updates.md）](updates.md)，或展开下方列表跳转任意一期原报告。
 
 <details>
-<summary>展开全部 12 期专题报告链接（2026-11-16 至 2026-12-20）</summary>
+<summary>展开全部 13 期专题报告链接（2026-11-16 至 2026-12-25）</summary>
+
+- [25 · 2026 圣诞续更：FLUX 娘突破、Claude 5.6 / GPT-Ada / GLM-5.4 开源与多平台新作（12-20 至 12-25）](25-christmas-2026-releases-fuzhu-expansion-and-works-2026-12-25.md)
 
 - [24 · 深度扩充与整理：可灵娘突破、高热经典与 6 个开源项目（2026-12-20）](24-deep-collection-kling-and-classics-2026-12-20.md)
 - [23 · 12 月中旬续更：千问大小姐上线官方 App、新旗舰发布与新作（12-08 至 12-20）](23-mid-dec-2026-qwen-app-ip-releases-and-works-2026-12-20.md)

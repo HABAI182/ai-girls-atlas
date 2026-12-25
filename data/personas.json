@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "checked_on": "2026-12-20",
+  "checked_on": "2026-12-25",
   "setting_id": "atlas-ensemble-v1",
   "scope": "人设资料索引：作者设定摘要与本库原创工作草案分别标记；作者造型、社区印象和真实产品采样分开。",
   "dialogue_origin": "全部117句均为本库原创示范，不是模型实测、视频逐字稿或社区通用原设。",
@@ -2311,8 +2311,16 @@
       "setting_id": "atlas-ensemble-v1",
       "page_path": "encyclopedia/personas/flux.md",
       "original_status": "editorial_draft",
-      "author_persona_status": "not_confirmed",
-      "author_basis": [],
+      "author_persona_status": "author_design_sheet",
+      "author_basis": [
+        {
+          "author": "@甶丶",
+          "source_id": "src-5ce1de5de3",
+          "scope": "fuzhu-ai-chan/ai-chan-designs 角色/flux/设定.md（CC BY-NC-SA 4.0）",
+          "evidence_kind": "character_design_sheet",
+          "summary": "德国黑森林欧洲红鹿角娘，以三阶鹿角成长与全实体光学暗箱/精密电影机递进呼应 FLUX 家族；西幻光学绘师与科幻电影工程师双线并行。"
+        }
+      ],
       "product_basis": [
         {
           "source_id": "src-155c7b54b4",
@@ -2329,7 +2337,7 @@
       ],
       "visual_observation": null,
       "real_model_dialogue_measurement": null,
-      "visual_binding": "选择角色页中的一个作者版本再使用；本库原创口吻不反向归给视觉原作者。",
+      "visual_binding": "视觉原设可引用 @甶丶 CC BY-NC-SA 4.0 满编 13 张包（仅外链）；本页下方工作人设与对白仍为本库原创草案，不反向归给视觉原作者。",
       "original": {
         "role": "重视整体布局的视觉排版师",
         "motivation": "让画面和信息在第一眼就成立",
@@ -3081,6 +3089,106 @@
       "visual_observation": null,
       "real_model_dialogue_measurement": null,
       "visual_binding": "仅摘要 @甶丶 公开仓库 `角色/minicpm/` 的文字设定与物料索引；未搬运原图，未新增本库原创对白。",
+      "original": null,
+      "original_dialogues": [],
+      "evidence_gap": "已有 @甶丶 满编设定与外链；社区二创视频、配音与本库原创对白待补。"
+    },
+    {
+      "id": "persona-atlas-qoder",
+      "character_id": "qoder",
+      "name": "Qoder 娘",
+      "setting_id": "source-fuzhu-qoder",
+      "page_path": "encyclopedia/personas/qoder.md",
+      "original_status": "source_summary",
+      "author_persona_status": "author_design_sheet",
+      "author_basis": [
+        {
+          "author": "@甶丶",
+          "source_id": "src-5671b56189",
+          "scope": "fuzhu-ai-chan/ai-chan-designs 角色/qoder/设定.md（CC BY-NC-SA 4.0）",
+          "evidence_kind": "character_design_sheet",
+          "summary": "阿里巴巴 Agentic Coding IDE Qoder 的非官方拟人设计（@甶丶 v2 焕新满编，CC BY-NC-SA 4.0，含 13 张新版与 13 张 v1.20.1 归档）。"
+        }
+      ],
+      "product_basis": [],
+      "visual_observation": null,
+      "real_model_dialogue_measurement": null,
+      "visual_binding": "仅摘要 @甶丶 公开仓库 `角色/qoder/` 的文字设定与物料索引；未搬运原图，未新增本库原创对白。",
+      "original": null,
+      "original_dialogues": [],
+      "evidence_gap": "已有 @甶丶 满编设定与外链；社区二创视频、配音与本库原创对白待补。"
+    },
+    {
+      "id": "persona-atlas-nanbeige",
+      "character_id": "nanbeige",
+      "name": "南北阁娘（Nanbeige）",
+      "setting_id": "source-fuzhu-nanbeige",
+      "page_path": "encyclopedia/personas/nanbeige.md",
+      "original_status": "source_summary",
+      "author_persona_status": "author_design_sheet",
+      "author_basis": [
+        {
+          "author": "@甶丶",
+          "source_id": "src-5b147113f4",
+          "scope": "fuzhu-ai-chan/ai-chan-designs 角色/nanbeige/设定.md（CC BY-NC-SA 4.0）",
+          "evidence_kind": "character_design_sheet",
+          "summary": "BOSS直聘南北阁大模型实验室的非官方拟人设计（@甶丶，CC BY-NC-SA 4.0，全库首位牛属性人外，13 张标准物料包齐）。"
+        }
+      ],
+      "product_basis": [],
+      "visual_observation": null,
+      "real_model_dialogue_measurement": null,
+      "visual_binding": "仅摘要 @甶丶 公开仓库 `角色/nanbeige/` 的文字设定与物料索引；未搬运原图，未新增本库原创对白。",
+      "original": null,
+      "original_dialogues": [],
+      "evidence_gap": "已有 @甶丶 满编设定与外链；社区二创视频、配音与本库原创对白待补。"
+    },
+    {
+      "id": "persona-atlas-hermes",
+      "character_id": "hermes",
+      "name": "Hermes 娘（赫尔墨斯）",
+      "setting_id": "source-fuzhu-hermes",
+      "page_path": "encyclopedia/personas/hermes.md",
+      "original_status": "source_summary",
+      "author_persona_status": "author_design_sheet",
+      "author_basis": [
+        {
+          "author": "@甶丶",
+          "source_id": "src-d953175716",
+          "scope": "fuzhu-ai-chan/ai-chan-designs 角色/hermes/设定.md（CC BY-NC-SA 4.0）",
+          "evidence_kind": "character_design_sheet",
+          "summary": "Nous Research Hermes 模型家族与开源智能体 Hermes Agent 的非官方拟人设计（@甶丶，CC BY-NC-SA 4.0，13 张满编）。"
+        }
+      ],
+      "product_basis": [],
+      "visual_observation": null,
+      "real_model_dialogue_measurement": null,
+      "visual_binding": "仅摘要 @甶丶 公开仓库 `角色/hermes/` 的文字设定与物料索引；未搬运原图，未新增本库原创对白。",
+      "original": null,
+      "original_dialogues": [],
+      "evidence_gap": "已有 @甶丶 满编设定与外链；社区二创视频、配音与本库原创对白待补。"
+    },
+    {
+      "id": "persona-atlas-acemusic",
+      "character_id": "acemusic",
+      "name": "ACE Music 娘",
+      "setting_id": "source-fuzhu-acemusic",
+      "page_path": "encyclopedia/personas/acemusic.md",
+      "original_status": "source_summary",
+      "author_persona_status": "author_design_sheet",
+      "author_basis": [
+        {
+          "author": "@甶丶",
+          "source_id": "src-3ad8e27755",
+          "scope": "fuzhu-ai-chan/ai-chan-designs 角色/acemusic/设定.md（CC BY-NC-SA 4.0）",
+          "evidence_kind": "character_design_sheet",
+          "summary": "时域科技 AI 音乐与歌声创作生态 ACE / ACE Music V1 Flash 的非官方拟人设计（@甶丶，CC BY-NC-SA 4.0，13 张满编）。"
+        }
+      ],
+      "product_basis": [],
+      "visual_observation": null,
+      "real_model_dialogue_measurement": null,
+      "visual_binding": "仅摘要 @甶丶 公开仓库 `角色/acemusic/` 的文字设定与物料索引；未搬运原图，未新增本库原创对白。",
       "original": null,
       "original_dialogues": [],
       "evidence_gap": "已有 @甶丶 满编设定与外链；社区二创视频、配音与本库原创对白待补。"

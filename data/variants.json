@@ -3013,6 +3013,48 @@
       "external_url": "https://www.pixiv.net/artworks/153130259",
       "review_scope": "author_direct_submission_and_direct_image_inspection",
       "checked_on": "2026-12-20"
+    },
+    {
+      "id": "fuzhu-flux",
+      "character_id": "flux",
+      "collection": "fuzhu-ai-chan-designs",
+      "title": "@甶丶 · Flux 娘（黑森林红鹿角光学绘师 / 电影工程师，CC BY-NC-SA 4.0）",
+      "creators": "@甶丶",
+      "observed_traits": [
+        "全库首位德国黑森林欧洲红鹿角娘：三阶鹿角成长（小档 2-3 嫩尖 / 中档 4+4 八尖 / 大档 6+6 十二尖冠冕大角）配浅松棕鹿耳与短鹿尾",
+        "直采 bfl.ai 官方黑森林古树色盘（墨松黑 #07130E × 雾松苔藓绿 #4E745E × 暖苔象牙金 #C8B98E × 冷瓷白 #F6F7F5）与深松墨翠发",
+        "黑底白标 BFL 官方几何三角胸章；双线三阶全实体光学器材：a 西幻黑森林光学暗箱绘师 × b 科幻德系精密光学电影工程师（13 张满编 + 2 款 2026 圣诞皮肤）"
+      ],
+      "difference_from_other_versions": "首个明确代表 Black Forest Labs FLUX 模型本体的具名拟人完整原设包（13 张满编 + 2 款 2026 圣诞皮肤）。",
+      "asset_ids": [],
+      "source_ids": [
+        "src-a77a149a93",
+        "src-5ce1de5de3"
+      ],
+      "external_url": "https://github.com/fuzhu-ai-chan/ai-chan-designs/tree/7615428236acfcd97d48d8b7c5c3f3ecb3f7198b/%E8%A7%92%E8%89%B2/flux",
+      "review_scope": "creator_written_design_sheet_external_link_only",
+      "checked_on": "2026-12-25"
+    },
+    {
+      "id": "fuzhu-nano-banana",
+      "character_id": "nano-banana",
+      "collection": "fuzhu-ai-chan-designs",
+      "title": "@甶丶 · Nano Banana 娘（剥香蕉皮 Alpha 棋盘格猫娘画师，CC BY-NC-SA 4.0）",
+      "creators": "@甶丶",
+      "observed_traits": [
+        "奶油金外层×黑巧内层外翘发 + 黑巧尖猫耳猫尾 + 左蜜金/右星辉青蓝异色瞳 + 斜戴黑巧贝雷帽",
+        "核心双关「剥香蕉皮=拆解透明图层」：奶油黄花瓣袖摆/裙摆内衬半透明 Alpha 棋盘格，配亮面深黑巧过膝靴",
+        "双世界线：a 西幻绘梦图层魔术师 × b 科幻全息数字修图师（13 张满编）"
+      ],
+      "difference_from_other_versions": "独立单人猫娘画师分支（定位为 Gemini/Gemma 谷歌直系妹妹），区别于 Yellow Friday 的 Aipictors 五人组与 B 站 Proj-Evol-Inst 单人版。",
+      "asset_ids": [],
+      "source_ids": [
+        "src-549c0bed42",
+        "src-599ed200df"
+      ],
+      "external_url": "https://github.com/fuzhu-ai-chan/ai-chan-designs/tree/7615428236acfcd97d48d8b7c5c3f3ecb3f7198b/%E8%A7%92%E8%89%B2/nanobanana",
+      "review_scope": "creator_written_design_sheet_external_link_only",
+      "checked_on": "2026-12-25"
     }
   ]
 }

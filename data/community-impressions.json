@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "checked_on": "2026-12-20",
+  "checked_on": "2026-12-25",
   "scope": "社区已经出现的外号、刻板印象、口头禅、食物、财富、家庭、关系和工作习惯；与本库原创人设分别存放。",
   "method": "复用已有视频观察；截至 2026-12-08 已采 54 个视频 215 条评论 + 2026-12-20 对 15 条 12 月中旬新作采样的 43 条热评，共计 69 个 B 站视频、258 条公开评论样本。未全量抓取评论。",
   "records": [
@@ -3517,6 +3517,98 @@
           "checked_on": "2026-12-20"
         }
       ]
+    },
+    {
+      "id": "community-dec25-qwen-official-reply-ko",
+      "character_id": "qwen",
+      "label": "千问APP官号在 144 万播《千问帮我》下留「好呀好呀」并官方转发",
+      "dimension": "官号破圈互动",
+      "summary": "小伙伴Ko 144 万播千问主题曲热评 #319046115553（5,091 赞）获官方账号千问APP留言「好呀好呀[星星眼]」并被转发，成为千问大小姐破圈转正前的重要官方互动节点。",
+      "support_scope": "BV1uyxc6pEVB 公开热评 #319046115553",
+      "claim_type": "public_comment_sample_not_official_fact",
+      "checked_on": "2026-12-25",
+      "evidence": [
+        {
+          "source_id": "src-2458fad3c3",
+          "url": "https://www.bilibili.com/video/BV1uyxc6pEVB/#reply319046115553",
+          "platform": "Bilibili",
+          "kind": "public_comment",
+          "video_id": "BV1uyxc6pEVB",
+          "locator": "#reply319046115553",
+          "author": "千问APP",
+          "published_at": "2026-11-03T11:37:16+08:00",
+          "checked_on": "2026-12-25"
+        }
+      ]
+    },
+    {
+      "id": "community-dec25-month-start-astra-end-pdd",
+      "character_id": "deepseek",
+      "label": "“月初和 Astra 说早上好，月末拼多多代码也不错”阶梯消费梗",
+      "dimension": "消费与性价比反差",
+      "summary": "223 万播职场 POV 热评 #318245195808（4,581 赞）浓缩社区对旗舰付费模型与高性价比开源模型「月初/月末切换」的经典调侃。",
+      "support_scope": "BV1R2ei6jEta 公开热评 #318245195808",
+      "claim_type": "public_comment_sample_not_official_fact",
+      "checked_on": "2026-12-25",
+      "evidence": [
+        {
+          "source_id": "src-d8af1f3958",
+          "url": "https://www.bilibili.com/video/BV1R2ei6jEta/#reply318245195808",
+          "platform": "Bilibili",
+          "kind": "public_comment",
+          "video_id": "BV1R2ei6jEta",
+          "locator": "#reply318245195808",
+          "author": "Nosorand",
+          "published_at": "2026-09-22T18:18:45+08:00",
+          "checked_on": "2026-12-25"
+        }
+      ]
+    },
+    {
+      "id": "community-dec25-deepseek-peak-valley-meme",
+      "character_id": "deepseek",
+      "label": "“避开梁文峰时期、专挑梁文谷时期养鱼”峰谷计费谐音梗",
+      "dimension": "峰谷计费玩梗",
+      "summary": "195 万播 DSH 教程热评 #319275961153（1,159 赞）将 DeepSeek 夜间/周末半价优惠戏称为「梁文谷时期」，与高峰期「梁文峰时期」形成谐音梗。",
+      "support_scope": "BV1L7xm64EHP 公开热评 #319275961153",
+      "claim_type": "public_comment_sample_not_official_fact",
+      "checked_on": "2026-12-25",
+      "evidence": [
+        {
+          "source_id": "src-c18fc398ef",
+          "url": "https://www.bilibili.com/video/BV1L7xm64EHP/#reply319275961153",
+          "platform": "Bilibili",
+          "kind": "public_comment",
+          "video_id": "BV1L7xm64EHP",
+          "locator": "#reply319275961153",
+          "author": "零下5度的巧乐兹",
+          "published_at": "2026-11-05T18:36:47+08:00",
+          "checked_on": "2026-12-25"
+        }
+      ]
+    },
+    {
+      "id": "community-dec25-christmas-letter-outsource",
+      "character_id": "deepseek",
+      "label": "“给小鱼的圣诞信都要外包，哈基人你这家伙”圣诞反差梗",
+      "dimension": "节日互动玩梗",
+      "summary": "12-25 圣诞番外《大肥鱼小课堂》热评 #324165670897 调侃人类把给大肥鱼写圣诞信的任务反过来外包，呼应“哈基人”反梗。",
+      "support_scope": "BV1roS4zXEyr 公开热评 #324165670897",
+      "claim_type": "public_comment_sample_not_official_fact",
+      "checked_on": "2026-12-25",
+      "evidence": [
+        {
+          "source_id": "src-80ac858f32",
+          "url": "https://www.bilibili.com/video/BV1roS4zXEyr/#reply324165670897",
+          "platform": "Bilibili",
+          "kind": "public_comment",
+          "video_id": "BV1roS4zXEyr",
+          "locator": "#reply324165670897",
+          "author": "红尘AkaChir1",
+          "published_at": "2026-12-25T11:03:45+08:00",
+          "checked_on": "2026-12-25"
+        }
+      ]
     }
   ],
   "pending_leads": [
@@ -3543,8 +3635,8 @@
     }
   ],
   "comment_sampling": {
-    "video_count": 84,
-    "returned_comments": 303,
+    "video_count": 96,
+    "returned_comments": 339,
     "selected_comment_ids": [
       299390725249,
       315233947105,
@@ -3594,12 +3686,16 @@
       323675029392,
       317833010385,
       322234057345,
-      321579032288
+      321579032288,
+      319046115553,
+      318245195808,
+      319275961153,
+      324165670897
     ]
   },
   "coverage": {
     "character_count": 18,
-    "records": 110,
+    "records": 114,
     "pending_leads": 1
   }
 }

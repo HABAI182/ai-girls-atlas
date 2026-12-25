@@ -4,6 +4,7 @@
 
 | 日期 | 报告 | 核心增量摘要 |
 | --- | --- | --- |
+| **2026-12-25** | [25 · 2026 圣诞续更](25-christmas-2026-releases-fuzhu-expansion-and-works-2026-12-25.md) | **FLUX 娘突破**（`@甶丶` 13 张 CC BY-NC-SA 4.0 原设包 + 2 款圣诞皮肤，`wanted` 降至仅剩 **Runway** 1 项）；新增 Qoder/南北阁/Hermes/ACE Music 4 个角色；收录 Claude 5.6、GPT-6.2 Cyber、GPT-Ada、GLM-5.4 开源、Gemini Helium、Lyria 4 等 6 条官方动态；同步 8 个开源上游仓库、12 条 B 站抽帧作品与 4 条 Pixiv 圣诞新作 |
 | **2026-12-20** | [Issue #1 · ReiYuki 独立原创 Gemini 版 & 结构升级](../characters/gemini/README.md) | 合并原作者 ReiYuki（`@YukiTojo`）CC BY-NC-SA 4.0 投稿与 3 张原图（含三视图与星空裙设定）；升级 `generate_catalog.py` 自动生成分组角色索引与 [44 个开源项目总表](projects.md)；新增原创作者投稿模板并重构 `README.md` / `data/README.md` / `encyclopedia/README.md` |
 | **2026-12-20** | [24 · 深度扩充与仓库整理](24-deep-collection-kling-and-classics-2026-12-20.md) | **可灵 / Kling 娘突破**（`@甶丶` 13 张 CC BY-NC-SA 4.0 原设包，`wanted` 降至仅剩 Runway 与 FLUX）；新增 WorkBuddy、Mercury、Amazon Ergo、HappyWan、MiniCPM 5 个角色；新增 15 条高播经典 MV/Live2D/桌宠抽帧核对与 6 个开源项目；重构导航与资源总汇 |
 | **2026-12-20** | [23 · 12 月中旬续更](23-mid-dec-2026-qwen-app-ip-releases-and-works-2026-12-20.md) | 记录「千问大小姐」正式入驻千问 App 主题皮肤与全屏召唤动画里程碑；补录 GPT-6.3 Astra、DeepSeek-V4.1-Flash-1214 等 10 条官方动态、15 条抽帧新作与韩国 CC0 设定板 `nonunsaram/ai-chan-sheets-kr`；同步 `@甶丶` 2026 圣诞限定皮肤 |

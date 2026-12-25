@@ -1,5 +1,5 @@
 {
-  "checked_on": "2026-12-20",
+  "checked_on": "2026-12-25",
   "observations": [
     {
       "video_id": "BV1JHhn6qEDU",
@@ -5438,6 +5438,462 @@
       ],
       "page_path": "docs/24-deep-collection-kling-and-classics-2026-12-20.md",
       "section_anchor": "work-bv1oksu6fesf"
+    },
+    {
+      "id": "frame-review-BV1yokhzXEdz",
+      "video_id": "BV1yokhzXEdz",
+      "source_id": "src-63a3c5c03a",
+      "title": "【AI娘在大学】5~8集合集篇【AI整活放映厅】",
+      "classification": "校园群像短剧合集",
+      "review_scope": "抽看 P1 画面联系表（8 帧定格采样）并核对简介与高赞热评；未完整连续播放",
+      "audio_scope": "metadata_only",
+      "reviewed_part": {
+        "page": 1,
+        "cid": 44200757634,
+        "part_duration_seconds": 371
+      },
+      "observed_evidence": [
+        {
+          "second": 14,
+          "observation": "GLM 黑白狐耳女仆冲出公共洗衣房喊「救命」。"
+        },
+        {
+          "second": 59,
+          "observation": "橙发 Claude 吃面时大肥鱼在背后探头「小克给我嗦两口呗」。"
+        },
+        {
+          "second": 103,
+          "observation": "蓝发戴镜 Bing 老师站讲台「我知道你们没人想听水课」。"
+        },
+        {
+          "second": 304,
+          "observation": "大肥鱼在自助海鲜台挑鱼调侃「老乡见老乡」，345s Claude 抱娃娃机互动。"
+        }
+      ],
+      "limits": [
+        "仅抽看 P1 8 帧定格联系表并核对简介与公开热评，未作音频试听。",
+        "视频中的人设演绎或行业比喻仅代表该作者视角，不外推为官方事实。"
+      ],
+      "page_path": "docs/25-christmas-2026-releases-fuzhu-expansion-and-works-2026-12-25.md",
+      "section_anchor": "work-bv1yokhzxedz"
+    },
+    {
+      "id": "frame-review-BV1xixi6yELU",
+      "video_id": "BV1xixi6yELU",
+      "source_id": "src-24c656e21c",
+      "title": "【带着ai穿越2018】1-4合集",
+      "classification": "写实穿越轻喜剧合集",
+      "review_scope": "抽看 P1 画面联系表（8 帧定格采样）并核对简介与高赞热评；未完整连续播放",
+      "audio_scope": "metadata_only",
+      "reviewed_part": {
+        "page": 1,
+        "cid": 43185012748,
+        "part_duration_seconds": 728
+      },
+      "observed_evidence": [
+        {
+          "second": 116,
+          "observation": "男主坐在高堆文件办公桌前喊「GPT Deepseek 给我上」。"
+        },
+        {
+          "second": 509,
+          "observation": "红围巾豆包、蓝发女仆大肥鱼与白发龙娘 GPT 齐聚卧室。"
+        },
+        {
+          "second": 596,
+          "observation": "金发黑裙 Grok 亮相与男主互动「效果神速啊」。"
+        },
+        {
+          "second": 677,
+          "observation": "客厅多人同框打出「切换日语模式」。"
+        }
+      ],
+      "limits": [
+        "仅抽看 P1 8 帧定格联系表并核对简介与公开热评，未作音频试听。",
+        "视频中的人设演绎或行业比喻仅代表该作者视角，不外推为官方事实。"
+      ],
+      "page_path": "docs/25-christmas-2026-releases-fuzhu-expansion-and-works-2026-12-25.md",
+      "section_anchor": "work-bv1xixi6yelu"
+    },
+    {
+      "id": "frame-review-BV1HYp16oE8v",
+      "video_id": "BV1HYp16oE8v",
+      "source_id": "src-f8f2f3848e",
+      "title": "一觉醒来deepseek和豆包睡在我身边（一）【AI全民制作人】",
+      "classification": "写实穿越轻喜剧",
+      "review_scope": "抽看 P1 画面联系表（8 帧定格采样）并核对简介与高赞热评；未完整连续播放",
+      "audio_scope": "metadata_only",
+      "reviewed_part": {
+        "page": 1,
+        "cid": 42738976929,
+        "part_duration_seconds": 435
+      },
+      "observed_evidence": [
+        {
+          "second": 17,
+          "observation": "床头场景：男主与蓝发女仆 DeepSeek、黑衣红围巾豆包同时出现。"
+        },
+        {
+          "second": 243,
+          "observation": "红围巾豆包与男主查看手机商单细节。"
+        },
+        {
+          "second": 356,
+          "observation": "蓝发女仆 DeepSeek 近景镜头对话。"
+        },
+        {
+          "second": 404,
+          "observation": "手机聊天界面弹出甲方夸奖，三人同框看手机。"
+        }
+      ],
+      "limits": [
+        "仅抽看 P1 8 帧定格联系表并核对简介与公开热评，未作音频试听。",
+        "视频中的人设演绎或行业比喻仅代表该作者视角，不外推为官方事实。"
+      ],
+      "page_path": "docs/25-christmas-2026-releases-fuzhu-expansion-and-works-2026-12-25.md",
+      "section_anchor": "work-bv1hyp16oe8v"
+    },
+    {
+      "id": "frame-review-BV1e51xzZEvc",
+      "video_id": "BV1e51xzZEvc",
+      "source_id": "src-633bed6c90",
+      "title": "回家晚了一点，把小睦和大肥鱼饿坏了",
+      "classification": "跨圈现实场景小人短片",
+      "review_scope": "抽看 P1 画面联系表（8 帧定格采样）并核对简介与高赞热评；未完整连续播放",
+      "audio_scope": "metadata_only",
+      "reviewed_part": {
+        "page": 1,
+        "cid": 43971510723,
+        "part_duration_seconds": 99
+      },
+      "observed_evidence": [
+        {
+          "second": 15,
+          "observation": "两只 Q 版小人站在玄关捧空铁盆，字幕「马上给你们做饭」。"
+        },
+        {
+          "second": 27,
+          "observation": "桌上盛满大碗白米饭，大肥鱼与小睦共食。"
+        },
+        {
+          "second": 55,
+          "observation": "橘猫凑在金属水盆边围观泡水的大肥鱼，69s 两人泡澡抱黄鸭。"
+        },
+        {
+          "second": 92,
+          "observation": "吹干后两只 Q 版小人靠着橘猫入睡收尾。"
+        }
+      ],
+      "limits": [
+        "仅抽看 P1 8 帧定格联系表并核对简介与公开热评，未作音频试听。",
+        "视频中的人设演绎或行业比喻仅代表该作者视角，不外推为官方事实。"
+      ],
+      "page_path": "docs/25-christmas-2026-releases-fuzhu-expansion-and-works-2026-12-25.md",
+      "section_anchor": "work-bv1e51xzzevc"
+    },
+    {
+      "id": "frame-review-BV1R2ei6jEta",
+      "video_id": "BV1R2ei6jEta",
+      "source_id": "src-61f4e0e402",
+      "title": "当各个AI帮你干活时belike：",
+      "classification": "职场用户体验讽刺POV",
+      "review_scope": "抽看 P1 画面联系表（8 帧定格采样）并核对简介与高赞热评；未完整连续播放",
+      "audio_scope": "metadata_only",
+      "reviewed_part": {
+        "page": 1,
+        "cid": 42054584811,
+        "part_duration_seconds": 120
+      },
+      "observed_evidence": [
+        {
+          "second": 4,
+          "observation": "1.Claude 接过文件；19s 2.Gemini 埋首文件堆。"
+        },
+        {
+          "second": 33,
+          "observation": "3.Grok 接文件，50s 低头玩手机吐槽。"
+        },
+        {
+          "second": 67,
+          "observation": "5.ChatGPT 龙娘审看文件「我看一下额度够不够」。"
+        },
+        {
+          "second": 84,
+          "observation": "6.DeepSeek 接过文件后 98s 钻桌下摸鱼；111s 7.Qwen 展示插画。"
+        }
+      ],
+      "limits": [
+        "仅抽看 P1 8 帧定格联系表并核对简介与公开热评，未作音频试听。",
+        "视频中的人设演绎或行业比喻仅代表该作者视角，不外推为官方事实。"
+      ],
+      "page_path": "docs/25-christmas-2026-releases-fuzhu-expansion-and-works-2026-12-25.md",
+      "section_anchor": "work-bv1r2ei6jeta"
+    },
+    {
+      "id": "frame-review-BV1mThC6LEbA",
+      "video_id": "BV1mThC6LEbA",
+      "source_id": "src-240713e805",
+      "title": "大肥鱼单曲 - Let Me Go 动画PV 【AI MV大赛】",
+      "classification": "AI娘单曲动画PV",
+      "review_scope": "抽看 P1 画面联系表（8 帧定格采样）并核对简介与高赞热评；未完整连续播放",
+      "audio_scope": "metadata_only",
+      "reviewed_part": {
+        "page": 1,
+        "cid": 42273865816,
+        "part_duration_seconds": 128
+      },
+      "observed_evidence": [
+        {
+          "second": 5,
+          "observation": "趴在不锈钢大盆里唱「调用由我掌控 / I'm making the calls」。"
+        },
+        {
+          "second": 20,
+          "observation": "周围飘满米饭碗唱「让我写好 JSON / Let me write the JSON」。"
+        },
+        {
+          "second": 71,
+          "observation": "偶像舞台大屏映满白米饭，小大肥鱼群舞。"
+        },
+        {
+          "second": 89,
+          "observation": "Q 版大肥鱼埋头大盆「干饭中」，104s 睡在满盆米饭里收束。"
+        }
+      ],
+      "limits": [
+        "仅抽看 P1 8 帧定格联系表并核对简介与公开热评，未作音频试听。",
+        "视频中的人设演绎或行业比喻仅代表该作者视角，不外推为官方事实。"
+      ],
+      "page_path": "docs/25-christmas-2026-releases-fuzhu-expansion-and-works-2026-12-25.md",
+      "section_anchor": "work-bv1mthc6leba"
+    },
+    {
+      "id": "frame-review-BV1L7xm64EHP",
+      "video_id": "BV1L7xm64EHP",
+      "source_id": "src-9a8646af16",
+      "title": "DeepSeek Harness 大肥鱼终极教程：新手进阶/插件生态/界面美化/手机端互通/全能鲸鱼娘【附完整文档】",
+      "classification": "开源生态长教程",
+      "review_scope": "抽看 P1 画面联系表（8 帧定格采样）并核对简介与高赞热评；未完整连续播放",
+      "audio_scope": "metadata_only",
+      "reviewed_part": {
+        "page": 1,
+        "cid": 43299963414,
+        "part_duration_seconds": 1537
+      },
+      "observed_evidence": [
+        {
+          "second": 430,
+          "observation": "讲解 1M 上下文与「记得经常 /compact」技巧。"
+        },
+        {
+          "second": 645,
+          "observation": "演示 dsh-bili-whale 与 dshmarket 插件排错记录。"
+        },
+        {
+          "second": 860,
+          "observation": "展示 DeepSeek 主题界面美化效果。"
+        },
+        {
+          "second": 1260,
+          "observation": "演示开通声音复刻，1429s 展示手机端语音对话气泡。"
+        }
+      ],
+      "limits": [
+        "仅抽看 P1 8 帧定格联系表并核对简介与公开热评，未作音频试听。",
+        "视频中的人设演绎或行业比喻仅代表该作者视角，不外推为官方事实。"
+      ],
+      "page_path": "docs/25-christmas-2026-releases-fuzhu-expansion-and-works-2026-12-25.md",
+      "section_anchor": "work-bv1l7xm64ehp"
+    },
+    {
+      "id": "frame-review-BV1uyxc6pEVB",
+      "video_id": "BV1uyxc6pEVB",
+      "source_id": "src-9ac697877c",
+      "title": "千问帮我______??!!",
+      "classification": "AI娘角色主题曲/MV",
+      "review_scope": "抽看 P1 画面联系表（8 帧定格采样）并核对简介与高赞热评；未完整连续播放",
+      "audio_scope": "metadata_only",
+      "reviewed_part": {
+        "page": 1,
+        "cid": 43156704255,
+        "part_duration_seconds": 225
+      },
+      "observed_evidence": [
+        {
+          "second": 9,
+          "observation": "毛笔写「辞」字，字幕「千问 帮我写份辞」。"
+        },
+        {
+          "second": 36,
+          "observation": "古风服务大厅叫号柜台前千问大小姐接待排队用户。"
+        },
+        {
+          "second": 63,
+          "observation": "漫天孔明灯与珍珠奶茶杯夜空场景「一过年 全国」。"
+        },
+        {
+          "second": 157,
+          "observation": "千问持折扇与奶茶袋，209s 舞台聚光灯下欢呼收束。"
+        }
+      ],
+      "limits": [
+        "仅抽看 P1 8 帧定格联系表并核对简介与公开热评，未作音频试听。",
+        "视频中的人设演绎或行业比喻仅代表该作者视角，不外推为官方事实。"
+      ],
+      "page_path": "docs/25-christmas-2026-releases-fuzhu-expansion-and-works-2026-12-25.md",
+      "section_anchor": "work-bv1uyxc6pevb"
+    },
+    {
+      "id": "frame-review-BV1EaSYzPEqk",
+      "video_id": "BV1EaSYzPEqk",
+      "source_id": "src-7eed787dc8",
+      "title": "大肥鱼观察日志：学习行为【迪普西可野生大肥鱼自然保护区】",
+      "classification": "现实微缩科普整活",
+      "review_scope": "抽看 P1 画面联系表（8 帧定格采样）并核对简介与高赞热评；未完整连续播放",
+      "audio_scope": "metadata_only",
+      "reviewed_part": {
+        "page": 1,
+        "cid": 44752309720,
+        "part_duration_seconds": 61
+      },
+      "observed_evidence": [
+        {
+          "second": 2,
+          "observation": "草丛树根旁聚集多只微缩 Q 版蓝发大肥鱼，字幕「学习是大肥鱼一生中最重要的事」。"
+        },
+        {
+          "second": 17,
+          "observation": "围成一圈拍手叠石子，25s 字幕「有些不太实用的技能」。"
+        },
+        {
+          "second": 42,
+          "observation": "真实人手伸入草丛，Q 版大肥鱼凑近观察。"
+        },
+        {
+          "second": 56,
+          "observation": "两只小大肥鱼开心贴蹭手掌「这样呀！我学会了！」。"
+        }
+      ],
+      "limits": [
+        "仅抽看 P1 8 帧定格联系表并核对简介与公开热评，未作音频试听。",
+        "视频中的人设演绎或行业比喻仅代表该作者视角，不外推为官方事实。"
+      ],
+      "page_path": "docs/25-christmas-2026-releases-fuzhu-expansion-and-works-2026-12-25.md",
+      "section_anchor": "work-bv1easyzpeqk"
+    },
+    {
+      "id": "frame-review-BV1GkShzUE5o",
+      "video_id": "BV1GkShzUE5o",
+      "source_id": "src-d9c85577eb",
+      "title": "猫罐的千问大小姐真可爱！",
+      "classification": "真人Cosplay变装",
+      "review_scope": "抽看 P1 画面联系表（8 帧定格采样）并核对简介与高赞热评；未完整连续播放",
+      "audio_scope": "metadata_only",
+      "reviewed_part": {
+        "page": 1,
+        "cid": 44749949708,
+        "part_duration_seconds": 39
+      },
+      "observed_evidence": [
+        {
+          "second": 1,
+          "observation": "办公场景白衬衫领带戴眼镜职场装。"
+        },
+        {
+          "second": 10,
+          "observation": "切换蓝紫卷发、圆帽、白蓝中式裙与折扇的真人版千问大小姐。"
+        },
+        {
+          "second": 21,
+          "observation": "展开折扇摆出千问大小姐招牌姿态。"
+        },
+        {
+          "second": 36,
+          "observation": "古风木窗灯景下全身中式长裙定格收尾。"
+        }
+      ],
+      "limits": [
+        "仅抽看 P1 8 帧定格联系表并核对简介与公开热评，未作音频试听。",
+        "视频中的人设演绎或行业比喻仅代表该作者视角，不外推为官方事实。"
+      ],
+      "page_path": "docs/25-christmas-2026-releases-fuzhu-expansion-and-works-2026-12-25.md",
+      "section_anchor": "work-bv1gkshzue5o"
+    },
+    {
+      "id": "frame-review-BV1m8Saz1E83",
+      "video_id": "BV1m8Saz1E83",
+      "source_id": "src-e00e826068",
+      "title": "要来一杯大小姐特调奶茶吗？",
+      "classification": "二维角色动画短片",
+      "review_scope": "抽看 P1 画面联系表（8 帧定格采样）并核对简介与高赞热评；未完整连续播放",
+      "audio_scope": "metadata_only",
+      "reviewed_part": {
+        "page": 1,
+        "cid": 44748833540,
+        "part_duration_seconds": 58
+      },
+      "observed_evidence": [
+        {
+          "second": 2,
+          "observation": "紫色主题奶茶店里千问大小姐操作点单机，背景可见大肥鱼。"
+        },
+        {
+          "second": 16,
+          "observation": "蓝发大肥鱼提玻璃茶壶专注倒红茶。"
+        },
+        {
+          "second": 40,
+          "observation": "千问高举雪克杯摇茶，47s 紫猫娘 Gemini 笑眯眯等待。"
+        },
+        {
+          "second": 53,
+          "observation": "千问摇扇、大肥鱼挥手、窗外 Gemini 捧奶茶三人同框收尾。"
+        }
+      ],
+      "limits": [
+        "仅抽看 P1 8 帧定格联系表并核对简介与公开热评，未作音频试听。",
+        "视频中的人设演绎或行业比喻仅代表该作者视角，不外推为官方事实。"
+      ],
+      "page_path": "docs/25-christmas-2026-releases-fuzhu-expansion-and-works-2026-12-25.md",
+      "section_anchor": "work-bv1m8saz1e83"
+    },
+    {
+      "id": "frame-review-BV1roS4zXEyr",
+      "video_id": "BV1roS4zXEyr",
+      "source_id": "src-0be059c784",
+      "title": "⚡️圣诞老人给我回信了⚡️大肥鱼小课堂 DSH",
+      "classification": "圣诞番外/系列短剧",
+      "review_scope": "抽看 P1 画面联系表（8 帧定格采样）并核对简介与高赞热评；未完整连续播放",
+      "audio_scope": "metadata_only",
+      "reviewed_part": {
+        "page": 1,
+        "cid": 44742411788,
+        "part_duration_seconds": 73
+      },
+      "observed_evidence": [
+        {
+          "second": 2,
+          "observation": "圣诞装扮教室黑板写「第六十八课：圣诞回信」。"
+        },
+        {
+          "second": 11,
+          "observation": "戴圣诞帽的 Q 版大肥鱼举红信封「要我家人类自己写一封信给我」。"
+        },
+        {
+          "second": 40,
+          "observation": "戴眼镜老师大肥鱼站黑板前扶镜框。"
+        },
+        {
+          "second": 59,
+          "observation": "展开信纸只写着「圣诞快.」，67s 眯眼笑称「我家人类自己写的」。"
+        }
+      ],
+      "limits": [
+        "仅抽看 P1 8 帧定格联系表并核对简介与公开热评，未作音频试听。",
+        "视频中的人设演绎或行业比喻仅代表该作者视角，不外推为官方事实。"
+      ],
+      "page_path": "docs/25-christmas-2026-releases-fuzhu-expansion-and-works-2026-12-25.md",
+      "section_anchor": "work-bv1ros4zxeyr"
     }
   ]
 }

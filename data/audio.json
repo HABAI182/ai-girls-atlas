@@ -1290,6 +1290,50 @@
       "rights_as_recorded": "未声明开放再分发许可，仅登记原投稿链接。",
       "checked_on": "2026-12-20",
       "performance_case_path": "docs/24-deep-collection-kling-and-classics-2026-12-20.md"
+    },
+    {
+      "id": "audio-BV1mThC6LEbA",
+      "title": "大肥鱼单曲 - Let Me Go 动画PV 【AI MV大赛】",
+      "kind": "AI 娘现象级单曲动画 PV（大肥鱼《Let Me Go》）",
+      "character_ids": [
+        "deepseek"
+      ],
+      "video_id": "BV1mThC6LEbA",
+      "source_id": "src-240713e805",
+      "source_url": "https://www.bilibili.com/video/BV1mThC6LEbA/",
+      "publisher": "小猪P_",
+      "duration_seconds": 128,
+      "source_chain_ids": [],
+      "content_summary": "219 万播现象级大肥鱼单曲《Let Me Go》动画 PV（依上善无形 CC BY-NC-SA 4.0 与 ZipZipPipe 女仆设定）。 本轮仅核对联系表与元数据，未作音频试听。",
+      "access_mode": "original_publication",
+      "local_copy": false,
+      "voice_model_download": null,
+      "review_scope": "metadata_and_sampled_frames_only",
+      "rights_as_recorded": "未声明开放再分发许可，仅登记原投稿链接。",
+      "checked_on": "2026-12-25",
+      "performance_case_path": "docs/25-christmas-2026-releases-fuzhu-expansion-and-works-2026-12-25.md"
+    },
+    {
+      "id": "audio-BV1uyxc6pEVB",
+      "title": "千问帮我______??!!",
+      "kind": "AI 娘破圈单曲 MV（千问大小姐《千问帮我______??!!》）",
+      "character_ids": [
+        "qwen"
+      ],
+      "video_id": "BV1uyxc6pEVB",
+      "source_id": "src-9ac697877c",
+      "source_url": "https://www.bilibili.com/video/BV1uyxc6pEVB/",
+      "publisher": "小伙伴Ko",
+      "duration_seconds": 225,
+      "source_chain_ids": [],
+      "content_summary": "144 万播千问大小姐破圈单曲（获千问APP官方账号热评「好呀好呀」5,091 赞），强化撒奶茶与古风管事印象。 本轮仅核对联系表与元数据，未作音频试听。",
+      "access_mode": "original_publication",
+      "local_copy": false,
+      "voice_model_download": null,
+      "review_scope": "metadata_and_sampled_frames_only",
+      "rights_as_recorded": "未声明开放再分发许可，仅登记原投稿链接。",
+      "checked_on": "2026-12-25",
+      "performance_case_path": "docs/25-christmas-2026-releases-fuzhu-expansion-and-works-2026-12-25.md"
     }
   ]
 }

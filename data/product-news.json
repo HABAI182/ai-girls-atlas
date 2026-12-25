@@ -1457,6 +1457,114 @@
       "editorial_atlas_use": "补充 GLM 端侧 Agent 生态节点。",
       "page_path": "docs/23-mid-dec-2026-qwen-app-ip-releases-and-works-2026-12-20.md",
       "section_anchor": "product-news"
+    },
+    {
+      "id": "zai-glm-5-4-open-weights",
+      "date": "2026-12-23",
+      "date_kind": "source_event",
+      "status_as_recorded": "开源权重发布",
+      "checked_on": "2026-12-25",
+      "title": "智谱 Z.ai 正式开源 GLM-5.4（754B Loop Transformer MoE）权重",
+      "character_ids": [
+        "glm"
+      ],
+      "source_ids": [
+        "src-0f77f061df"
+      ],
+      "summary": "智谱开源 GLM-5.4 的 FP8 与 BF16 权重，采用 754B Loop Transformer 架构、1M 原生上下文，强调泛代码工程、3D 与 CAD 能力。",
+      "editorial_atlas_use": "同步 GLM 开源旗舰架构演进，并与 @甶丶 衍生区 GLM-5.4 立绘节点对照。",
+      "page_path": "docs/25-christmas-2026-releases-fuzhu-expansion-and-works-2026-12-25.md",
+      "section_anchor": "product-news"
+    },
+    {
+      "id": "anthropic-claude-5-6",
+      "date": "2026-12-21",
+      "date_kind": "source_event",
+      "status_as_recorded": "正式发布",
+      "checked_on": "2026-12-25",
+      "title": "Anthropic 发布 Claude Opus 5.6 与 Sonnet 5.6（含 Claude 3D Builds）",
+      "character_ids": [
+        "claude"
+      ],
+      "source_ids": [
+        "src-5685e97eef"
+      ],
+      "summary": "同步推出 Opus 5.6 与 Sonnet 5.6，大幅强化视觉、空间理解与可导出 3D 模型能力（Claude 3D Builds），维持 5.5 定价，Sonnet 5.6 成为免费档默认模型。",
+      "editorial_atlas_use": "记录 Claude 5.6 双主力发布节点，作为 12 月末社区衍生立绘（如 @甶丶 Claude 五档升级）的产品语境。",
+      "page_path": "docs/25-christmas-2026-releases-fuzhu-expansion-and-works-2026-12-25.md",
+      "section_anchor": "product-news"
+    },
+    {
+      "id": "openai-gpt-6-2-cyber-daybreak",
+      "date": "2026-12-21",
+      "date_kind": "source_event",
+      "status_as_recorded": "受限/分级发布",
+      "checked_on": "2026-12-25",
+      "title": "OpenAI 发布 GPT-6.2 Cyber 并扩展 Daybreak Red/Blue 安全计划",
+      "character_ids": [
+        "gpt"
+      ],
+      "source_ids": [
+        "src-3c9afade59"
+      ],
+      "summary": "面向授权安全研究者推出网络安全专精模型 GPT-6.2 Cyber，并将 Daybreak 拆分为 Red 与 Blue 两级可信访问体系。",
+      "editorial_atlas_use": "补充 OpenAI 12 月末安全专精分支记录，区分通用 Astra 与专精 Cyber 线。",
+      "page_path": "docs/25-christmas-2026-releases-fuzhu-expansion-and-works-2026-12-25.md",
+      "section_anchor": "product-news"
+    },
+    {
+      "id": "openai-gpt-ada-voyager",
+      "date": "2026-12-21",
+      "date_kind": "source_event",
+      "status_as_recorded": "企业受邀预览",
+      "checked_on": "2026-12-25",
+      "title": "OpenAI 发布前沿工程科研推理模型 GPT-Ada 与 OpenAI Voyager 预览",
+      "character_ids": [
+        "gpt"
+      ],
+      "source_ids": [
+        "src-ff2257043a"
+      ],
+      "summary": "以 Ada Lovelace 命名的受邀预览模型 GPT-Ada 面向芯片设计、游戏引擎、物理与交互式 3D 世界等复杂工程科研任务。",
+      "editorial_atlas_use": "记录 GPT-Ada 产品原型，呼应社区 12-22 迅速推出的 GPT-Ada 衍生白龙娘设定。",
+      "page_path": "docs/25-christmas-2026-releases-fuzhu-expansion-and-works-2026-12-25.md",
+      "section_anchor": "product-news"
+    },
+    {
+      "id": "google-gemini-helium-ga",
+      "date": "2026-12-18",
+      "date_kind": "source_event",
+      "status_as_recorded": "正式上线",
+      "checked_on": "2026-12-25",
+      "title": "Google DeepMind 正式发布高效率主力模型 Gemini Helium",
+      "character_ids": [
+        "gemini"
+      ],
+      "source_ids": [
+        "src-d5f66f5099"
+      ],
+      "summary": "匹配顶级智能同时减少超 40% 输出 Token，支持 1M 上下文、可配思考等级与并行子代理执行，登陆 Gemini API、AI Studio 与 Antigravity。",
+      "editorial_atlas_use": "补齐 Gemini 惰性气体命名线（Helium）官方节点，并呼应 Pixiv 12-25 惰性气体变体同人创作。",
+      "page_path": "docs/25-christmas-2026-releases-fuzhu-expansion-and-works-2026-12-25.md",
+      "section_anchor": "product-news"
+    },
+    {
+      "id": "google-lyria-4-music",
+      "date": "2026-12-15",
+      "date_kind": "source_event",
+      "status_as_recorded": "正式发布",
+      "checked_on": "2026-12-25",
+      "title": "Google DeepMind 发布音乐共创模型 Lyria 4",
+      "character_ids": [
+        "gemini"
+      ],
+      "source_ids": [
+        "src-6aa7454073"
+      ],
+      "summary": "定位「音乐界的 Nano Banana」，先生成分节编曲计划再输出 48kHz 立体声（45s–5min），支持多轮局部编修与人声/旋律参考。",
+      "editorial_atlas_use": "补充 Google 多模态音乐生成产品线，便于区分 Suno / ACE Music / Lyria 生态。",
+      "page_path": "docs/25-christmas-2026-releases-fuzhu-expansion-and-works-2026-12-25.md",
+      "section_anchor": "product-news"
     }
   ],
   "community_work_ids": [

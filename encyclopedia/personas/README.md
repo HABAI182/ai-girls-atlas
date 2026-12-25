@@ -5,7 +5,7 @@
 原始社区来源与本库原创工作草案分开保存：**看社区流传人设**请直接进入 [community-impressions.md](community-impressions.md)；下方表格为可改编的工作人设草案与作者设定摘要。
 
 <!-- generated:persona-stats:start -->
-当前共 **59 份人设资料**：39 份本库原创工作草案、20 份来源资料摘要；**117 句同题原创对白**。33 个条目有作者文字分支，30 个条目接入产品资料语境。来源摘要不强制增写原创台词；这些证据不等于全社区公认性格。
+当前共 **63 份人设资料**：39 份本库原创工作草案、24 份来源资料摘要；**117 句同题原创对白**。38 个条目有作者文字分支，30 个条目接入产品资料语境。来源摘要不强制增写原创台词；这些证据不等于全社区公认性格。
 <!-- generated:persona-stats:end -->
 
 [社区印象与流传人设](community-impressions.md) · [三种同题对白横向比较](dialogue-comparison.md) · [作者与产品依据表](sources.md) · [形象版本指南](../../docs/10-variant-guide.md)
@@ -62,7 +62,7 @@
 | [Runway](runway.md) | 愿意用试验找叙事办法的影像艺术家 | 待补 | 未据此立论 | 未用于推导性格 |
 | [Sora（历史产品）](sora.md) | 会把日常看成一个镜头的旧影像档案员 | 待补 | 未据此立论 | 未用于推导性格 |
 | [Stable Diffusion](stable-diffusion.md) | 喜欢调配画面配方的实验画师 | 有，限独立分支 | 未据此立论 | 未用于推导性格 |
-| [FLUX](flux.md) | 重视整体布局的视觉排版师 | 待补 | 未据此立论 | 未用于推导性格 |
+| [FLUX](flux.md) | 重视整体布局的视觉排版师 | 有，@甶丶 设定.md | 有，范围见角色页 | 未用于推导性格 |
 | [Copilot（校园项目，具体产品待区分）](copilot-school.md) | 校园项目中的社团协作员 | 待补 | 未据此立论 | 未用于推导性格 |
 
 ## 新增来源资料摘要
@@ -91,6 +91,10 @@ LongCat 和 Muse 娘已有身份与形象入口，文字性格待补。
 | [Amazon Ergo 娘](amazon-ergo.md) | 甶丶原作设定.md（CC BY-NC-SA 4.0） |
 | [通义万相 / HappyWan 娘](happywan.md) | 甶丶原作设定.md（CC BY-NC-SA 4.0） |
 | [面壁娘（MiniCPM）](minicpm.md) | 甶丶原作设定.md（CC BY-NC-SA 4.0） |
+| [Qoder 娘](qoder.md) | 甶丶原作设定.md（v2 焕新，CC BY-NC-SA 4.0） |
+| [南北阁娘（Nanbeige）](nanbeige.md) | 甶丶原作设定.md（CC BY-NC-SA 4.0） |
+| [Hermes 娘（赫尔墨斯）](hermes.md) | 甶丶原作设定.md（CC BY-NC-SA 4.0） |
+| [ACE Music 娘](acemusic.md) | 甶丶原作设定.md（CC BY-NC-SA 4.0） |
 
 点点与蚂蚁百灵已有独立设定图上的作者文字，可见[设定原帖](../../docs/17-original-design-sheets-and-news-2026-11-19.md#original-designs)。
 

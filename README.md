@@ -5,8 +5,8 @@
 **面向创作者与研究者的 AI 娘形象、人设、视频与开源生态资料库**
 
 [![Catalog Checks](https://github.com/HABAI182/ai-girls-atlas/actions/workflows/catalog.yml/badge.svg)](https://github.com/HABAI182/ai-girls-atlas/actions/workflows/catalog.yml)
-[![Characters](https://img.shields.io/badge/Characters-59-2563eb)](characters/README.md)
-[![Videos](https://img.shields.io/badge/Videos-257-0891b2)](videos/README.md)
+[![Characters](https://img.shields.io/badge/Characters-63-2563eb)](characters/README.md)
+[![Videos](https://img.shields.io/badge/Videos-269-0891b2)](videos/README.md)
 [![Projects](https://img.shields.io/badge/Open--Source_Repos-44-16a34a)](docs/projects.md)
 [![License](https://img.shields.io/badge/Docs_%26_Code-See_LICENSE-64748b)](LICENSE.md)
 
@@ -32,7 +32,7 @@
 
 | 板块 | 你可以在这里找到 | 主入口 |
 | --- | --- | --- |
-| **角色与版本** | 59 个角色按领域分组索引、同产品多作者独立版本对比与识别点 | [角色图鉴](characters/README.md) · [版本指南](docs/10-variant-guide.md) |
+| **角色与版本** | 63 个角色按领域分组索引、同产品多作者独立版本对比与识别点 | [角色图鉴](characters/README.md) · [版本指南](docs/10-variant-guide.md) |
 | **人设与百科** | 带出处的社区印象、工作人设档案、梗百科、角色演出与关系图谱 | [创作百科](encyclopedia/README.md) · [社区印象](encyclopedia/personas/community-impressions.md) |
 | **视频与声音** | 20 类视频风格案例、抽帧观察记录、音频来源与机器音轨分析 | [视频案例库](videos/README.md) · [音轨分析](encyclopedia/audio-performances.md) |
 | **社区与生态** | Pixiv / X / B 站 / 韩国社区发现地图、44 个开源仓库与可下载素材包 | [外部社区地图](docs/resource-hubs.md) · [开源项目全表](docs/projects.md) |
@@ -44,7 +44,7 @@
 
 ```text
 ai-girls-atlas/
-├── characters/         # 59 个角色档案（按领域分组，索引由脚本自动生成）
+├── characters/         # 63 个角色档案（按领域分组，索引由脚本自动生成）
 ├── encyclopedia/       # 社区印象、人设档案、梗百科、演出观察、关系与素材包
 ├── videos/             # 20 个视频品类、抽帧案例与全部视频索引（all-videos.csv）
 ├── docs/               # 外部社区地图、44 个开源项目全表、方法规范与更新日志
@@ -60,12 +60,12 @@ ai-girls-atlas/
 ## 收录规模与更新
 
 <!-- generated:stats:start -->
-**59 个角色及关联条目 · 88 份本地参考文件 · 257 条视频 · 882 个来源入口 · 14 组下载素材**
+**63 个角色及关联条目 · 88 份本地参考文件 · 269 条视频 · 919 个来源入口 · 14 组下载素材**
 
-社区印象：18 个角色、110 条记录；另有 117 句本库原创对白。数量口径见[收录统计](docs/collection-status.md)。
+社区印象：18 个角色、114 条记录；另有 117 句本库原创对白。数量口径见[收录统计](docs/collection-status.md)。
 <!-- generated:stats:end -->
 
-> 最新更新于 **2026-12-20**（收录 Issue #1 ReiYuki 独立原创 Gemini 版、可灵娘 `@甶丶` 13 张原设包突破、15 条高热经典 MV/桌宠与 44 个开源生态仓库）。历次完整记录见 [更新日志](docs/updates.md)，当前缺口见 [待补清单](docs/07-gaps-and-roadmap.md)。
+> 最新更新于 **2026-12-25**（**FLUX 娘突破**升级，全库仅剩 Runway 1 项待补；新增 Qoder/南北阁/Hermes/ACE Music 4 位角色、Claude 5.6/GPT-Ada/GLM-5.4 开源等 6 条官方动态、12 条 B 站抽帧作品与 4 条 Pixiv 圣诞新作）。历次完整记录见 [更新日志](docs/updates.md)，当前缺口见 [待补清单](docs/07-gaps-and-roadmap.md)。
 
 ---
 

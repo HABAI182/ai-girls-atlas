@@ -7056,6 +7056,302 @@
       "checked_on": "2026-12-20",
       "evidence_level": "pinned_repository_text",
       "note": "逐文件明示 CC BY-NC-SA 4.0 许可与第三方权利排除说明。"
+    },
+    {
+      "id": "src-a77a149a93",
+      "url": "https://github.com/fuzhu-ai-chan/ai-chan-designs/tree/7615428236acfcd97d48d8b7c5c3f3ecb3f7198b/%E8%A7%92%E8%89%B2/flux",
+      "title": "fuzhu-ai-chan/ai-chan-designs · 角色/flux（Flux 娘 13 张原设包）",
+      "checked_on": "2026-12-25",
+      "evidence_level": "public_github_character_pack",
+      "note": "固定提交 7615428236，CC BY-NC-SA 4.0（@甶丶 原创同人设计）。仅登记外链，未搬运原图。"
+    },
+    {
+      "id": "src-5ce1de5de3",
+      "url": "https://github.com/fuzhu-ai-chan/ai-chan-designs/blob/7615428236acfcd97d48d8b7c5c3f3ecb3f7198b/%E8%A7%92%E8%89%B2/flux/%E8%A8%AD%E5%AE%9A.md",
+      "title": "fuzhu-ai-chan/ai-chan-designs · Flux 娘设定.md",
+      "checked_on": "2026-12-25",
+      "evidence_level": "creator_written_design_sheet",
+      "note": "作者 @甶丶 撰写的德国黑森林红鹿角娘双线三档设定与光学器材说明（CC BY-NC-SA 4.0）。"
+    },
+    {
+      "id": "src-549c0bed42",
+      "url": "https://github.com/fuzhu-ai-chan/ai-chan-designs/tree/7615428236acfcd97d48d8b7c5c3f3ecb3f7198b/%E8%A7%92%E8%89%B2/nanobanana",
+      "title": "fuzhu-ai-chan/ai-chan-designs · 角色/nanobanana（Nano Banana 娘 13 张原设包）",
+      "checked_on": "2026-12-25",
+      "evidence_level": "public_github_character_pack",
+      "note": "固定提交 7615428236，CC BY-NC-SA 4.0（@甶丶 原创猫娘画师版本）。"
+    },
+    {
+      "id": "src-599ed200df",
+      "url": "https://github.com/fuzhu-ai-chan/ai-chan-designs/blob/7615428236acfcd97d48d8b7c5c3f3ecb3f7198b/%E8%A7%92%E8%89%B2/nanobanana/%E8%A8%AD%E5%AE%9A.md",
+      "title": "fuzhu-ai-chan/ai-chan-designs · Nano Banana 娘设定.md",
+      "checked_on": "2026-12-25",
+      "evidence_level": "creator_written_design_sheet",
+      "note": "作者 @甶丶 撰写的「剥香蕉皮=拆解透明图层」猫娘画师设定文档（CC BY-NC-SA 4.0）。"
+    },
+    {
+      "id": "src-3eb2e1d079",
+      "url": "https://github.com/fuzhu-ai-chan/ai-chan-designs/tree/7615428236acfcd97d48d8b7c5c3f3ecb3f7198b/%E8%A7%92%E8%89%B2/qoder",
+      "title": "fuzhu-ai-chan/ai-chan-designs · 角色/qoder（Qoder 娘 原设包）",
+      "checked_on": "2026-12-25",
+      "evidence_level": "public_github_character_pack",
+      "note": "固定提交 7615428236，CC BY-NC-SA 4.0（@甶丶 原创同人设计）。仅登记外链，未搬运原图。"
+    },
+    {
+      "id": "src-5671b56189",
+      "url": "https://github.com/fuzhu-ai-chan/ai-chan-designs/blob/7615428236acfcd97d48d8b7c5c3f3ecb3f7198b/%E8%A7%92%E8%89%B2/qoder/%E8%A8%AD%E5%AE%9A.md",
+      "title": "fuzhu-ai-chan/ai-chan-designs · Qoder 娘 设定.md",
+      "checked_on": "2026-12-25",
+      "evidence_level": "creator_written_design_sheet",
+      "note": "作者 @甶丶 撰写的角色设定文档（CC BY-NC-SA 4.0）。"
+    },
+    {
+      "id": "src-3890570a78",
+      "url": "https://github.com/fuzhu-ai-chan/ai-chan-designs/tree/7615428236acfcd97d48d8b7c5c3f3ecb3f7198b/%E8%A7%92%E8%89%B2/nanbeige",
+      "title": "fuzhu-ai-chan/ai-chan-designs · 角色/nanbeige（南北阁娘（Nanbeige） 原设包）",
+      "checked_on": "2026-12-25",
+      "evidence_level": "public_github_character_pack",
+      "note": "固定提交 7615428236，CC BY-NC-SA 4.0（@甶丶 原创同人设计）。仅登记外链，未搬运原图。"
+    },
+    {
+      "id": "src-5b147113f4",
+      "url": "https://github.com/fuzhu-ai-chan/ai-chan-designs/blob/7615428236acfcd97d48d8b7c5c3f3ecb3f7198b/%E8%A7%92%E8%89%B2/nanbeige/%E8%A8%AD%E5%AE%9A.md",
+      "title": "fuzhu-ai-chan/ai-chan-designs · 南北阁娘（Nanbeige） 设定.md",
+      "checked_on": "2026-12-25",
+      "evidence_level": "creator_written_design_sheet",
+      "note": "作者 @甶丶 撰写的角色设定文档（CC BY-NC-SA 4.0）。"
+    },
+    {
+      "id": "src-5c6150a438",
+      "url": "https://github.com/fuzhu-ai-chan/ai-chan-designs/tree/7615428236acfcd97d48d8b7c5c3f3ecb3f7198b/%E8%A7%92%E8%89%B2/hermes",
+      "title": "fuzhu-ai-chan/ai-chan-designs · 角色/hermes（Hermes 娘（赫尔墨斯） 原设包）",
+      "checked_on": "2026-12-25",
+      "evidence_level": "public_github_character_pack",
+      "note": "固定提交 7615428236，CC BY-NC-SA 4.0（@甶丶 原创同人设计）。仅登记外链，未搬运原图。"
+    },
+    {
+      "id": "src-d953175716",
+      "url": "https://github.com/fuzhu-ai-chan/ai-chan-designs/blob/7615428236acfcd97d48d8b7c5c3f3ecb3f7198b/%E8%A7%92%E8%89%B2/hermes/%E8%A8%AD%E5%AE%9A.md",
+      "title": "fuzhu-ai-chan/ai-chan-designs · Hermes 娘（赫尔墨斯） 设定.md",
+      "checked_on": "2026-12-25",
+      "evidence_level": "creator_written_design_sheet",
+      "note": "作者 @甶丶 撰写的角色设定文档（CC BY-NC-SA 4.0）。"
+    },
+    {
+      "id": "src-200b227521",
+      "url": "https://github.com/fuzhu-ai-chan/ai-chan-designs/tree/7615428236acfcd97d48d8b7c5c3f3ecb3f7198b/%E8%A7%92%E8%89%B2/acemusic",
+      "title": "fuzhu-ai-chan/ai-chan-designs · 角色/acemusic（ACE Music 娘 原设包）",
+      "checked_on": "2026-12-25",
+      "evidence_level": "public_github_character_pack",
+      "note": "固定提交 7615428236，CC BY-NC-SA 4.0（@甶丶 原创同人设计）。仅登记外链，未搬运原图。"
+    },
+    {
+      "id": "src-3ad8e27755",
+      "url": "https://github.com/fuzhu-ai-chan/ai-chan-designs/blob/7615428236acfcd97d48d8b7c5c3f3ecb3f7198b/%E8%A7%92%E8%89%B2/acemusic/%E8%A8%AD%E5%AE%9A.md",
+      "title": "fuzhu-ai-chan/ai-chan-designs · ACE Music 娘 设定.md",
+      "checked_on": "2026-12-25",
+      "evidence_level": "creator_written_design_sheet",
+      "note": "作者 @甶丶 撰写的角色设定文档（CC BY-NC-SA 4.0）。"
+    },
+    {
+      "id": "src-5685e97eef",
+      "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+      "title": "Anthropic 官方公告：Claude Opus 5.6 and Sonnet 5.6",
+      "checked_on": "2026-12-25",
+      "evidence_level": "official_product_announcement",
+      "note": "2026-12-25 核对官方发布公告（发布日期 2026-12-21）。"
+    },
+    {
+      "id": "src-3c9afade59",
+      "url": "https://openai.com/index/introducing-gpt-6-2-cyber/",
+      "title": "OpenAI 官方公告：Introducing GPT-6.2 Cyber",
+      "checked_on": "2026-12-25",
+      "evidence_level": "official_product_announcement",
+      "note": "2026-12-25 核对官方发布公告（发布日期 2026-12-21）。"
+    },
+    {
+      "id": "src-ff2257043a",
+      "url": "https://community.openai.com/t/introducing-openai-voyager-and-gpt-ada/1444596",
+      "title": "OpenAI Community 官方公告：Introducing OpenAI Voyager and GPT-Ada",
+      "checked_on": "2026-12-25",
+      "evidence_level": "official_product_announcement",
+      "note": "2026-12-25 核对官方发布公告（发布日期 2026-12-21）。"
+    },
+    {
+      "id": "src-d5f66f5099",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
+      "title": "Google 官方博客：Introducing Gemini Helium",
+      "checked_on": "2026-12-25",
+      "evidence_level": "official_product_announcement",
+      "note": "2026-12-25 核对官方发布公告（发布日期 2026-12-18）。"
+    },
+    {
+      "id": "src-6aa7454073",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/introducing-lyria-4/",
+      "title": "Google 官方博客：Introducing Lyria 4",
+      "checked_on": "2026-12-25",
+      "evidence_level": "official_product_announcement",
+      "note": "2026-12-25 核对官方发布公告（发布日期 2026-12-15）。"
+    },
+    {
+      "id": "src-63a3c5c03a",
+      "url": "https://www.bilibili.com/video/BV1yokhzXEdz/",
+      "title": "B 站：【AI娘在大学】5~8集合集篇【AI整活放映厅】",
+      "checked_on": "2026-12-25",
+      "evidence_level": "public_video_metadata_and_sampled_frames",
+      "note": "作者 互联网即现实，发布 2026-12-05T14:20:21+08:00，2026-12-25 核对 P1 8 帧联系表与简介热评（未试听音频）。"
+    },
+    {
+      "id": "src-24c656e21c",
+      "url": "https://www.bilibili.com/video/BV1xixi6yELU/",
+      "title": "B 站：【带着ai穿越2018】1-4合集",
+      "checked_on": "2026-12-25",
+      "evidence_level": "public_video_metadata_and_sampled_frames",
+      "note": "作者 卜肉熊brx，发布 2026-10-30T22:18:33+08:00，2026-12-25 核对 P1 8 帧联系表与简介热评（未试听音频）。"
+    },
+    {
+      "id": "src-f8f2f3848e",
+      "url": "https://www.bilibili.com/video/BV1HYp16oE8v/",
+      "title": "B 站：一觉醒来deepseek和豆包睡在我身边（一）【AI全民制作人】",
+      "checked_on": "2026-12-25",
+      "evidence_level": "public_video_metadata_and_sampled_frames",
+      "note": "作者 兰斯的画室LanceStudio，发布 2026-10-14T20:06:06+08:00，2026-12-25 核对 P1 8 帧联系表与简介热评（未试听音频）。"
+    },
+    {
+      "id": "src-633bed6c90",
+      "url": "https://www.bilibili.com/video/BV1e51xzZEvc/",
+      "title": "B 站：回家晚了一点，把小睦和大肥鱼饿坏了",
+      "checked_on": "2026-12-25",
+      "evidence_level": "public_video_metadata_and_sampled_frames",
+      "note": "作者 东洋雪莲，发布 2026-11-27T20:00:00+08:00，2026-12-25 核对 P1 8 帧联系表与简介热评（未试听音频）。"
+    },
+    {
+      "id": "src-61f4e0e402",
+      "url": "https://www.bilibili.com/video/BV1R2ei6jEta/",
+      "title": "B 站：当各个AI帮你干活时belike：",
+      "checked_on": "2026-12-25",
+      "evidence_level": "public_video_metadata_and_sampled_frames",
+      "note": "作者 逆望喵，发布 2026-09-20T18:38:03+08:00，2026-12-25 核对 P1 8 帧联系表与简介热评（未试听音频）。"
+    },
+    {
+      "id": "src-240713e805",
+      "url": "https://www.bilibili.com/video/BV1mThC6LEbA/",
+      "title": "B 站：大肥鱼单曲 - Let Me Go 动画PV 【AI MV大赛】",
+      "checked_on": "2026-12-25",
+      "evidence_level": "public_video_metadata_and_sampled_frames",
+      "note": "作者 小猪P_，发布 2026-09-22T17:00:00+08:00，2026-12-25 核对 P1 8 帧联系表与简介热评（未试听音频）。"
+    },
+    {
+      "id": "src-9a8646af16",
+      "url": "https://www.bilibili.com/video/BV1L7xm64EHP/",
+      "title": "B 站：DeepSeek Harness 大肥鱼终极教程：新手进阶/插件生态/界面美化/手机端互通/全能鲸鱼娘【附完整文档】",
+      "checked_on": "2026-12-25",
+      "evidence_level": "public_video_metadata_and_sampled_frames",
+      "note": "作者 WorkFisher，发布 2026-11-04T11:00:00+08:00，2026-12-25 核对 P1 8 帧联系表与简介热评（未试听音频）。"
+    },
+    {
+      "id": "src-9ac697877c",
+      "url": "https://www.bilibili.com/video/BV1uyxc6pEVB/",
+      "title": "B 站：千问帮我______??!!",
+      "checked_on": "2026-12-25",
+      "evidence_level": "public_video_metadata_and_sampled_frames",
+      "note": "作者 小伙伴Ko，发布 2026-10-30T16:00:00+08:00，2026-12-25 核对 P1 8 帧联系表与简介热评（未试听音频）。"
+    },
+    {
+      "id": "src-7eed787dc8",
+      "url": "https://www.bilibili.com/video/BV1EaSYzPEqk/",
+      "title": "B 站：大肥鱼观察日志：学习行为【迪普西可野生大肥鱼自然保护区】",
+      "checked_on": "2026-12-25",
+      "evidence_level": "public_video_metadata_and_sampled_frames",
+      "note": "作者 鱼女仆小满，发布 2026-12-25T10:28:15+08:00，2026-12-25 核对 P1 8 帧联系表与简介热评（未试听音频）。"
+    },
+    {
+      "id": "src-d9c85577eb",
+      "url": "https://www.bilibili.com/video/BV1GkShzUE5o/",
+      "title": "B 站：猫罐的千问大小姐真可爱！",
+      "checked_on": "2026-12-25",
+      "evidence_level": "public_video_metadata_and_sampled_frames",
+      "note": "作者 爱吃腥味猫罐，发布 2026-12-25T07:49:02+08:00，2026-12-25 核对 P1 8 帧联系表与简介热评（未试听音频）。"
+    },
+    {
+      "id": "src-e00e826068",
+      "url": "https://www.bilibili.com/video/BV1m8Saz1E83/",
+      "title": "B 站：要来一杯大小姐特调奶茶吗？",
+      "checked_on": "2026-12-25",
+      "evidence_level": "public_video_metadata_and_sampled_frames",
+      "note": "作者 Sungery，发布 2026-12-25T05:22:18+08:00，2026-12-25 核对 P1 8 帧联系表与简介热评（未试听音频）。"
+    },
+    {
+      "id": "src-0be059c784",
+      "url": "https://www.bilibili.com/video/BV1roS4zXEyr/",
+      "title": "B 站：⚡️圣诞老人给我回信了⚡️大肥鱼小课堂 DSH",
+      "checked_on": "2026-12-25",
+      "evidence_level": "public_video_metadata_and_sampled_frames",
+      "note": "作者 卡布奇诺ultra，发布 2026-12-25T11:00:00+08:00，2026-12-25 核对 P1 8 帧联系表与简介热评（未试听音频）。"
+    },
+    {
+      "id": "src-db13ecc0e5",
+      "url": "https://www.pixiv.net/artworks/153669360",
+      "title": "Pixiv 153669360：riderel《gemini变体之惰性气体（6p）》",
+      "checked_on": "2026-12-25",
+      "evidence_level": "direct_image_and_creator_post",
+      "note": "2026-12-25 目视核对缩略图与公开标签，仅登记外链。"
+    },
+    {
+      "id": "src-e0c2edbc5c",
+      "url": "https://www.pixiv.net/artworks/153653082",
+      "title": "Pixiv 153653082：ctryf《Merry Christmas（DeepSeek / ChatGPT / Gemini 圣诞合家欢）》",
+      "checked_on": "2026-12-25",
+      "evidence_level": "direct_image_and_creator_post",
+      "note": "2026-12-25 目视核对缩略图与公开标签，仅登记外链。"
+    },
+    {
+      "id": "src-091c4ef1a9",
+      "url": "https://www.pixiv.net/artworks/153632976",
+      "title": "Pixiv 153632976：道影不是AI《与Gemini的圣诞节（2p）》",
+      "checked_on": "2026-12-25",
+      "evidence_level": "direct_image_and_creator_post",
+      "note": "2026-12-25 目视核对缩略图与公开标签，仅登记外链。"
+    },
+    {
+      "id": "src-d82ee5e58d",
+      "url": "https://www.pixiv.net/artworks/153632513",
+      "title": "Pixiv 153632513：迪兰 Deland《新春决战！！（2p）》",
+      "checked_on": "2026-12-25",
+      "evidence_level": "direct_image_and_creator_post",
+      "note": "2026-12-25 目视核对缩略图与公开标签，仅登记外链。"
+    },
+    {
+      "id": "src-2458fad3c3",
+      "url": "https://www.bilibili.com/video/BV1uyxc6pEVB/#reply319046115553",
+      "title": "评论区样本：千问APP 评 千问帮我______??!!",
+      "checked_on": "2026-12-25",
+      "evidence_level": "direct_public_comment_api",
+      "note": "公开热评楼层 #319046115553（2026-12-25 采样）。"
+    },
+    {
+      "id": "src-d8af1f3958",
+      "url": "https://www.bilibili.com/video/BV1R2ei6jEta/#reply318245195808",
+      "title": "评论区样本：Nosorand 评 当各个AI帮你干活时belike：",
+      "checked_on": "2026-12-25",
+      "evidence_level": "direct_public_comment_api",
+      "note": "公开热评楼层 #318245195808（2026-12-25 采样）。"
+    },
+    {
+      "id": "src-c18fc398ef",
+      "url": "https://www.bilibili.com/video/BV1L7xm64EHP/#reply319275961153",
+      "title": "评论区样本：零下5度的巧乐兹 评 DeepSeek Harness 大肥鱼终极",
+      "checked_on": "2026-12-25",
+      "evidence_level": "direct_public_comment_api",
+      "note": "公开热评楼层 #319275961153（2026-12-25 采样）。"
+    },
+    {
+      "id": "src-80ac858f32",
+      "url": "https://www.bilibili.com/video/BV1roS4zXEyr/#reply324165670897",
+      "title": "评论区样本：红尘AkaChir1 评 ⚡️圣诞老人给我回信了⚡️大肥鱼小课堂 DS",
+      "checked_on": "2026-12-25",
+      "evidence_level": "direct_public_comment_api",
+      "note": "公开热评楼层 #324165670897（2026-12-25 采样）。"
     }
   ]
 }

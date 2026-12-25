@@ -4,7 +4,7 @@
 
 本目录中的 **JSON 文件是全库唯一事实来源**；CSV 导出、`characters/README.md`、`docs/projects.md`、`docs/collection-status.md` 以及各页面中的 `<!-- generated:... -->` 统计块均由 `scripts/generate_catalog.py` 自动生成。所有引用的 `source_id` 必须在 `sources.json` 中存在，并由 `check_catalog.py` 与 `verify.py` 强制校验。
 
-目录维护于 **2026-12-20**；历史采集快照与具体来源日期保留在各条记录中。
+目录维护于 **2026-12-25**；历史采集快照与具体来源日期保留在各条记录中。
 
 ---
 

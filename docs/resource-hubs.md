@@ -26,7 +26,7 @@
 
 | 仓库 | 维护者 | 协议 | 收录范围 |
 | --- | --- | --- | --- |
-| [`fuzhu-ai-chan/ai-chan-designs`](https://github.com/fuzhu-ai-chan/ai-chan-designs) | `@甶丶` | CC BY-NC-SA 4.0 | 25 套满编原创 AI 娘设定包（含可灵、MOSS、点点、百灵、U2、WorkBuddy、Mercury、Amazon Ergo、HappyWan、MiniCPM 等）+ 9 族衍生差分 + 限定皮肤区 |
+| [`fuzhu-ai-chan/ai-chan-designs`](https://github.com/fuzhu-ai-chan/ai-chan-designs) | `@甶丶` | CC BY-NC-SA 4.0 | 26 套满编原创 AI 娘设定包（含 FLUX、可灵、MOSS、点点、百灵、U2、Qoder、南北阁、Hermes、ACE Music 等）+ 9 族衍生差分 + 6 款 2026 圣诞限定皮肤 |
 | [`YukiTojo/Gemini-artwork`](https://github.com/YukiTojo/Gemini-artwork) | ReiYuki (`@YukiTojo`) | CC BY-NC-SA 4.0 | 独立原创 Gemini-chan（ReiYuki ver.）8 张高分辨率设定集，附 SHA-256 清单与第三方权利排除声明 |
 | [`nonunsaram/ai-chan-sheets-kr`](https://github.com/nonunsaram/ai-chan-sheets-kr) | nonunsaram | CC0-1.0 | 韩国社区四主角（Claude、Gemini、GPT、Grok）设定板与 143 张独立 PNG |
 | [`lmy414/ai-chan-sheets`](https://github.com/lmy414/ai-chan-sheets) | lmy414 | 见原仓库 | 19 套常见 AI 娘设定板汇总 |
